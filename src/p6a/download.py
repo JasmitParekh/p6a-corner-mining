@@ -11,6 +11,10 @@ One file per match keeps memory low (a full league season is ~1.3M events)
 and makes the download resumable: a match whose file exists is skipped, so a
 run that stops halfway can simply be started again.
 
+Marker files next to the frames: ``<match_id>.no360`` means StatsBomb has no
+360 file for that match; ``<match_id>.corrupt`` means the file exists but is
+not valid JSON (it is listed in the manifest and skipped on later runs).
+
 Nested fields: location-like columns are stored as list<double>; other nested
 columns (tactics, related_events, shot_freeze_frame, ...) are stored as JSON
 strings.
@@ -46,14 +50,14 @@ FRAME_LIST_COLUMNS = ["location", "visible_area"]
 
 
 # ---------------------------------------------------------------- helpers
-def _retry(fn, *args, tries: int = 4, **kwargs):
+def _retry(fn, *args, tries: int = 6, **kwargs):
     for attempt in range(1, tries + 1):
         try:
             return fn(*args, **kwargs)
         except Exception as exc:  # network hiccups on raw.githubusercontent.com
             if attempt == tries or "404" in str(exc):
                 raise
-            wait = 2 ** attempt
+            wait = min(2 ** attempt, 30)
             log.warning("%s failed (%s); retrying in %ss", getattr(fn, "__name__", fn), exc, wait)
             time.sleep(wait)
 
@@ -133,7 +137,8 @@ def _save_match_events(match_id: int, out_dir: Path) -> bool:
 def _save_match_frames(match_id: int, out_dir: Path) -> bool:
     path = out_dir / f"{match_id}.parquet"
     missing_marker = out_dir / f"{match_id}.no360"
-    if path.exists() or missing_marker.exists():
+    corrupt_marker = out_dir / f"{match_id}.corrupt"
+    if path.exists() or missing_marker.exists() or corrupt_marker.exists():
         return False
     try:
         fr = _retry(sb.frames, match_id)
@@ -141,11 +146,18 @@ def _save_match_frames(match_id: int, out_dir: Path) -> bool:
         if "404" in str(exc):                # some matches in a 360 competition have no file
             missing_marker.touch()
             return False
+        if isinstance(exc, ValueError):      # JSON still unreadable after every retry: broken at the source
+            # (seen for Women's Euro 2022 match 3845506: a block of NUL bytes inside the file).
+            # Delete the .corrupt file to try again later.
+            corrupt_marker.write_text(f"{exc}\n")
         raise
     tmp = path.with_suffix(".tmp")
     _parquet_safe(fr, FRAME_LIST_COLUMNS).to_parquet(tmp, index=False)
     tmp.replace(path)
     return True
+
+
+FRAMES_MAX_WORKERS = 4   # 360 files are 5-10 MB each; many in parallel get cut off in transit
 
 
 def download_competition_season(
@@ -155,21 +167,31 @@ def download_competition_season(
     root: Path = RAW_DIR,
     workers: int = 8,
 ) -> dict:
-    """Download matches, events and (optionally) 360 frames for one competition-season."""
-    match_ids = matches(competition_id, season_id, root)["match_id"].tolist()
-    jobs = [(_save_match_events, season_dir("events", competition_id, season_id, root))]
-    if with_frames:
-        jobs.append((_save_match_frames, season_dir("frames", competition_id, season_id, root)))
+    """Download matches, events and (optionally) 360 frames for one competition-season.
 
-    new = 0
-    for fn, out_dir in jobs:
+    A match that still fails after the retries is logged in ``failed`` and
+    skipped, so one bad file never stops the whole run; running again retries it.
+    """
+    match_ids = matches(competition_id, season_id, root)["match_id"].tolist()
+    jobs = [(_save_match_events, season_dir("events", competition_id, season_id, root), workers)]
+    if with_frames:
+        jobs.append((_save_match_frames, season_dir("frames", competition_id, season_id, root),
+                     min(workers, FRAMES_MAX_WORKERS)))
+
+    new, failed = 0, []
+    for fn, out_dir, n_workers in jobs:
         out_dir.mkdir(parents=True, exist_ok=True)
-        with ThreadPoolExecutor(max_workers=workers) as pool:
-            futures = [pool.submit(fn, mid, out_dir) for mid in match_ids]
+        kind = out_dir.parts[-3]
+        with ThreadPoolExecutor(max_workers=n_workers) as pool:
+            futures = {pool.submit(fn, mid, out_dir): mid for mid in match_ids}
             for f in as_completed(futures):
-                new += bool(f.result())
+                try:
+                    new += bool(f.result())
+                except Exception as exc:
+                    failed.append((kind, futures[f], str(exc)[:120]))
+                    log.error("%s for match %s failed: %s", kind, futures[f], exc)
     return {"competition_id": competition_id, "season_id": season_id,
-            "matches": len(match_ids), "new_files": new}
+            "matches": len(match_ids), "new_files": new, "failed": failed}
 
 
 # ---------------------------------------------------------------- loading

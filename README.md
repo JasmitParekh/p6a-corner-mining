@@ -38,13 +38,29 @@ python -m pytest
 Data is **not** committed to git. Everyone rebuilds it locally into `data/`.
 
 ```bash
-# Sample (Euro 2024 + Premier League 2015/16), about 5 minutes:
+# Quick start: the sample (Euro 2024 + Premier League 2015/16), about 5 minutes
 python scripts/make_sample_extract.py
+
+# The whole open corpus: 80 competition-seasons, 3,961 matches
+python scripts/download_all.py
+
+# Only what the analysis uses (full league seasons + 360 competitions), 3,118 matches
+python scripts/download_all.py --scope used
 ```
 
-This downloads the sample into `data/raw/` and writes `data/processed/corners_sample.parquet` (4,615 corners). Re-running skips anything already downloaded.
+The full corpus is about **2.4 GB** on disk (1.9 GB events, 0.4 GB 360 frames) and took about
+25 minutes to download. Both scripts can be stopped and started again: matches already on disk are skipped.
 
-The full-corpus download (`scripts/download_all.py`) and corner table v1 follow on Nov 22–25.
+Known gaps in the StatsBomb data (recorded in the manifest, not errors in our code):
+
+* **African Cup of Nations 2023** is labelled as a 360 competition, but StatsBomb has a 360 file for
+  only 1 of its 52 matches (`frames_missing` = 51).
+* **UEFA Women's Euro 2022, match 3845506**: the 360 file is corrupted at the source (a block of
+  null bytes inside the JSON). It is marked `.corrupt` and skipped (`frames_corrupt` = 1).
+* Even in matches with a 360 file, not every corner has a frame (Euro 2024: 288 of 508 corners).
+`download_all.py` finishes by writing `data/raw/manifest.csv`, which lists every competition-season,
+its group (`full_league`, `single_club` or `tournament`, worked out from the match list),
+whether it has 360 data, and how many files are on disk.
 
 ## Layout
 
@@ -60,6 +76,7 @@ src/p6a/           shared code
   config.py        paths, pitch geometry, zone boundaries, sample competitions
   coords.py        THE coordinate flip, shared by the event pipeline and the 360 work
   download.py      download and load StatsBomb open data
+  catalog.py       competition-season groups (full league / single club / tournament)
   corners.py       corner table: delivery category, end zone, first contact, outcomes
 tests/             pytest
 ```
