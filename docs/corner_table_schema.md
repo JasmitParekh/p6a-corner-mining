@@ -1,0 +1,109 @@
+# Corner table: column list
+
+One row per corner kick. Built by `p6a.corners.build_corner_table`.
+
+| Version | File | Status |
+|---|---|---|
+| v0 (sample) | `data/processed/corners_sample.parquet` | Euro 2024 + Premier League 2015/16. Use this until Nov 25. |
+| v1 | `data/processed/corners_v1.parquet` | Full corpus, handed over **Nov 25**. Same columns. |
+| v2 | `data/processed/corners_v2.parquet` | After the 100-corner manual check, frozen **Nov 29**. No column changes after this. |
+
+**The column names below are the contract.** Write your code against these names and it will run on v1 and v2 unchanged. If you need a new column, ask Jasmit before Nov 25.
+
+All coordinates are StatsBomb yards (120 × 80), **already normalised**: the corner-taking team attacks toward x = 120, and every corner is taken from the y = 0 flag, so the near post is always y = 36 and the far post y = 44.
+
+## Identifiers and context
+
+| Column | Type | Meaning |
+|---|---|---|
+| `competition_id`, `season_id` | int | StatsBomb ids. Group by these for "within a competition-season". |
+| `competition`, `season` | str | Readable names, e.g. "Premier League", "2015/2016". |
+| `match_id` | int | Match. **Use this as the cluster for bootstraps and GEE.** |
+| `match_date` | str | YYYY-MM-DD. |
+| `corner_id` | str | Event UUID of the corner pass. Joins to the 360 frames (`frames.id`). |
+| `possession` | int | StatsBomb possession number within the match. |
+| `period`, `minute`, `second` | int | Clock at the kick. |
+| `kick_time_s` | float | Seconds since the start of the period. |
+| `team` | str | Corner-taking (attacking) team. |
+| `opponent` | str | Defending team. |
+| `is_home` | bool | True if `team` is the home team. |
+| `player` | str | Corner taker. |
+
+## Delivery
+
+| Column | Type | Meaning |
+|---|---|---|
+| `flipped` | bool | True if the corner was taken from the y > 40 flag and was reflected. |
+| `start_x`, `start_y` | float | Kick location (≈ 120, 0 after flipping). |
+| `end_x`, `end_y` | float | Pass end location; NaN if missing. |
+| `pass_length` | float | Yards. |
+| `pass_height` | str | Ground Pass / Low Pass / High Pass (provider). |
+| `body_part` | str | Right Foot / Left Foot / ... (provider). |
+| `technique_raw` | str | Provider swing label (Inswinging / Outswinging / Straight), missing for ground balls. |
+| `pass_outcome` | str | Provider pass outcome; missing means completed. |
+| `pass_recipient` | str | Intended / actual receiver. |
+| `delivery_category` | str | `in_swinging`, `out_swinging`, `straight`, `short`, `driven_ground`, `unknown` (rules below). |
+| `end_zone` | str | `near_post`, `goalmouth`, `penalty_spot`, `far_post`, `top_of_box`, `short_outside`, `unknown` (rules below). |
+
+## First contact
+
+The first on-ball event after the corner pass (same for every outcome rule).
+
+| Column | Type | Meaning |
+|---|---|---|
+| `fc_type` | str | Event type of the first contact (Ball Receipt*, Clearance, Goal Keeper, ...), or `out_of_play` if the pass went out / offside, or missing if none was found. |
+| `fc_team` | str | `attacking` or `defending`. |
+| `fc_won` | nullable bool | True if the attacking team got first contact. Missing for `out_of_play`. |
+| `fc_x`, `fc_y` | float | Location of the first contact in the normalised frame. |
+| `fc_delay_s` | float | Seconds from the kick to the first contact. |
+
+## Outcomes, under four chain rules
+
+Suffix `_10s` is the **primary rule**; `_5s`, `_15s` and `_poss` are the sensitivity versions.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `n_shots_<r>` | int | Shots by the attacking team in the chain. |
+| `shot_<r>` | bool | At least one shot. |
+| `xg_<r>` | float | Sum of provider `shot_statsbomb_xg` over those shots (0 if no shot). |
+| `goal_<r>` | bool | A goal by the attacking team (including an opponent own goal). |
+
+`<r>` is one of `5s`, `10s`, `15s`, `poss`.
+
+## 360
+
+| Column | Type | Meaning |
+|---|---|---|
+| `has_360` | bool | A 360 freeze frame exists for this corner. |
+| `n_360_players` | int | Players in that frame (0 if none). |
+
+Jayashree's visible-area columns (share of the box visible, passes cut-off) will be added in v1.
+
+## Rules, as coded
+
+**Side flip.** `p6a.coords`: defending-team events are first rotated into the attacking team's frame (x → 120 − x, y → 80 − y); then, for corners from the y > 40 flag, y → 80 − y. The 360 player positions and the visible-area polygon get the same side flip (`coords.flip_y`, `coords.flip_polygon`). The 360 positions are already in the attacking team's frame (checked: the defending keeper sits at x ≈ 118).
+
+**Delivery category**, in this order:
+1. `short` if `pass_length` < 15 yards.
+2. `short` if there is no swing label and the ball ends outside the box.
+3. The provider swing label if there is one.
+4. `driven_ground` if there is no label and `pass_height` is Ground Pass.
+5. Otherwise `unknown`.
+
+*To confirm as a team:* a labelled aerial corner that is overhit outside the box keeps its swing label (it is not called short).
+
+**End zone**, in the fixed order of the proposal: missing end → `unknown`; x clipped to 120; length < 15 or outside 102 ≤ x ≤ 120, 18 ≤ y ≤ 62 → `short_outside`; then `top_of_box` (102 ≤ x < 108), `near_post` (x ≥ 108, y < 36), `far_post` (x ≥ 108, y > 44), `goalmouth` (x ≥ 114, 36 ≤ y ≤ 44), `penalty_spot` (108 ≤ x < 114, 36 ≤ y ≤ 44).
+
+**Time-window chains (5 s, 10 s, 15 s).** Events in the same period after the kick, within the window, stopping at the first event where the defending team has possession (`possession_team` changes to the opponent). **Full possession:** all events with the corner's possession number.
+
+**First contact** skips non-ball events (pressure, fouls, ...), failed ball receipts, and the losing side of an aerial duel.
+
+## Sample numbers (v0, for checking your code)
+
+| | Euro 2024 | Premier League 2015/16 |
+|---|---|---|
+| Matches | 51 | 380 |
+| Corners | 508 | 4,107 |
+| Corners with 360 | 288 | 0 |
+
+Across both: 29.7% of corners have a shot within 10 s (35.9% over the full possession). Every corner without a technique label is a Ground Pass (780 of 780), which supports the proposal's claim that the missingness is structural.

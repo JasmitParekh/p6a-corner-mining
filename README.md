@@ -1,0 +1,82 @@
+# P6-a: Team-Level Corner Strategy Analysis
+
+COMP 5118 (Trends in Big Data Management), Carleton University, Fall 2026.
+Stage 1 sub-project P6-a of the CARDS soccer analytics programme: set-piece mining on StatsBomb open data.
+
+Team: Jasmit Parekh, Omkumar Patel, Jayashree Maharajan.
+
+## What this repo produces
+
+1. **EC1:** a reproducible pipeline from StatsBomb open data to one Parquet table of corners, plus audit tables and the 100-corner manual check.
+2. **EC2:** team delivery and outcome rates with confidence intervals, significance tests and stable team signatures.
+3. **EC3:** clustering of static 360 setups on a zone grid.
+4. **EC4:** the pre-match dossier generator and the ACM sigconf paper.
+
+## Setup (one command)
+
+Python 3.10 or newer.
+
+```bash
+git clone <repo-url>
+cd p6a-corner-mining
+python -m venv .venv
+# Windows:      .venv\Scripts\activate
+# macOS/Linux:  source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+`requirements.txt` also installs this repo's own package (`p6a`) in editable mode, so `from p6a import coords` works from scripts, notebooks and tests.
+
+Check it worked:
+
+```bash
+python -m pytest
+```
+
+## Get the data
+
+Data is **not** committed to git. Everyone rebuilds it locally into `data/`.
+
+```bash
+# Sample (Euro 2024 + Premier League 2015/16), about 5 minutes:
+python scripts/make_sample_extract.py
+```
+
+This downloads the sample into `data/raw/` and writes `data/processed/corners_sample.parquet` (4,615 corners). Re-running skips anything already downloaded.
+
+The full-corpus download (`scripts/download_all.py`) and corner table v1 follow on Nov 22–25.
+
+## Layout
+
+```
+data/raw/          StatsBomb data as Parquet, one file per match, by competition and season (not in git)
+data/processed/    corner tables (not in git)
+docs/              corner_table_schema.md: the column list everyone codes against
+notebooks/         exploration
+outputs/           audit tables, results tables, figures, dossiers
+paper/             main.tex and figures for the ACM sigconf paper
+scripts/           entry points you run
+src/p6a/           shared code
+  config.py        paths, pitch geometry, zone boundaries, sample competitions
+  coords.py        THE coordinate flip, shared by the event pipeline and the 360 work
+  download.py      download and load StatsBomb open data
+  corners.py       corner table: delivery category, end zone, first contact, outcomes
+tests/             pytest
+```
+
+## Working rules
+
+* **One shared flip function.** Use `p6a.coords` for every coordinate change (events, 360 positions, visible-area polygons). Do not write a second copy.
+* **Code against `docs/corner_table_schema.md`.** The columns stay the same from the sample through v1 to v2 (frozen Nov 29).
+* Constants (zone edges, the 10-second window) live in `p6a/config.py`, not inside functions.
+* Each person works on a branch and opens a pull request; `main` must always pass `python -m pytest`.
+
+## Data source and attribution
+
+This project uses [StatsBomb Open Data](https://github.com/statsbomb/open-data), provided by Hudl StatsBomb.
+
+![StatsBomb logo](https://raw.githubusercontent.com/statsbomb/open-data/master/img/SB%20-%20Icon%20Lockup%20-%20Colour%20positive.png)
+
+StatsBomb open data is free for non-commercial use. When publishing work that uses it, credit StatsBomb as the data source and include their logo; see the [open-data repository](https://github.com/statsbomb/open-data) and its licence for the full terms. This repository does not redistribute the data: the scripts download it from StatsBomb's public repository.
+
+The code in this repository is for academic, non-commercial use.
