@@ -1,0 +1,923 @@
+competition_id,season_id,competition,season,group,gender,has_360,team,matches,corners,corners_with_360,corners_per_match
+37,4,FA Women's Super League,2018/2019,full_league,female,False,Manchester City WFC,20,163,0,8.15
+37,4,FA Women's Super League,2018/2019,full_league,female,False,Arsenal WFC,20,159,0,7.95
+37,4,FA Women's Super League,2018/2019,full_league,female,False,Chelsea FCW,19,126,0,6.63
+37,4,FA Women's Super League,2018/2019,full_league,female,False,Reading WFC,20,93,0,4.65
+37,4,FA Women's Super League,2018/2019,full_league,female,False,West Ham United LFC,20,83,0,4.15
+37,4,FA Women's Super League,2018/2019,full_league,female,False,Brighton & Hove Albion WFC,19,81,0,4.26
+37,4,FA Women's Super League,2018/2019,full_league,female,False,Everton LFC,19,77,0,4.05
+37,4,FA Women's Super League,2018/2019,full_league,female,False,Birmingham City WFC,19,72,0,3.79
+37,4,FA Women's Super League,2018/2019,full_league,female,False,Liverpool WFC,19,47,0,2.47
+37,4,FA Women's Super League,2018/2019,full_league,female,False,Bristol City WFC,20,44,0,2.2
+37,4,FA Women's Super League,2018/2019,full_league,female,False,Yeovil Town LFC,19,30,0,1.58
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Manchester City WFC,22,171,0,7.77
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Arsenal WFC,22,157,0,7.14
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Chelsea FCW,22,144,0,6.55
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Manchester United W,22,131,0,5.95
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Everton LFC,22,125,0,5.68
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Reading WFC,22,96,0,4.36
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Tottenham Hotspur Women,21,96,0,4.57
+37,90,FA Women's Super League,2020/2021,full_league,female,False,West Ham United LFC,22,87,0,3.95
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Bristol City WFC,22,70,0,3.18
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Brighton & Hove Albion WFC,22,58,0,2.64
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Aston Villa W,22,57,0,2.59
+37,90,FA Women's Super League,2020/2021,full_league,female,False,Birmingham City WFC,21,52,0,2.48
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Arsenal WFC,22,193,0,8.77
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Chelsea FCW,22,157,0,7.14
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Manchester City WFC,22,148,0,6.73
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Manchester United W,22,128,0,5.82
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Tottenham Hotspur Women,22,104,0,4.73
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Liverpool WFC,22,100,0,4.55
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Leicester City WFC,22,98,0,4.45
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Aston Villa W,22,96,0,4.36
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Brighton & Hove Albion WFC,22,92,0,4.18
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Everton LFC,22,72,0,3.27
+37,281,FA Women's Super League,2023/2024,full_league,female,False,Bristol City WFC,22,60,0,2.73
+37,281,FA Women's Super League,2023/2024,full_league,female,False,West Ham United LFC,22,59,0,2.68
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,VfL Wolfsburg WFC,22,142,0,6.45
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,SGS Essen 19/68,22,133,0,6.05
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,Eintracht Frankfurt W,22,128,0,5.82
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,SV Werder Bremen,22,127,0,5.77
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,Hoffenheim W,22,119,0,5.41
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,Bayern München W,22,113,0,5.14
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,Köln,22,109,0,4.95
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,TSV Bayer 04 Leverkusen,22,98,0,4.45
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,SC Freiburg,22,90,0,4.09
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,RB Leipzig W,22,82,0,3.73
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,Duisburg WFC,22,55,0,2.5
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,Nürnberg W,22,45,0,2.05
+1238,108,Indian Super league,2021/2022,full_league,male,False,Mohun Bagan Super Giant,22,141,0,6.41
+1238,108,Indian Super league,2021/2022,full_league,male,False,Kerala Blasters,23,118,0,5.13
+1238,108,Indian Super league,2021/2022,full_league,male,False,Mumbai City,20,115,0,5.75
+1238,108,Indian Super league,2021/2022,full_league,male,False,SC Delhi,23,109,0,4.74
+1238,108,Indian Super league,2021/2022,full_league,male,False,Bengaluru,20,106,0,5.3
+1238,108,Indian Super league,2021/2022,full_league,male,False,Jamshedpur,22,104,0,4.73
+1238,108,Indian Super league,2021/2022,full_league,male,False,Goa,20,102,0,5.1
+1238,108,Indian Super league,2021/2022,full_league,male,False,Chennaiyin,20,87,0,4.35
+1238,108,Indian Super league,2021/2022,full_league,male,False,NorthEast United,20,82,0,4.1
+1238,108,Indian Super league,2021/2022,full_league,male,False,Odisha,20,80,0,4.0
+1238,108,Indian Super league,2021/2022,full_league,male,False,East Bengal,20,73,0,3.65
+11,27,La Liga,2015/2016,full_league,male,False,Real Madrid,38,257,0,6.76
+11,27,La Liga,2015/2016,full_league,male,False,Sevilla,38,252,0,6.63
+11,27,La Liga,2015/2016,full_league,male,False,Rayo Vallecano,38,228,0,6.0
+11,27,La Liga,2015/2016,full_league,male,False,Barcelona,38,221,0,5.82
+11,27,La Liga,2015/2016,full_league,male,False,Atlético Madrid,38,209,0,5.5
+11,27,La Liga,2015/2016,full_league,male,False,Athletic Club,38,208,0,5.47
+11,27,La Liga,2015/2016,full_league,male,False,Celta Vigo,38,204,0,5.37
+11,27,La Liga,2015/2016,full_league,male,False,Real Sociedad,38,198,0,5.21
+11,27,La Liga,2015/2016,full_league,male,False,Málaga,38,192,0,5.05
+11,27,La Liga,2015/2016,full_league,male,False,RC Deportivo La Coruña,38,191,0,5.03
+11,27,La Liga,2015/2016,full_league,male,False,Valencia,38,185,0,4.87
+11,27,La Liga,2015/2016,full_league,male,False,Getafe,38,183,0,4.82
+11,27,La Liga,2015/2016,full_league,male,False,Espanyol,38,179,0,4.71
+11,27,La Liga,2015/2016,full_league,male,False,Villarreal,38,174,0,4.58
+11,27,La Liga,2015/2016,full_league,male,False,Eibar,38,172,0,4.53
+11,27,La Liga,2015/2016,full_league,male,False,Sporting Gijón,38,166,0,4.37
+11,27,La Liga,2015/2016,full_league,male,False,Levante UD,38,165,0,4.34
+11,27,La Liga,2015/2016,full_league,male,False,Real Betis,38,163,0,4.29
+11,27,La Liga,2015/2016,full_league,male,False,Granada,38,148,0,3.89
+11,27,La Liga,2015/2016,full_league,male,False,Las Palmas,38,146,0,3.84
+182,281,Liga F,2023/2024,full_league,female,False,Barcelona WFC,30,285,0,9.5
+182,281,Liga F,2023/2024,full_league,female,False,Atletico Madrid W,30,188,0,6.27
+182,281,Liga F,2023/2024,full_league,female,False,Real Madrid CF W,30,183,0,6.1
+182,281,Liga F,2023/2024,full_league,female,False,Madrid CFF,30,152,0,5.07
+182,281,Liga F,2023/2024,full_league,female,False,Levante UD Femenino,30,140,0,4.67
+182,281,Liga F,2023/2024,full_league,female,False,Sevilla FC,30,133,0,4.43
+182,281,Liga F,2023/2024,full_league,female,False,FC Levante Badalona,30,131,0,4.37
+182,281,Liga F,2023/2024,full_league,female,False,Valencia CF,30,124,0,4.13
+182,281,Liga F,2023/2024,full_league,female,False,Costa Adeje Tenerife,30,122,0,4.07
+182,281,Liga F,2023/2024,full_league,female,False,Real Sociedad de Fútbol,30,120,0,4.0
+182,281,Liga F,2023/2024,full_league,female,False,Granada W,30,119,0,3.97
+182,281,Liga F,2023/2024,full_league,female,False,Athletic Club Bilbao,30,118,0,3.93
+182,281,Liga F,2023/2024,full_league,female,False,Real Betis Balompié,30,92,0,3.07
+182,281,Liga F,2023/2024,full_league,female,False,Villarreal,30,82,0,2.73
+182,281,Liga F,2023/2024,full_league,female,False,SD Eibar,30,82,0,2.73
+182,281,Liga F,2023/2024,full_league,female,False,CD Sporting de Huelva,30,80,0,2.67
+7,27,Ligue 1,2015/2016,full_league,male,False,Olympique de Marseille,38,223,0,5.87
+7,27,Ligue 1,2015/2016,full_league,male,False,AS Monaco,38,204,0,5.37
+7,27,Ligue 1,2015/2016,full_league,male,False,Saint-Étienne,37,201,0,5.43
+7,27,Ligue 1,2015/2016,full_league,male,False,Lille,38,197,0,5.18
+7,27,Ligue 1,2015/2016,full_league,male,False,Stade Malherbe Caen,38,196,0,5.16
+7,27,Ligue 1,2015/2016,full_league,male,False,Troyes,37,196,0,5.3
+7,27,Ligue 1,2015/2016,full_league,male,False,Paris Saint-Germain,37,196,0,5.3
+7,27,Ligue 1,2015/2016,full_league,male,False,Montpellier,38,186,0,4.89
+7,27,Ligue 1,2015/2016,full_league,male,False,Bordeaux,37,184,0,4.97
+7,27,Ligue 1,2015/2016,full_league,male,False,Lyon,38,180,0,4.74
+7,27,Ligue 1,2015/2016,full_league,male,False,Rennes,38,176,0,4.63
+7,27,Ligue 1,2015/2016,full_league,male,False,Nantes,38,176,0,4.63
+7,27,Ligue 1,2015/2016,full_league,male,False,Guingamp,38,176,0,4.63
+7,27,Ligue 1,2015/2016,full_league,male,False,Stade de Reims,38,175,0,4.61
+7,27,Ligue 1,2015/2016,full_league,male,False,Toulouse,38,170,0,4.47
+7,27,Ligue 1,2015/2016,full_league,male,False,Lorient,38,169,0,4.45
+7,27,Ligue 1,2015/2016,full_league,male,False,OGC Nice,38,169,0,4.45
+7,27,Ligue 1,2015/2016,full_league,male,False,Gazélec Ajaccio,37,150,0,4.05
+7,27,Ligue 1,2015/2016,full_league,male,False,Angers,38,134,0,3.53
+7,27,Ligue 1,2015/2016,full_league,male,False,Bastia,37,130,0,3.51
+49,107,NWSL,2023,full_league,female,False,Angel City,23,164,0,7.13
+49,107,NWSL,2023,full_league,female,False,NJ/NY Gotham FC,25,146,0,5.84
+49,107,NWSL,2023,full_league,female,False,Portland Thorns,23,124,0,5.39
+49,107,NWSL,2023,full_league,female,False,Orlando Pride,22,122,0,5.55
+49,107,NWSL,2023,full_league,female,False,Racing Louisville FC,22,120,0,5.45
+49,107,NWSL,2023,full_league,female,False,San Diego Wave,23,110,0,4.78
+49,107,NWSL,2023,full_league,female,False,North Carolina Courage,23,99,0,4.3
+49,107,NWSL,2023,full_league,female,False,Houston Dash,22,97,0,4.41
+49,107,NWSL,2023,full_league,female,False,KC Current,22,97,0,4.41
+49,107,NWSL,2023,full_league,female,False,Chicago Red Stars,22,97,0,4.41
+49,107,NWSL,2023,full_league,female,False,Seattle Reign,25,92,0,3.68
+49,107,NWSL,2023,full_league,female,False,Washington Spirit,22,92,0,4.18
+2,27,Premier League,2015/2016,full_league,male,False,Liverpool,38,266,0,7.0
+2,27,Premier League,2015/2016,full_league,male,False,Manchester City,38,257,0,6.76
+2,27,Premier League,2015/2016,full_league,male,False,Tottenham Hotspur,38,254,0,6.68
+2,27,Premier League,2015/2016,full_league,male,False,Chelsea,38,239,0,6.29
+2,27,Premier League,2015/2016,full_league,male,False,Manchester United,38,228,0,6.0
+2,27,Premier League,2015/2016,full_league,male,False,Arsenal,38,227,0,5.97
+2,27,Premier League,2015/2016,full_league,male,False,West Ham United,38,224,0,5.89
+2,27,Premier League,2015/2016,full_league,male,False,AFC Bournemouth,38,221,0,5.82
+2,27,Premier League,2015/2016,full_league,male,False,Southampton,38,220,0,5.79
+2,27,Premier League,2015/2016,full_league,male,False,Crystal Palace,38,219,0,5.76
+2,27,Premier League,2015/2016,full_league,male,False,Everton,38,218,0,5.74
+2,27,Premier League,2015/2016,full_league,male,False,Leicester City,38,196,0,5.16
+2,27,Premier League,2015/2016,full_league,male,False,West Bromwich Albion,38,188,0,4.95
+2,27,Premier League,2015/2016,full_league,male,False,Norwich City,38,188,0,4.95
+2,27,Premier League,2015/2016,full_league,male,False,Aston Villa,38,166,0,4.37
+2,27,Premier League,2015/2016,full_league,male,False,Watford,38,164,0,4.32
+2,27,Premier League,2015/2016,full_league,male,False,Swansea City,38,163,0,4.29
+2,27,Premier League,2015/2016,full_league,male,False,Newcastle United,38,162,0,4.26
+2,27,Premier League,2015/2016,full_league,male,False,Stoke City,38,154,0,4.05
+2,27,Premier League,2015/2016,full_league,male,False,Sunderland,38,153,0,4.03
+12,27,Serie A,2015/2016,full_league,male,False,Inter Milan,38,243,0,6.39
+12,27,Serie A,2015/2016,full_league,male,False,Lazio,38,240,0,6.32
+12,27,Serie A,2015/2016,full_league,male,False,AS Roma,38,233,0,6.13
+12,27,Serie A,2015/2016,full_league,male,False,AC Milan,38,229,0,6.03
+12,27,Serie A,2015/2016,full_league,male,False,Napoli,38,223,0,5.87
+12,27,Serie A,2015/2016,full_league,male,False,Juventus,38,211,0,5.55
+12,27,Serie A,2015/2016,full_league,male,False,Hellas Verona,38,208,0,5.47
+12,27,Serie A,2015/2016,full_league,male,False,Fiorentina,38,208,0,5.47
+12,27,Serie A,2015/2016,full_league,male,False,Sassuolo,38,201,0,5.29
+12,27,Serie A,2015/2016,full_league,male,False,Genoa,38,195,0,5.13
+12,27,Serie A,2015/2016,full_league,male,False,Udinese,38,192,0,5.05
+12,27,Serie A,2015/2016,full_league,male,False,Atalanta,38,189,0,4.97
+12,27,Serie A,2015/2016,full_league,male,False,Torino,38,182,0,4.79
+12,27,Serie A,2015/2016,full_league,male,False,Bologna,38,181,0,4.76
+12,27,Serie A,2015/2016,full_league,male,False,Carpi,38,176,0,4.63
+12,27,Serie A,2015/2016,full_league,male,False,Sampdoria,38,171,0,4.5
+12,27,Serie A,2015/2016,full_league,male,False,Frosinone,38,170,0,4.47
+12,27,Serie A,2015/2016,full_league,male,False,Empoli,38,169,0,4.45
+12,27,Serie A,2015/2016,full_league,male,False,Palermo,38,162,0,4.26
+12,27,Serie A,2015/2016,full_league,male,False,Chievo,38,156,0,4.11
+131,281,Serie A Women,2023/2024,full_league,female,False,AS Roma W,26,195,0,7.5
+131,281,Serie A Women,2023/2024,full_league,female,False,AC Milan W,26,186,0,7.15
+131,281,Serie A Women,2023/2024,full_league,female,False,Juventus W,26,166,0,6.38
+131,281,Serie A Women,2023/2024,full_league,female,False,FC Internazionale Milano W,26,138,0,5.31
+131,281,Serie A Women,2023/2024,full_league,female,False,Fiorentina W,26,112,0,4.31
+131,281,Serie A Women,2023/2024,full_league,female,False,Sassuolo W,26,102,0,3.92
+131,281,Serie A Women,2023/2024,full_league,female,False,Napoli W,26,99,0,3.81
+131,281,Serie A Women,2023/2024,full_league,female,False,Como W,26,98,0,3.77
+131,281,Serie A Women,2023/2024,full_league,female,False,Sampdoria W,26,95,0,3.65
+131,281,Serie A Women,2023/2024,full_league,female,False,Pomigliano,26,82,0,3.15
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Bayer Leverkusen,34,216,0,6.35
+9,27,1. Bundesliga,2015/2016,single_club,male,False,FC Köln,2,17,0,8.5
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Bayern Munich,2,15,0,7.5
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Hertha Berlin,2,12,0,6.0
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Schalke 04,2,11,0,5.5
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Ingolstadt,2,10,0,5.0
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Hamburger SV,2,10,0,5.0
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Borussia Mönchengladbach,2,8,0,4.0
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Werder Bremen,2,8,0,4.0
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Hannover 96,2,8,0,4.0
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Darmstadt 98,2,7,0,3.5
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Hoffenheim,2,7,0,3.5
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Wolfsburg,2,7,0,3.5
+9,27,1. Bundesliga,2015/2016,single_club,male,False,VfB Stuttgart,2,5,0,2.5
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Eintracht Frankfurt,2,5,0,2.5
+9,27,1. Bundesliga,2015/2016,single_club,male,False,FSV Mainz 05,2,4,0,2.0
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Borussia Dortmund,2,4,0,2.0
+9,27,1. Bundesliga,2015/2016,single_club,male,False,Augsburg,2,1,0,0.5
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Bayer Leverkusen,34,236,148,6.94
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Eintracht Frankfurt,2,15,11,7.5
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Bayern Munich,2,13,11,6.5
+9,281,1. Bundesliga,2023/2024,single_club,male,True,VfB Stuttgart,2,10,9,5.0
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Union Berlin,2,8,8,4.0
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Borussia Mönchengladbach,2,7,7,3.5
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Darmstadt 98,2,6,6,3.0
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Freiburg,2,6,6,3.0
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Hoffenheim,2,6,6,3.0
+9,281,1. Bundesliga,2023/2024,single_club,male,True,FC Heidenheim,2,6,5,3.0
+9,281,1. Bundesliga,2023/2024,single_club,male,True,RB Leipzig,2,6,6,3.0
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Wolfsburg,2,6,3,3.0
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Bochum,2,5,4,2.5
+9,281,1. Bundesliga,2023/2024,single_club,male,True,FC Köln,2,5,5,2.5
+9,281,1. Bundesliga,2023/2024,single_club,male,True,FSV Mainz 05,2,5,5,2.5
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Augsburg,2,4,4,2.0
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Borussia Dortmund,2,3,0,1.5
+9,281,1. Bundesliga,2023/2024,single_club,male,True,Werder Bremen,2,1,1,0.5
+11,38,La Liga,2005/2006,single_club,male,False,Barcelona,17,97,0,5.71
+11,38,La Liga,2005/2006,single_club,male,False,Real Betis,1,6,0,6.0
+11,38,La Liga,2005/2006,single_club,male,False,Real Zaragoza,2,5,0,2.5
+11,38,La Liga,2005/2006,single_club,male,False,Villarreal,1,5,0,5.0
+11,38,La Liga,2005/2006,single_club,male,False,Getafe,1,5,0,5.0
+11,38,La Liga,2005/2006,single_club,male,False,Espanyol,1,5,0,5.0
+11,38,La Liga,2005/2006,single_club,male,False,Athletic Club,1,5,0,5.0
+11,38,La Liga,2005/2006,single_club,male,False,Cádiz,1,4,0,4.0
+11,38,La Liga,2005/2006,single_club,male,False,Real Madrid,1,3,0,3.0
+11,38,La Liga,2005/2006,single_club,male,False,Deportivo Alavés,1,3,0,3.0
+11,38,La Liga,2005/2006,single_club,male,False,Mallorca,1,2,0,2.0
+11,38,La Liga,2005/2006,single_club,male,False,Osasuna,1,2,0,2.0
+11,38,La Liga,2005/2006,single_club,male,False,Málaga,1,2,0,2.0
+11,38,La Liga,2005/2006,single_club,male,False,Atlético Madrid,1,2,0,2.0
+11,38,La Liga,2005/2006,single_club,male,False,Celta Vigo,1,1,0,1.0
+11,38,La Liga,2005/2006,single_club,male,False,Sevilla,1,1,0,1.0
+11,38,La Liga,2005/2006,single_club,male,False,Racing Santander,1,0,0,0.0
+11,39,La Liga,2006/2007,single_club,male,False,Barcelona,26,136,0,5.23
+11,39,La Liga,2006/2007,single_club,male,False,RC Deportivo La Coruña,2,11,0,5.5
+11,39,La Liga,2006/2007,single_club,male,False,Atlético Madrid,1,10,0,10.0
+11,39,La Liga,2006/2007,single_club,male,False,Sevilla,2,8,0,4.0
+11,39,La Liga,2006/2007,single_club,male,False,Real Zaragoza,2,7,0,3.5
+11,39,La Liga,2006/2007,single_club,male,False,Valencia,2,5,0,2.5
+11,39,La Liga,2006/2007,single_club,male,False,Real Madrid,2,5,0,2.5
+11,39,La Liga,2006/2007,single_club,male,False,Racing Santander,2,5,0,2.5
+11,39,La Liga,2006/2007,single_club,male,False,Real Betis,1,5,0,5.0
+11,39,La Liga,2006/2007,single_club,male,False,Celta Vigo,1,4,0,4.0
+11,39,La Liga,2006/2007,single_club,male,False,Villarreal,1,4,0,4.0
+11,39,La Liga,2006/2007,single_club,male,False,Real Sociedad,1,4,0,4.0
+11,39,La Liga,2006/2007,single_club,male,False,Athletic Club,2,3,0,1.5
+11,39,La Liga,2006/2007,single_club,male,False,Recreativo Huelva,1,3,0,3.0
+11,39,La Liga,2006/2007,single_club,male,False,Getafe,1,3,0,3.0
+11,39,La Liga,2006/2007,single_club,male,False,Gimnàstic Tarragona,1,2,0,2.0
+11,39,La Liga,2006/2007,single_club,male,False,Osasuna,1,2,0,2.0
+11,39,La Liga,2006/2007,single_club,male,False,Espanyol,1,1,0,1.0
+11,39,La Liga,2006/2007,single_club,male,False,Levante UD,1,1,0,1.0
+11,39,La Liga,2006/2007,single_club,male,False,Mallorca,1,0,0,0.0
+11,40,La Liga,2007/2008,single_club,male,False,Barcelona,27,173,0,6.41
+11,40,La Liga,2007/2008,single_club,male,False,Real Murcia CF,1,10,0,10.0
+11,40,La Liga,2007/2008,single_club,male,False,Mallorca,1,9,0,9.0
+11,40,La Liga,2007/2008,single_club,male,False,Valencia,2,8,0,4.0
+11,40,La Liga,2007/2008,single_club,male,False,Athletic Club,2,7,0,3.5
+11,40,La Liga,2007/2008,single_club,male,False,Recreativo Huelva,2,7,0,3.5
+11,40,La Liga,2007/2008,single_club,male,False,Levante UD,2,6,0,3.0
+11,40,La Liga,2007/2008,single_club,male,False,Racing Santander,2,6,0,3.0
+11,40,La Liga,2007/2008,single_club,male,False,Espanyol,2,6,0,3.0
+11,40,La Liga,2007/2008,single_club,male,False,Atlético Madrid,2,5,0,2.5
+11,40,La Liga,2007/2008,single_club,male,False,Real Madrid,1,5,0,5.0
+11,40,La Liga,2007/2008,single_club,male,False,Real Valladolid,1,4,0,4.0
+11,40,La Liga,2007/2008,single_club,male,False,Real Betis,1,4,0,4.0
+11,40,La Liga,2007/2008,single_club,male,False,Sevilla,2,3,0,1.5
+11,40,La Liga,2007/2008,single_club,male,False,Getafe,1,3,0,3.0
+11,40,La Liga,2007/2008,single_club,male,False,Real Zaragoza,1,2,0,2.0
+11,40,La Liga,2007/2008,single_club,male,False,Osasuna,1,1,0,1.0
+11,40,La Liga,2007/2008,single_club,male,False,Villarreal,1,0,0,0.0
+11,40,La Liga,2007/2008,single_club,male,False,RC Deportivo La Coruña,1,0,0,0.0
+11,40,La Liga,2007/2008,single_club,male,False,Almería,1,0,0,0.0
+11,41,La Liga,2008/2009,single_club,male,False,Barcelona,31,202,0,6.52
+11,41,La Liga,2008/2009,single_club,male,False,Almería,2,11,0,5.5
+11,41,La Liga,2008/2009,single_club,male,False,Real Valladolid,2,9,0,4.5
+11,41,La Liga,2008/2009,single_club,male,False,Recreativo Huelva,2,9,0,4.5
+11,41,La Liga,2008/2009,single_club,male,False,Málaga,2,8,0,4.0
+11,41,La Liga,2008/2009,single_club,male,False,Valencia,2,8,0,4.0
+11,41,La Liga,2008/2009,single_club,male,False,Atlético Madrid,2,7,0,3.5
+11,41,La Liga,2008/2009,single_club,male,False,Real Madrid,2,7,0,3.5
+11,41,La Liga,2008/2009,single_club,male,False,Real Betis,2,6,0,3.0
+11,41,La Liga,2008/2009,single_club,male,False,Sporting Gijón,2,5,0,2.5
+11,41,La Liga,2008/2009,single_club,male,False,CD Numancia de Soria,2,4,0,2.0
+11,41,La Liga,2008/2009,single_club,male,False,Villarreal,2,4,0,2.0
+11,41,La Liga,2008/2009,single_club,male,False,RC Deportivo La Coruña,1,4,0,4.0
+11,41,La Liga,2008/2009,single_club,male,False,Racing Santander,2,3,0,1.5
+11,41,La Liga,2008/2009,single_club,male,False,Espanyol,2,2,0,1.0
+11,41,La Liga,2008/2009,single_club,male,False,Osasuna,1,2,0,2.0
+11,41,La Liga,2008/2009,single_club,male,False,Getafe,1,1,0,1.0
+11,41,La Liga,2008/2009,single_club,male,False,Sevilla,1,1,0,1.0
+11,41,La Liga,2008/2009,single_club,male,False,Athletic Club,1,1,0,1.0
+11,21,La Liga,2009/2010,single_club,male,False,Barcelona,35,228,0,6.51
+11,21,La Liga,2009/2010,single_club,male,False,Athletic Club,2,15,0,7.5
+11,21,La Liga,2009/2010,single_club,male,False,Atlético Madrid,2,13,0,6.5
+11,21,La Liga,2009/2010,single_club,male,False,Real Madrid,2,10,0,5.0
+11,21,La Liga,2009/2010,single_club,male,False,Real Valladolid,2,10,0,5.0
+11,21,La Liga,2009/2010,single_club,male,False,Xerez,2,9,0,4.5
+11,21,La Liga,2009/2010,single_club,male,False,Mallorca,2,8,0,4.0
+11,21,La Liga,2009/2010,single_club,male,False,Almería,2,8,0,4.0
+11,21,La Liga,2009/2010,single_club,male,False,Valencia,2,8,0,4.0
+11,21,La Liga,2009/2010,single_club,male,False,Real Zaragoza,2,8,0,4.0
+11,21,La Liga,2009/2010,single_club,male,False,Osasuna,2,7,0,3.5
+11,21,La Liga,2009/2010,single_club,male,False,Málaga,2,6,0,3.0
+11,21,La Liga,2009/2010,single_club,male,False,Tenerife,2,5,0,2.5
+11,21,La Liga,2009/2010,single_club,male,False,Sevilla,2,4,0,2.0
+11,21,La Liga,2009/2010,single_club,male,False,Getafe,2,4,0,2.0
+11,21,La Liga,2009/2010,single_club,male,False,Villarreal,1,4,0,4.0
+11,21,La Liga,2009/2010,single_club,male,False,RC Deportivo La Coruña,2,3,0,1.5
+11,21,La Liga,2009/2010,single_club,male,False,Espanyol,1,3,0,3.0
+11,21,La Liga,2009/2010,single_club,male,False,Racing Santander,2,2,0,1.0
+11,21,La Liga,2009/2010,single_club,male,False,Sporting Gijón,1,2,0,2.0
+11,22,La Liga,2010/2011,single_club,male,False,Barcelona,33,221,0,6.7
+11,22,La Liga,2010/2011,single_club,male,False,Real Madrid,2,14,0,7.0
+11,22,La Liga,2010/2011,single_club,male,False,Valencia,2,14,0,7.0
+11,22,La Liga,2010/2011,single_club,male,False,Atlético Madrid,2,11,0,5.5
+11,22,La Liga,2010/2011,single_club,male,False,Mallorca,2,11,0,5.5
+11,22,La Liga,2010/2011,single_club,male,False,Almería,2,10,0,5.0
+11,22,La Liga,2010/2011,single_club,male,False,Osasuna,2,8,0,4.0
+11,22,La Liga,2010/2011,single_club,male,False,Getafe,2,8,0,4.0
+11,22,La Liga,2010/2011,single_club,male,False,Villarreal,2,7,0,3.5
+11,22,La Liga,2010/2011,single_club,male,False,Racing Santander,2,7,0,3.5
+11,22,La Liga,2010/2011,single_club,male,False,Real Zaragoza,2,7,0,3.5
+11,22,La Liga,2010/2011,single_club,male,False,Real Sociedad,2,6,0,3.0
+11,22,La Liga,2010/2011,single_club,male,False,Espanyol,2,5,0,2.5
+11,22,La Liga,2010/2011,single_club,male,False,Hércules,2,4,0,2.0
+11,22,La Liga,2010/2011,single_club,male,False,RC Deportivo La Coruña,1,4,0,4.0
+11,22,La Liga,2010/2011,single_club,male,False,Sporting Gijón,1,4,0,4.0
+11,22,La Liga,2010/2011,single_club,male,False,Levante UD,1,2,0,2.0
+11,22,La Liga,2010/2011,single_club,male,False,Sevilla,2,1,0,0.5
+11,22,La Liga,2010/2011,single_club,male,False,Málaga,1,1,0,1.0
+11,22,La Liga,2010/2011,single_club,male,False,Athletic Club,1,1,0,1.0
+11,23,La Liga,2011/2012,single_club,male,False,Barcelona,37,257,0,6.95
+11,23,La Liga,2011/2012,single_club,male,False,Real Madrid,2,10,0,5.0
+11,23,La Liga,2011/2012,single_club,male,False,Sevilla,2,10,0,5.0
+11,23,La Liga,2011/2012,single_club,male,False,Rayo Vallecano,2,9,0,4.5
+11,23,La Liga,2011/2012,single_club,male,False,Real Sociedad,2,8,0,4.0
+11,23,La Liga,2011/2012,single_club,male,False,Atlético Madrid,2,7,0,3.5
+11,23,La Liga,2011/2012,single_club,male,False,Athletic Club,2,7,0,3.5
+11,23,La Liga,2011/2012,single_club,male,False,Getafe,2,7,0,3.5
+11,23,La Liga,2011/2012,single_club,male,False,Espanyol,2,7,0,3.5
+11,23,La Liga,2011/2012,single_club,male,False,Málaga,2,6,0,3.0
+11,23,La Liga,2011/2012,single_club,male,False,Mallorca,2,6,0,3.0
+11,23,La Liga,2011/2012,single_club,male,False,Osasuna,2,6,0,3.0
+11,23,La Liga,2011/2012,single_club,male,False,Valencia,2,5,0,2.5
+11,23,La Liga,2011/2012,single_club,male,False,Real Betis,2,5,0,2.5
+11,23,La Liga,2011/2012,single_club,male,False,Levante UD,2,5,0,2.5
+11,23,La Liga,2011/2012,single_club,male,False,Granada,2,4,0,2.0
+11,23,La Liga,2011/2012,single_club,male,False,Sporting Gijón,1,4,0,4.0
+11,23,La Liga,2011/2012,single_club,male,False,Real Zaragoza,2,3,0,1.5
+11,23,La Liga,2011/2012,single_club,male,False,Racing Santander,2,3,0,1.5
+11,23,La Liga,2011/2012,single_club,male,False,Villarreal,2,1,0,0.5
+11,24,La Liga,2012/2013,single_club,male,False,Barcelona,32,179,0,5.59
+11,24,La Liga,2012/2013,single_club,male,False,Rayo Vallecano,2,17,0,8.5
+11,24,La Liga,2012/2013,single_club,male,False,Valencia,2,11,0,5.5
+11,24,La Liga,2012/2013,single_club,male,False,Celta Vigo,2,10,0,5.0
+11,24,La Liga,2012/2013,single_club,male,False,Atlético Madrid,2,8,0,4.0
+11,24,La Liga,2012/2013,single_club,male,False,Real Zaragoza,1,7,0,7.0
+11,24,La Liga,2012/2013,single_club,male,False,Real Madrid,2,6,0,3.0
+11,24,La Liga,2012/2013,single_club,male,False,Granada,2,6,0,3.0
+11,24,La Liga,2012/2013,single_club,male,False,Osasuna,2,6,0,3.0
+11,24,La Liga,2012/2013,single_club,male,False,RC Deportivo La Coruña,2,5,0,2.5
+11,24,La Liga,2012/2013,single_club,male,False,Mallorca,1,5,0,5.0
+11,24,La Liga,2012/2013,single_club,male,False,Real Sociedad,2,4,0,2.0
+11,24,La Liga,2012/2013,single_club,male,False,Real Betis,2,4,0,2.0
+11,24,La Liga,2012/2013,single_club,male,False,Levante UD,1,4,0,4.0
+11,24,La Liga,2012/2013,single_club,male,False,Sevilla,2,3,0,1.5
+11,24,La Liga,2012/2013,single_club,male,False,Athletic Club,2,3,0,1.5
+11,24,La Liga,2012/2013,single_club,male,False,Real Valladolid,1,2,0,2.0
+11,24,La Liga,2012/2013,single_club,male,False,Málaga,1,2,0,2.0
+11,24,La Liga,2012/2013,single_club,male,False,Getafe,2,1,0,0.5
+11,24,La Liga,2012/2013,single_club,male,False,Espanyol,1,1,0,1.0
+11,25,La Liga,2013/2014,single_club,male,False,Barcelona,31,233,0,7.52
+11,25,La Liga,2013/2014,single_club,male,False,Sevilla,2,15,0,7.5
+11,25,La Liga,2013/2014,single_club,male,False,Atlético Madrid,2,15,0,7.5
+11,25,La Liga,2013/2014,single_club,male,False,Real Betis,2,13,0,6.5
+11,25,La Liga,2013/2014,single_club,male,False,Rayo Vallecano,2,11,0,5.5
+11,25,La Liga,2013/2014,single_club,male,False,Celta Vigo,2,11,0,5.5
+11,25,La Liga,2013/2014,single_club,male,False,Valencia,2,10,0,5.0
+11,25,La Liga,2013/2014,single_club,male,False,Osasuna,2,6,0,3.0
+11,25,La Liga,2013/2014,single_club,male,False,Almería,2,6,0,3.0
+11,25,La Liga,2013/2014,single_club,male,False,Levante UD,2,5,0,2.5
+11,25,La Liga,2013/2014,single_club,male,False,Espanyol,2,5,0,2.5
+11,25,La Liga,2013/2014,single_club,male,False,Real Madrid,2,4,0,2.0
+11,25,La Liga,2013/2014,single_club,male,False,Real Valladolid,1,4,0,4.0
+11,25,La Liga,2013/2014,single_club,male,False,Athletic Club,1,4,0,4.0
+11,25,La Liga,2013/2014,single_club,male,False,Real Sociedad,2,3,0,1.5
+11,25,La Liga,2013/2014,single_club,male,False,Getafe,1,3,0,3.0
+11,25,La Liga,2013/2014,single_club,male,False,Villarreal,1,2,0,2.0
+11,25,La Liga,2013/2014,single_club,male,False,Elche,1,2,0,2.0
+11,25,La Liga,2013/2014,single_club,male,False,Málaga,1,2,0,2.0
+11,25,La Liga,2013/2014,single_club,male,False,Granada,1,1,0,1.0
+11,26,La Liga,2014/2015,single_club,male,False,Barcelona,38,237,0,6.24
+11,26,La Liga,2014/2015,single_club,male,False,Real Madrid,2,14,0,7.0
+11,26,La Liga,2014/2015,single_club,male,False,Getafe,2,9,0,4.5
+11,26,La Liga,2014/2015,single_club,male,False,Real Sociedad,2,9,0,4.5
+11,26,La Liga,2014/2015,single_club,male,False,Atlético Madrid,2,9,0,4.5
+11,26,La Liga,2014/2015,single_club,male,False,Almería,2,9,0,4.5
+11,26,La Liga,2014/2015,single_club,male,False,Celta Vigo,2,9,0,4.5
+11,26,La Liga,2014/2015,single_club,male,False,Valencia,2,8,0,4.0
+11,26,La Liga,2014/2015,single_club,male,False,Eibar,2,8,0,4.0
+11,26,La Liga,2014/2015,single_club,male,False,Rayo Vallecano,2,7,0,3.5
+11,26,La Liga,2014/2015,single_club,male,False,Espanyol,2,7,0,3.5
+11,26,La Liga,2014/2015,single_club,male,False,Levante UD,2,7,0,3.5
+11,26,La Liga,2014/2015,single_club,male,False,RC Deportivo La Coruña,2,6,0,3.0
+11,26,La Liga,2014/2015,single_club,male,False,Sevilla,2,6,0,3.0
+11,26,La Liga,2014/2015,single_club,male,False,Málaga,2,5,0,2.5
+11,26,La Liga,2014/2015,single_club,male,False,Córdoba CF,2,5,0,2.5
+11,26,La Liga,2014/2015,single_club,male,False,Villarreal,2,5,0,2.5
+11,26,La Liga,2014/2015,single_club,male,False,Granada,2,5,0,2.5
+11,26,La Liga,2014/2015,single_club,male,False,Athletic Club,2,5,0,2.5
+11,26,La Liga,2014/2015,single_club,male,False,Elche,2,3,0,1.5
+11,2,La Liga,2016/2017,single_club,male,False,Barcelona,34,210,0,6.18
+11,2,La Liga,2016/2017,single_club,male,False,Real Madrid,2,14,0,7.0
+11,2,La Liga,2016/2017,single_club,male,False,Eibar,2,12,0,6.0
+11,2,La Liga,2016/2017,single_club,male,False,Real Sociedad,2,12,0,6.0
+11,2,La Liga,2016/2017,single_club,male,False,Real Betis,2,10,0,5.0
+11,2,La Liga,2016/2017,single_club,male,False,Atlético Madrid,2,8,0,4.0
+11,2,La Liga,2016/2017,single_club,male,False,Sevilla,2,7,0,3.5
+11,2,La Liga,2016/2017,single_club,male,False,Leganés,2,6,0,3.0
+11,2,La Liga,2016/2017,single_club,male,False,Athletic Club,2,6,0,3.0
+11,2,La Liga,2016/2017,single_club,male,False,Valencia,2,6,0,3.0
+11,2,La Liga,2016/2017,single_club,male,False,RC Deportivo La Coruña,2,6,0,3.0
+11,2,La Liga,2016/2017,single_club,male,False,Espanyol,2,6,0,3.0
+11,2,La Liga,2016/2017,single_club,male,False,Villarreal,2,5,0,2.5
+11,2,La Liga,2016/2017,single_club,male,False,Las Palmas,2,4,0,2.0
+11,2,La Liga,2016/2017,single_club,male,False,Osasuna,2,3,0,1.5
+11,2,La Liga,2016/2017,single_club,male,False,Deportivo Alavés,2,3,0,1.5
+11,2,La Liga,2016/2017,single_club,male,False,Sporting Gijón,1,3,0,3.0
+11,2,La Liga,2016/2017,single_club,male,False,Málaga,1,2,0,2.0
+11,2,La Liga,2016/2017,single_club,male,False,Celta Vigo,1,1,0,1.0
+11,2,La Liga,2016/2017,single_club,male,False,Granada,1,1,0,1.0
+11,1,La Liga,2017/2018,single_club,male,False,Barcelona,36,201,0,5.58
+11,1,La Liga,2017/2018,single_club,male,False,Real Sociedad,2,15,0,7.5
+11,1,La Liga,2017/2018,single_club,male,False,Eibar,2,13,0,6.5
+11,1,La Liga,2017/2018,single_club,male,False,Real Madrid,2,12,0,6.0
+11,1,La Liga,2017/2018,single_club,male,False,Girona,2,12,0,6.0
+11,1,La Liga,2017/2018,single_club,male,False,Athletic Club,2,11,0,5.5
+11,1,La Liga,2017/2018,single_club,male,False,RC Deportivo La Coruña,2,9,0,4.5
+11,1,La Liga,2017/2018,single_club,male,False,Las Palmas,2,9,0,4.5
+11,1,La Liga,2017/2018,single_club,male,False,Leganés,2,9,0,4.5
+11,1,La Liga,2017/2018,single_club,male,False,Sevilla,2,8,0,4.0
+11,1,La Liga,2017/2018,single_club,male,False,Valencia,2,8,0,4.0
+11,1,La Liga,2017/2018,single_club,male,False,Espanyol,2,7,0,3.5
+11,1,La Liga,2017/2018,single_club,male,False,Celta Vigo,2,7,0,3.5
+11,1,La Liga,2017/2018,single_club,male,False,Villarreal,2,6,0,3.0
+11,1,La Liga,2017/2018,single_club,male,False,Getafe,2,6,0,3.0
+11,1,La Liga,2017/2018,single_club,male,False,Levante UD,1,6,0,6.0
+11,1,La Liga,2017/2018,single_club,male,False,Real Betis,2,4,0,2.0
+11,1,La Liga,2017/2018,single_club,male,False,Atlético Madrid,2,3,0,1.5
+11,1,La Liga,2017/2018,single_club,male,False,Málaga,1,3,0,3.0
+11,1,La Liga,2017/2018,single_club,male,False,Deportivo Alavés,2,2,0,1.0
+11,4,La Liga,2018/2019,single_club,male,False,Barcelona,34,195,0,5.74
+11,4,La Liga,2018/2019,single_club,male,False,Levante UD,2,18,0,9.0
+11,4,La Liga,2018/2019,single_club,male,False,Espanyol,2,13,0,6.5
+11,4,La Liga,2018/2019,single_club,male,False,Real Valladolid,2,11,0,5.5
+11,4,La Liga,2018/2019,single_club,male,False,Sevilla,2,10,0,5.0
+11,4,La Liga,2018/2019,single_club,male,False,Athletic Club,2,9,0,4.5
+11,4,La Liga,2018/2019,single_club,male,False,Real Betis,2,8,0,4.0
+11,4,La Liga,2018/2019,single_club,male,False,Eibar,2,8,0,4.0
+11,4,La Liga,2018/2019,single_club,male,False,Real Madrid,1,8,0,8.0
+11,4,La Liga,2018/2019,single_club,male,False,Getafe,2,7,0,3.5
+11,4,La Liga,2018/2019,single_club,male,False,Villarreal,2,6,0,3.0
+11,4,La Liga,2018/2019,single_club,male,False,Valencia,2,6,0,3.0
+11,4,La Liga,2018/2019,single_club,male,False,Celta Vigo,1,6,0,6.0
+11,4,La Liga,2018/2019,single_club,male,False,Leganés,2,5,0,2.5
+11,4,La Liga,2018/2019,single_club,male,False,Girona,2,5,0,2.5
+11,4,La Liga,2018/2019,single_club,male,False,Huesca,1,4,0,4.0
+11,4,La Liga,2018/2019,single_club,male,False,Rayo Vallecano,1,4,0,4.0
+11,4,La Liga,2018/2019,single_club,male,False,Real Sociedad,2,3,0,1.5
+11,4,La Liga,2018/2019,single_club,male,False,Atlético Madrid,2,3,0,1.5
+11,4,La Liga,2018/2019,single_club,male,False,Deportivo Alavés,2,2,0,1.0
+11,42,La Liga,2019/2020,single_club,male,False,Barcelona,33,161,0,4.88
+11,42,La Liga,2019/2020,single_club,male,False,Real Madrid,2,14,0,7.0
+11,42,La Liga,2019/2020,single_club,male,False,Mallorca,2,13,0,6.5
+11,42,La Liga,2019/2020,single_club,male,False,Sevilla,2,13,0,6.5
+11,42,La Liga,2019/2020,single_club,male,False,Real Sociedad,2,12,0,6.0
+11,42,La Liga,2019/2020,single_club,male,False,Atlético Madrid,2,10,0,5.0
+11,42,La Liga,2019/2020,single_club,male,False,Espanyol,2,8,0,4.0
+11,42,La Liga,2019/2020,single_club,male,False,Villarreal,2,7,0,3.5
+11,42,La Liga,2019/2020,single_club,male,False,Real Valladolid,2,7,0,3.5
+11,42,La Liga,2019/2020,single_club,male,False,Eibar,2,7,0,3.5
+11,42,La Liga,2019/2020,single_club,male,False,Deportivo Alavés,2,6,0,3.0
+11,42,La Liga,2019/2020,single_club,male,False,Celta Vigo,2,5,0,2.5
+11,42,La Liga,2019/2020,single_club,male,False,Levante UD,2,5,0,2.5
+11,42,La Liga,2019/2020,single_club,male,False,Granada,2,4,0,2.0
+11,42,La Liga,2019/2020,single_club,male,False,Getafe,1,3,0,3.0
+11,42,La Liga,2019/2020,single_club,male,False,Leganés,2,2,0,1.0
+11,42,La Liga,2019/2020,single_club,male,False,Valencia,1,2,0,2.0
+11,42,La Liga,2019/2020,single_club,male,False,Osasuna,1,2,0,2.0
+11,42,La Liga,2019/2020,single_club,male,False,Athletic Club,1,2,0,2.0
+11,42,La Liga,2019/2020,single_club,male,False,Real Betis,1,0,0,0.0
+11,90,La Liga,2020/2021,single_club,male,True,Barcelona,35,202,147,5.77
+11,90,La Liga,2020/2021,single_club,male,True,Atlético Madrid,2,15,13,7.5
+11,90,La Liga,2020/2021,single_club,male,True,Real Madrid,2,12,9,6.0
+11,90,La Liga,2020/2021,single_club,male,True,Levante UD,2,12,12,6.0
+11,90,La Liga,2020/2021,single_club,male,True,Villarreal,2,10,7,5.0
+11,90,La Liga,2020/2021,single_club,male,True,Real Betis,2,8,7,4.0
+11,90,La Liga,2020/2021,single_club,male,True,Getafe,2,8,7,4.0
+11,90,La Liga,2020/2021,single_club,male,True,Sevilla,2,8,5,4.0
+11,90,La Liga,2020/2021,single_club,male,True,Deportivo Alavés,2,6,6,3.0
+11,90,La Liga,2020/2021,single_club,male,True,Osasuna,2,6,5,3.0
+11,90,La Liga,2020/2021,single_club,male,True,Athletic Club,2,6,3,3.0
+11,90,La Liga,2020/2021,single_club,male,True,Granada,2,5,5,2.5
+11,90,La Liga,2020/2021,single_club,male,True,Huesca,2,5,4,2.5
+11,90,La Liga,2020/2021,single_club,male,True,Valencia,2,5,5,2.5
+11,90,La Liga,2020/2021,single_club,male,True,Real Valladolid,2,5,3,2.5
+11,90,La Liga,2020/2021,single_club,male,True,Cádiz,2,5,4,2.5
+11,90,La Liga,2020/2021,single_club,male,True,Celta Vigo,2,4,2,2.0
+11,90,La Liga,2020/2021,single_club,male,True,Real Sociedad,2,4,4,2.0
+11,90,La Liga,2020/2021,single_club,male,True,Elche,1,3,2,3.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Paris Saint-Germain,26,130,66,5.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Lens,2,11,7,5.5
+7,108,Ligue 1,2021/2022,single_club,male,True,Lille,2,9,4,4.5
+7,108,Ligue 1,2021/2022,single_club,male,True,Olympique de Marseille,2,8,7,4.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Saint-Étienne,2,8,3,4.0
+7,108,Ligue 1,2021/2022,single_club,male,True,OGC Nice,2,8,3,4.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Nantes,2,8,6,4.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Rennes,2,7,5,3.5
+7,108,Ligue 1,2021/2022,single_club,male,True,Lorient,2,7,4,3.5
+7,108,Ligue 1,2021/2022,single_club,male,True,AS Monaco,1,6,4,6.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Lyon,1,4,2,4.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Bordeaux,1,4,3,4.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Troyes,1,4,4,4.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Stade de Reims,2,3,3,1.5
+7,108,Ligue 1,2021/2022,single_club,male,True,Strasbourg,1,2,2,2.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Clermont Foot,1,2,1,2.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Metz,1,2,2,2.0
+7,108,Ligue 1,2021/2022,single_club,male,True,Montpellier,1,0,0,0.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Paris Saint-Germain,32,170,82,5.31
+7,235,Ligue 1,2022/2023,single_club,male,True,Olympique de Marseille,2,13,10,6.5
+7,235,Ligue 1,2022/2023,single_club,male,True,Stade Brestois,2,11,1,5.5
+7,235,Ligue 1,2022/2023,single_club,male,True,Auxerre,2,11,2,5.5
+7,235,Ligue 1,2022/2023,single_club,male,True,OGC Nice,2,10,5,5.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Lens,1,10,5,10.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Lille,2,8,7,4.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Rennes,2,7,3,3.5
+7,235,Ligue 1,2022/2023,single_club,male,True,Nantes,2,7,5,3.5
+7,235,Ligue 1,2022/2023,single_club,male,True,Angers,2,6,5,3.0
+7,235,Ligue 1,2022/2023,single_club,male,True,AC Ajaccio,2,6,4,3.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Toulouse,2,5,2,2.5
+7,235,Ligue 1,2022/2023,single_club,male,True,Lyon,2,4,4,2.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Strasbourg,1,4,1,4.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Troyes,1,4,3,4.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Stade de Reims,1,3,2,3.0
+7,235,Ligue 1,2022/2023,single_club,male,True,AS Monaco,1,3,3,3.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Lorient,1,3,0,3.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Clermont Foot,2,2,1,1.0
+7,235,Ligue 1,2022/2023,single_club,male,True,Montpellier,2,1,0,0.5
+2,44,Premier League,2003/2004,single_club,male,False,Arsenal,38,202,0,5.32
+2,44,Premier League,2003/2004,single_club,male,False,Liverpool,2,19,0,9.5
+2,44,Premier League,2003/2004,single_club,male,False,Blackburn Rovers,2,14,0,7.0
+2,44,Premier League,2003/2004,single_club,male,False,Chelsea,2,14,0,7.0
+2,44,Premier League,2003/2004,single_club,male,False,Everton,2,13,0,6.5
+2,44,Premier League,2003/2004,single_club,male,False,Leeds United,2,12,0,6.0
+2,44,Premier League,2003/2004,single_club,male,False,Tottenham Hotspur,2,12,0,6.0
+2,44,Premier League,2003/2004,single_club,male,False,Leicester City,2,12,0,6.0
+2,44,Premier League,2003/2004,single_club,male,False,Manchester United,2,11,0,5.5
+2,44,Premier League,2003/2004,single_club,male,False,Southampton,2,11,0,5.5
+2,44,Premier League,2003/2004,single_club,male,False,Birmingham City,2,11,0,5.5
+2,44,Premier League,2003/2004,single_club,male,False,Charlton Athletic,2,11,0,5.5
+2,44,Premier League,2003/2004,single_club,male,False,Newcastle United,2,10,0,5.0
+2,44,Premier League,2003/2004,single_club,male,False,Manchester City,2,9,0,4.5
+2,44,Premier League,2003/2004,single_club,male,False,Wolverhampton Wanderers,2,9,0,4.5
+2,44,Premier League,2003/2004,single_club,male,False,Aston Villa,2,9,0,4.5
+2,44,Premier League,2003/2004,single_club,male,False,Bolton Wanderers,2,9,0,4.5
+2,44,Premier League,2003/2004,single_club,male,False,Fulham,2,6,0,3.0
+2,44,Premier League,2003/2004,single_club,male,False,Middlesbrough,2,6,0,3.0
+2,44,Premier League,2003/2004,single_club,male,False,Portsmouth,2,6,0,3.0
+1267,107,African Cup of Nations,2023,tournament,male,True,Côte d'Ivoire,7,37,0,5.29
+1267,107,African Cup of Nations,2023,tournament,male,True,Cape Verde Islands,5,31,0,6.2
+1267,107,African Cup of Nations,2023,tournament,male,True,Congo DR,7,30,0,4.29
+1267,107,African Cup of Nations,2023,tournament,male,True,Angola,5,27,0,5.4
+1267,107,African Cup of Nations,2023,tournament,male,True,South Africa,7,26,0,3.71
+1267,107,African Cup of Nations,2023,tournament,male,True,Nigeria,7,26,0,3.71
+1267,107,African Cup of Nations,2023,tournament,male,True,Senegal,4,26,0,6.5
+1267,107,African Cup of Nations,2023,tournament,male,True,Algeria,3,24,0,8.0
+1267,107,African Cup of Nations,2023,tournament,male,True,Namibia,4,21,0,5.25
+1267,107,African Cup of Nations,2023,tournament,male,True,Morocco,4,21,0,5.25
+1267,107,African Cup of Nations,2023,tournament,male,True,Mali,5,20,0,4.0
+1267,107,African Cup of Nations,2023,tournament,male,True,Egypt,4,20,0,5.0
+1267,107,African Cup of Nations,2023,tournament,male,True,Cameroon,4,20,0,5.0
+1267,107,African Cup of Nations,2023,tournament,male,True,Tunisia,3,17,0,5.67
+1267,107,African Cup of Nations,2023,tournament,male,True,Mauritania,4,16,0,4.0
+1267,107,African Cup of Nations,2023,tournament,male,True,Gambia,3,16,0,5.33
+1267,107,African Cup of Nations,2023,tournament,male,True,Mozambique,3,14,0,4.67
+1267,107,African Cup of Nations,2023,tournament,male,True,Guinea,5,13,0,2.6
+1267,107,African Cup of Nations,2023,tournament,male,True,Burkina Faso,4,12,0,3.0
+1267,107,African Cup of Nations,2023,tournament,male,True,Guinea-Bissau,3,12,0,4.0
+1267,107,African Cup of Nations,2023,tournament,male,True,Ghana,3,9,0,3.0
+1267,107,African Cup of Nations,2023,tournament,male,True,Equatorial Guinea,4,8,0,2.0
+1267,107,African Cup of Nations,2023,tournament,male,True,Zambia,3,8,0,2.67
+1267,107,African Cup of Nations,2023,tournament,male,True,Tanzania,3,6,0,2.0
+16,276,Champions League,1970/1971,tournament,male,False,Ajax,1,7,0,7.0
+16,276,Champions League,1970/1971,tournament,male,False,Panathinaikos,1,4,0,4.0
+16,71,Champions League,1971/1972,tournament,male,False,Ajax,1,9,0,9.0
+16,71,Champions League,1971/1972,tournament,male,False,Inter Milan,1,3,0,3.0
+16,277,Champions League,1972/1973,tournament,male,False,Ajax,1,4,0,4.0
+16,277,Champions League,1972/1973,tournament,male,False,Juventus,1,4,0,4.0
+16,76,Champions League,1999/2000,tournament,male,False,Fiorentina,1,4,0,4.0
+16,76,Champions League,1999/2000,tournament,male,False,Manchester United,1,2,0,2.0
+16,44,Champions League,2003/2004,tournament,male,False,AS Monaco,1,6,0,6.0
+16,44,Champions League,2003/2004,tournament,male,False,FC Porto,1,2,0,2.0
+16,37,Champions League,2004/2005,tournament,male,False,AC Milan,1,10,0,10.0
+16,37,Champions League,2004/2005,tournament,male,False,Liverpool,1,4,0,4.0
+16,39,Champions League,2006/2007,tournament,male,False,Liverpool,1,6,0,6.0
+16,39,Champions League,2006/2007,tournament,male,False,AC Milan,1,4,0,4.0
+16,41,Champions League,2008/2009,tournament,male,False,Manchester United,1,7,0,7.0
+16,41,Champions League,2008/2009,tournament,male,False,Barcelona,1,4,0,4.0
+16,21,Champions League,2009/2010,tournament,male,False,Bayern Munich,1,6,0,6.0
+16,21,Champions League,2009/2010,tournament,male,False,Inter Milan,1,2,0,2.0
+16,22,Champions League,2010/2011,tournament,male,False,Barcelona,1,6,0,6.0
+16,22,Champions League,2010/2011,tournament,male,False,Manchester United,1,0,0,0.0
+16,23,Champions League,2011/2012,tournament,male,False,Bayern Munich,1,20,0,20.0
+16,23,Champions League,2011/2012,tournament,male,False,Chelsea,1,1,0,1.0
+16,24,Champions League,2012/2013,tournament,male,False,Bayern Munich,1,8,0,8.0
+16,24,Champions League,2012/2013,tournament,male,False,Borussia Dortmund,1,6,0,6.0
+16,25,Champions League,2013/2014,tournament,male,False,Real Madrid,1,9,0,9.0
+16,25,Champions League,2013/2014,tournament,male,False,Atlético Madrid,1,9,0,9.0
+16,26,Champions League,2014/2015,tournament,male,False,Juventus,1,8,0,8.0
+16,26,Champions League,2014/2015,tournament,male,False,Barcelona,1,6,0,6.0
+16,27,Champions League,2015/2016,tournament,male,False,Real Madrid,1,7,0,7.0
+16,27,Champions League,2015/2016,tournament,male,False,Atlético Madrid,1,6,0,6.0
+16,2,Champions League,2016/2017,tournament,male,False,Juventus,1,1,0,1.0
+16,2,Champions League,2016/2017,tournament,male,False,Real Madrid,1,1,0,1.0
+16,1,Champions League,2017/2018,tournament,male,False,Real Madrid,1,9,0,9.0
+16,1,Champions League,2017/2018,tournament,male,False,Liverpool,1,5,0,5.0
+16,4,Champions League,2018/2019,tournament,male,False,Liverpool,1,9,0,9.0
+16,4,Champions League,2018/2019,tournament,male,False,Tottenham Hotspur,1,8,0,8.0
+223,282,Copa America,2024,tournament,male,False,Uruguay,6,32,0,5.33
+223,282,Copa America,2024,tournament,male,False,Argentina,6,32,0,5.33
+223,282,Copa America,2024,tournament,male,False,Colombia,6,26,0,4.33
+223,282,Copa America,2024,tournament,male,False,Canada,6,25,0,4.17
+223,282,Copa America,2024,tournament,male,False,Brazil,4,23,0,5.75
+223,282,Copa America,2024,tournament,male,False,Venezuela,4,23,0,5.75
+223,282,Copa America,2024,tournament,male,False,Jamaica,3,20,0,6.67
+223,282,Copa America,2024,tournament,male,False,Mexico,3,19,0,6.33
+223,282,Copa America,2024,tournament,male,False,Ecuador,4,17,0,4.25
+223,282,Copa America,2024,tournament,male,False,Paraguay,3,13,0,4.33
+223,282,Copa America,2024,tournament,male,False,Panama,4,9,0,2.25
+223,282,Copa America,2024,tournament,male,False,United States,3,9,0,3.0
+223,282,Copa America,2024,tournament,male,False,Chile,3,7,0,2.33
+223,282,Copa America,2024,tournament,male,False,Peru,3,6,0,2.0
+223,282,Copa America,2024,tournament,male,False,Bolivia,3,6,0,2.0
+223,282,Copa America,2024,tournament,male,False,Costa Rica,3,4,0,1.33
+87,279,Copa del Rey,1977/1978,tournament,male,False,Las Palmas,1,2,0,2.0
+87,279,Copa del Rey,1977/1978,tournament,male,False,Barcelona,1,1,0,1.0
+87,268,Copa del Rey,1982/1983,tournament,male,False,Barcelona,1,6,0,6.0
+87,268,Copa del Rey,1982/1983,tournament,male,False,Real Madrid,1,1,0,1.0
+87,84,Copa del Rey,1983/1984,tournament,male,False,Barcelona,1,9,0,9.0
+87,84,Copa del Rey,1983/1984,tournament,male,False,Athletic Club,1,4,0,4.0
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Manchester City WFC,16,114,0,7.12
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Chelsea FCW,15,103,0,6.87
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Arsenal WFC,15,86,0,5.73
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Reading WFC,14,81,0,5.79
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Manchester United W,14,74,0,5.29
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Birmingham City WFC,13,68,0,5.23
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Liverpool WFC,14,65,0,4.64
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Everton LFC,14,60,0,4.29
+37,42,FA Women's Super League,2019/2020,tournament,female,False,West Ham United LFC,14,55,0,3.93
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Brighton & Hove Albion WFC,16,52,0,3.25
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Tottenham Hotspur Women,15,47,0,3.13
+37,42,FA Women's Super League,2019/2020,tournament,female,False,Bristol City WFC,14,34,0,2.43
+1470,274,FIFA U20 World Cup,1979,tournament,male,False,Argentina U20,1,8,0,8.0
+1470,274,FIFA U20 World Cup,1979,tournament,male,False,Soviet Union U20,1,2,0,2.0
+43,269,FIFA World Cup,1958,tournament,male,False,Brazil,2,21,0,10.5
+43,269,FIFA World Cup,1958,tournament,male,False,Sweden,1,8,0,8.0
+43,269,FIFA World Cup,1958,tournament,male,False,France,1,5,0,5.0
+43,270,FIFA World Cup,1962,tournament,male,False,Brazil,1,7,0,7.0
+43,270,FIFA World Cup,1962,tournament,male,False,Mexico,1,2,0,2.0
+43,272,FIFA World Cup,1970,tournament,male,False,Brazil,6,34,0,5.67
+43,272,FIFA World Cup,1970,tournament,male,False,Peru,1,6,0,6.0
+43,272,FIFA World Cup,1970,tournament,male,False,Italy,1,6,0,6.0
+43,272,FIFA World Cup,1970,tournament,male,False,Czechoslovakia,1,6,0,6.0
+43,272,FIFA World Cup,1970,tournament,male,False,England,1,4,0,4.0
+43,272,FIFA World Cup,1970,tournament,male,False,Romania,1,4,0,4.0
+43,272,FIFA World Cup,1970,tournament,male,False,Uruguay,1,2,0,2.0
+43,51,FIFA World Cup,1974,tournament,male,False,Netherlands,5,29,0,5.8
+43,51,FIFA World Cup,1974,tournament,male,False,Germany,2,20,0,10.0
+43,51,FIFA World Cup,1974,tournament,male,False,German DR,2,7,0,3.5
+43,51,FIFA World Cup,1974,tournament,male,False,Sweden,1,2,0,2.0
+43,51,FIFA World Cup,1974,tournament,male,False,Brazil,1,1,0,1.0
+43,51,FIFA World Cup,1974,tournament,male,False,Argentina,1,1,0,1.0
+43,54,FIFA World Cup,1986,tournament,male,False,Argentina,3,18,0,6.0
+43,54,FIFA World Cup,1986,tournament,male,False,Germany,1,6,0,6.0
+43,54,FIFA World Cup,1986,tournament,male,False,England,1,6,0,6.0
+43,54,FIFA World Cup,1986,tournament,male,False,Belgium,1,5,0,5.0
+43,55,FIFA World Cup,1990,tournament,male,False,Brazil,1,11,0,11.0
+43,55,FIFA World Cup,1990,tournament,male,False,Argentina,1,4,0,4.0
+43,3,FIFA World Cup,2018,tournament,male,False,Brazil,5,41,0,8.2
+43,3,FIFA World Cup,2018,tournament,male,False,Croatia,7,40,0,5.71
+43,3,FIFA World Cup,2018,tournament,male,False,England,7,39,0,5.57
+43,3,FIFA World Cup,2018,tournament,male,False,Belgium,7,35,0,5.0
+43,3,FIFA World Cup,2018,tournament,male,False,Russia,5,26,0,5.2
+43,3,FIFA World Cup,2018,tournament,male,False,Switzerland,4,26,0,6.5
+43,3,FIFA World Cup,2018,tournament,male,False,Argentina,4,24,0,6.0
+43,3,FIFA World Cup,2018,tournament,male,False,Spain,4,24,0,6.0
+43,3,FIFA World Cup,2018,tournament,male,False,Portugal,4,22,0,5.5
+43,3,FIFA World Cup,2018,tournament,male,False,France,7,21,0,3.0
+43,3,FIFA World Cup,2018,tournament,male,False,Mexico,4,19,0,4.75
+43,3,FIFA World Cup,2018,tournament,male,False,Germany,3,19,0,6.33
+43,3,FIFA World Cup,2018,tournament,male,False,Uruguay,5,18,0,3.6
+43,3,FIFA World Cup,2018,tournament,male,False,Denmark,4,18,0,4.5
+43,3,FIFA World Cup,2018,tournament,male,False,Japan,4,17,0,4.25
+43,3,FIFA World Cup,2018,tournament,male,False,Poland,3,17,0,5.67
+43,3,FIFA World Cup,2018,tournament,male,False,Iceland,3,17,0,5.67
+43,3,FIFA World Cup,2018,tournament,male,False,Sweden,5,16,0,3.2
+43,3,FIFA World Cup,2018,tournament,male,False,South Korea,3,15,0,5.0
+43,3,FIFA World Cup,2018,tournament,male,False,Australia,3,14,0,4.67
+43,3,FIFA World Cup,2018,tournament,male,False,Colombia,4,13,0,3.25
+43,3,FIFA World Cup,2018,tournament,male,False,Nigeria,3,13,0,4.33
+43,3,FIFA World Cup,2018,tournament,male,False,Morocco,3,13,0,4.33
+43,3,FIFA World Cup,2018,tournament,male,False,Serbia,3,12,0,4.0
+43,3,FIFA World Cup,2018,tournament,male,False,Tunisia,3,10,0,3.33
+43,3,FIFA World Cup,2018,tournament,male,False,Saudi Arabia,3,10,0,3.33
+43,3,FIFA World Cup,2018,tournament,male,False,Senegal,3,9,0,3.0
+43,3,FIFA World Cup,2018,tournament,male,False,Costa Rica,3,9,0,3.0
+43,3,FIFA World Cup,2018,tournament,male,False,Peru,3,8,0,2.67
+43,3,FIFA World Cup,2018,tournament,male,False,Panama,3,5,0,1.67
+43,3,FIFA World Cup,2018,tournament,male,False,Egypt,3,5,0,1.67
+43,3,FIFA World Cup,2018,tournament,male,False,Iran,3,4,0,1.33
+43,106,FIFA World Cup,2022,tournament,male,True,France,7,38,14,5.43
+43,106,FIFA World Cup,2022,tournament,male,True,Argentina,7,38,14,5.43
+43,106,FIFA World Cup,2022,tournament,male,True,Brazil,5,36,17,7.2
+43,106,FIFA World Cup,2022,tournament,male,True,Croatia,7,30,16,4.29
+43,106,FIFA World Cup,2022,tournament,male,True,Portugal,5,28,12,5.6
+43,106,FIFA World Cup,2022,tournament,male,True,England,5,25,13,5.0
+43,106,FIFA World Cup,2022,tournament,male,True,Germany,3,25,17,8.33
+43,106,FIFA World Cup,2022,tournament,male,True,South Korea,4,24,18,6.0
+43,106,FIFA World Cup,2022,tournament,male,True,United States,4,22,15,5.5
+43,106,FIFA World Cup,2022,tournament,male,True,Senegal,4,21,7,5.25
+43,106,FIFA World Cup,2022,tournament,male,True,Spain,4,21,6,5.25
+43,106,FIFA World Cup,2022,tournament,male,True,Tunisia,3,21,7,7.0
+43,106,FIFA World Cup,2022,tournament,male,True,Denmark,3,21,10,7.0
+43,106,FIFA World Cup,2022,tournament,male,True,Switzerland,4,20,13,5.0
+43,106,FIFA World Cup,2022,tournament,male,True,Netherlands,5,19,10,3.8
+43,106,FIFA World Cup,2022,tournament,male,True,Japan,4,19,11,4.75
+43,106,FIFA World Cup,2022,tournament,male,True,Belgium,3,17,11,5.67
+43,106,FIFA World Cup,2022,tournament,male,True,Mexico,3,16,10,5.33
+43,106,FIFA World Cup,2022,tournament,male,True,Ghana,3,13,8,4.33
+43,106,FIFA World Cup,2022,tournament,male,True,Morocco,7,12,5,1.71
+43,106,FIFA World Cup,2022,tournament,male,True,Canada,3,12,8,4.0
+43,106,FIFA World Cup,2022,tournament,male,True,Cameroon,3,12,10,4.0
+43,106,FIFA World Cup,2022,tournament,male,True,Poland,4,11,7,2.75
+43,106,FIFA World Cup,2022,tournament,male,True,Ecuador,3,11,7,3.67
+43,106,FIFA World Cup,2022,tournament,male,True,Qatar,3,9,4,3.0
+43,106,FIFA World Cup,2022,tournament,male,True,Serbia,3,9,5,3.0
+43,106,FIFA World Cup,2022,tournament,male,True,Australia,4,8,6,2.0
+43,106,FIFA World Cup,2022,tournament,male,True,Iran,3,8,4,2.67
+43,106,FIFA World Cup,2022,tournament,male,True,Uruguay,3,8,4,2.67
+43,106,FIFA World Cup,2022,tournament,male,True,Saudi Arabia,3,8,5,2.67
+43,106,FIFA World Cup,2022,tournament,male,True,Wales,3,6,5,2.0
+43,106,FIFA World Cup,2022,tournament,male,True,Costa Rica,3,1,1,0.33
+11,278,La Liga,1973/1974,tournament,male,False,Barcelona,1,5,0,5.0
+11,278,La Liga,1973/1974,tournament,male,False,Real Madrid,1,4,0,4.0
+11,37,La Liga,2004/2005,tournament,male,False,Barcelona,7,59,0,8.43
+11,37,La Liga,2004/2005,tournament,male,False,Albacete,2,8,0,4.0
+11,37,La Liga,2004/2005,tournament,male,False,Espanyol,1,5,0,5.0
+11,37,La Liga,2004/2005,tournament,male,False,Levante UD,1,4,0,4.0
+11,37,La Liga,2004/2005,tournament,male,False,Getafe,1,4,0,4.0
+11,37,La Liga,2004/2005,tournament,male,False,Osasuna,1,3,0,3.0
+11,37,La Liga,2004/2005,tournament,male,False,Málaga,1,2,0,2.0
+81,275,Liga Profesional,1981,tournament,male,False,Boca Juniors,1,5,0,5.0
+81,275,Liga Profesional,1981,tournament,male,False,River Plate,1,3,0,3.0
+81,48,Liga Profesional,1997/1998,tournament,male,False,Boca Juniors,1,6,0,6.0
+81,48,Liga Profesional,1997/1998,tournament,male,False,River Plate,1,5,0,5.0
+44,107,Major League Soccer,2023,tournament,male,True,Inter Miami,6,22,6,3.67
+44,107,Major League Soccer,2023,tournament,male,True,New York Red Bulls,1,10,9,10.0
+44,107,Major League Soccer,2023,tournament,male,True,LAFC,1,9,7,9.0
+44,107,Major League Soccer,2023,tournament,male,True,Cincinnati,1,5,0,5.0
+44,107,Major League Soccer,2023,tournament,male,True,Charlotte,1,4,0,4.0
+44,107,Major League Soccer,2023,tournament,male,True,Toronto FC,1,4,0,4.0
+44,107,Major League Soccer,2023,tournament,male,True,Nashville SC,1,3,3,3.0
+49,3,NWSL,2018,tournament,female,False,North Carolina Courage,13,74,0,5.69
+49,3,NWSL,2018,tournament,female,False,Orlando Pride,8,54,0,6.75
+49,3,NWSL,2018,tournament,female,False,Seattle Reign,7,34,0,4.86
+49,3,NWSL,2018,tournament,female,False,Washington Spirit,9,31,0,3.44
+49,3,NWSL,2018,tournament,female,False,Utah Royals,9,30,0,3.33
+49,3,NWSL,2018,tournament,female,False,NJ/NY Gotham FC,7,26,0,3.71
+49,3,NWSL,2018,tournament,female,False,Portland Thorns,7,26,0,3.71
+49,3,NWSL,2018,tournament,female,False,Chicago Red Stars,7,26,0,3.71
+49,3,NWSL,2018,tournament,female,False,Houston Dash,5,17,0,3.4
+116,68,North American League,1977,tournament,male,False,NY Cosmos,1,11,0,11.0
+116,68,North American League,1977,tournament,male,False,Seattle Sounders,1,6,0,6.0
+12,86,Serie A,1986/1987,tournament,male,False,Napoli,1,13,0,13.0
+12,86,Serie A,1986/1987,tournament,male,False,Juventus,1,8,0,8.0
+55,43,UEFA Euro,2020,tournament,male,True,Spain,6,47,29,7.83
+55,43,UEFA Euro,2020,tournament,male,True,Denmark,6,39,24,6.5
+55,43,UEFA Euro,2020,tournament,male,True,Switzerland,5,36,16,7.2
+55,43,UEFA Euro,2020,tournament,male,True,Italy,7,31,24,4.43
+55,43,UEFA Euro,2020,tournament,male,True,England,7,29,26,4.14
+55,43,UEFA Euro,2020,tournament,male,True,Czech Republic,5,28,9,5.6
+55,43,UEFA Euro,2020,tournament,male,True,Austria,4,21,9,5.25
+55,43,UEFA Euro,2020,tournament,male,True,Belgium,5,20,12,4.0
+55,43,UEFA Euro,2020,tournament,male,True,Sweden,4,20,13,5.0
+55,43,UEFA Euro,2020,tournament,male,True,Netherlands,4,20,9,5.0
+55,43,UEFA Euro,2020,tournament,male,True,Turkey,3,20,9,6.67
+55,43,UEFA Euro,2020,tournament,male,True,Scotland,3,18,11,6.0
+55,43,UEFA Euro,2020,tournament,male,True,Germany,4,17,12,4.25
+55,43,UEFA Euro,2020,tournament,male,True,Poland,3,16,12,5.33
+55,43,UEFA Euro,2020,tournament,male,True,Ukraine,5,15,7,3.0
+55,43,UEFA Euro,2020,tournament,male,True,Portugal,4,15,5,3.75
+55,43,UEFA Euro,2020,tournament,male,True,France,4,15,9,3.75
+55,43,UEFA Euro,2020,tournament,male,True,Wales,4,13,4,3.25
+55,43,UEFA Euro,2020,tournament,male,True,Croatia,4,11,5,2.75
+55,43,UEFA Euro,2020,tournament,male,True,North Macedonia,3,10,4,3.33
+55,43,UEFA Euro,2020,tournament,male,True,Russia,3,9,4,3.0
+55,43,UEFA Euro,2020,tournament,male,True,Slovakia,3,8,2,2.67
+55,43,UEFA Euro,2020,tournament,male,True,Hungary,3,2,2,0.67
+55,43,UEFA Euro,2020,tournament,male,True,Finland,3,1,1,0.33
+55,282,UEFA Euro,2024,tournament,male,True,Portugal,5,47,24,9.4
+55,282,UEFA Euro,2024,tournament,male,True,Spain,7,45,20,6.43
+55,282,UEFA Euro,2024,tournament,male,True,Germany,5,36,22,7.2
+55,282,UEFA Euro,2024,tournament,male,True,France,6,34,20,5.67
+55,282,UEFA Euro,2024,tournament,male,True,Netherlands,6,32,10,5.33
+55,282,UEFA Euro,2024,tournament,male,True,Turkey,5,32,15,6.4
+55,282,UEFA Euro,2024,tournament,male,True,Denmark,4,27,12,6.75
+55,282,UEFA Euro,2024,tournament,male,True,England,7,24,16,3.43
+55,282,UEFA Euro,2024,tournament,male,True,Italy,4,24,13,6.0
+55,282,UEFA Euro,2024,tournament,male,True,Switzerland,5,22,21,4.4
+55,282,UEFA Euro,2024,tournament,male,True,Austria,4,21,13,5.25
+55,282,UEFA Euro,2024,tournament,male,True,Belgium,4,21,14,5.25
+55,282,UEFA Euro,2024,tournament,male,True,Slovakia,4,17,15,4.25
+55,282,UEFA Euro,2024,tournament,male,True,Romania,4,15,8,3.75
+55,282,UEFA Euro,2024,tournament,male,True,Hungary,3,15,8,5.0
+55,282,UEFA Euro,2024,tournament,male,True,Georgia,4,14,9,3.5
+55,282,UEFA Euro,2024,tournament,male,True,Ukraine,3,14,4,4.67
+55,282,UEFA Euro,2024,tournament,male,True,Czech Republic,3,14,11,4.67
+55,282,UEFA Euro,2024,tournament,male,True,Slovenia,4,13,7,3.25
+55,282,UEFA Euro,2024,tournament,male,True,Serbia,3,13,9,4.33
+55,282,UEFA Euro,2024,tournament,male,True,Poland,3,10,3,3.33
+55,282,UEFA Euro,2024,tournament,male,True,Scotland,3,7,6,2.33
+55,282,UEFA Euro,2024,tournament,male,True,Albania,3,6,5,2.0
+55,282,UEFA Euro,2024,tournament,male,True,Croatia,3,5,3,1.67
+35,75,UEFA Europa League,1988/1989,tournament,male,False,Napoli,3,20,0,6.67
+35,75,UEFA Europa League,1988/1989,tournament,male,False,Bayern Munich,1,8,0,8.0
+35,75,UEFA Europa League,1988/1989,tournament,male,False,Juventus W,1,7,0,7.0
+35,75,UEFA Europa League,1988/1989,tournament,male,False,VfB Stuttgart,1,0,0,0.0
+53,106,UEFA Women's Euro,2022,tournament,female,True,Germany Women's,6,42,19,7.0
+53,106,UEFA Women's Euro,2022,tournament,female,True,Spain Women's,4,40,29,10.0
+53,106,UEFA Women's Euro,2022,tournament,female,True,Sweden Women's,5,35,27,7.0
+53,106,UEFA Women's Euro,2022,tournament,female,True,England Women's,6,33,17,5.5
+53,106,UEFA Women's Euro,2022,tournament,female,True,France Women's,5,31,23,6.2
+53,106,UEFA Women's Euro,2022,tournament,female,True,Italy Women's,3,25,21,8.33
+53,106,UEFA Women's Euro,2022,tournament,female,True,Austria Women's,4,22,14,5.5
+53,106,UEFA Women's Euro,2022,tournament,female,True,Netherlands Women's,4,17,14,4.25
+53,106,UEFA Women's Euro,2022,tournament,female,True,Norway Women's,3,17,13,5.67
+53,106,UEFA Women's Euro,2022,tournament,female,True,Iceland Women's,3,17,16,5.67
+53,106,UEFA Women's Euro,2022,tournament,female,True,Portugal Women's,3,15,10,5.0
+53,106,UEFA Women's Euro,2022,tournament,female,True,Denmark Women's,3,12,10,4.0
+53,106,UEFA Women's Euro,2022,tournament,female,True,Switzerland Women's,3,10,10,3.33
+53,106,UEFA Women's Euro,2022,tournament,female,True,Belgium Women's,4,6,2,1.5
+53,106,UEFA Women's Euro,2022,tournament,female,True,Northern Ireland W,3,4,4,1.33
+53,106,UEFA Women's Euro,2022,tournament,female,True,WNT Finland,3,1,1,0.33
+53,315,UEFA Women's Euro,2025,tournament,female,True,Spain Women's,6,49,30,8.17
+53,315,UEFA Women's Euro,2025,tournament,female,True,England Women's,6,35,21,5.83
+53,315,UEFA Women's Euro,2025,tournament,female,True,Germany Women's,5,27,20,5.4
+53,315,UEFA Women's Euro,2025,tournament,female,True,Norway Women's,4,27,19,6.75
+53,315,UEFA Women's Euro,2025,tournament,female,True,Sweden Women's,4,27,19,6.75
+53,315,UEFA Women's Euro,2025,tournament,female,True,Italy Women's,5,25,14,5.0
+53,315,UEFA Women's Euro,2025,tournament,female,True,Switzerland Women's,4,17,7,4.25
+53,315,UEFA Women's Euro,2025,tournament,female,True,France Women's,4,16,9,4.0
+53,315,UEFA Women's Euro,2025,tournament,female,True,WNT Finland,3,16,13,5.33
+53,315,UEFA Women's Euro,2025,tournament,female,True,Netherlands Women's,3,13,8,4.33
+53,315,UEFA Women's Euro,2025,tournament,female,True,Denmark Women's,3,12,11,4.0
+53,315,UEFA Women's Euro,2025,tournament,female,True,Portugal Women's,3,10,6,3.33
+53,315,UEFA Women's Euro,2025,tournament,female,True,Wales W,3,9,6,3.0
+53,315,UEFA Women's Euro,2025,tournament,female,True,Belgium Women's,3,8,3,2.67
+53,315,UEFA Women's Euro,2025,tournament,female,True,Poland Women's,3,7,4,2.33
+53,315,UEFA Women's Euro,2025,tournament,female,True,Iceland Women's,3,7,5,2.33
+72,30,Women's World Cup,2019,tournament,female,False,United States Women's,7,45,0,6.43
+72,30,Women's World Cup,2019,tournament,female,False,France Women's,5,45,0,9.0
+72,30,Women's World Cup,2019,tournament,female,False,Sweden Women's,7,38,0,5.43
+72,30,Women's World Cup,2019,tournament,female,False,England Women's,7,37,0,5.29
+72,30,Women's World Cup,2019,tournament,female,False,Germany Women's,5,36,0,7.2
+72,30,Women's World Cup,2019,tournament,female,False,Norway Women's,5,27,0,5.4
+72,30,Women's World Cup,2019,tournament,female,False,Canada Women's,4,27,0,6.75
+72,30,Women's World Cup,2019,tournament,female,False,Brazil Women's,4,24,0,6.0
+72,30,Women's World Cup,2019,tournament,female,False,Australia Women's,4,23,0,5.75
+72,30,Women's World Cup,2019,tournament,female,False,Spain Women's,4,22,0,5.5
+72,30,Women's World Cup,2019,tournament,female,False,Netherlands Women's,7,19,0,2.71
+72,30,Women's World Cup,2019,tournament,female,False,China PR Women's,4,19,0,4.75
+72,30,Women's World Cup,2019,tournament,female,False,Japan Women's,4,17,0,4.25
+72,30,Women's World Cup,2019,tournament,female,False,Italy Women's,5,16,0,3.2
+72,30,Women's World Cup,2019,tournament,female,False,Nigeria Women's,4,15,0,3.75
+72,30,Women's World Cup,2019,tournament,female,False,Scotland W,3,13,0,4.33
+72,30,Women's World Cup,2019,tournament,female,False,Cameroon W,4,12,0,3.0
+72,30,Women's World Cup,2019,tournament,female,False,Korea Republic Women's,3,11,0,3.67
+72,30,Women's World Cup,2019,tournament,female,False,Jamaica Women's,3,8,0,2.67
+72,30,Women's World Cup,2019,tournament,female,False,South Africa Women's,3,6,0,2.0
+72,30,Women's World Cup,2019,tournament,female,False,New Zealand Women's,3,6,0,2.0
+72,30,Women's World Cup,2019,tournament,female,False,Chile Women's,3,5,0,1.67
+72,30,Women's World Cup,2019,tournament,female,False,Thailand W,3,3,0,1.0
+72,30,Women's World Cup,2019,tournament,female,False,Argentina Women's,3,1,0,0.33
+72,107,Women's World Cup,2023,tournament,female,True,Spain Women's,7,63,38,9.0
+72,107,Women's World Cup,2023,tournament,female,True,Australia Women's,7,46,30,6.57
+72,107,Women's World Cup,2023,tournament,female,True,France Women's,5,40,30,8.0
+72,107,Women's World Cup,2023,tournament,female,True,England Women's,7,39,25,5.57
+72,107,Women's World Cup,2023,tournament,female,True,United States Women's,4,35,13,8.75
+72,107,Women's World Cup,2023,tournament,female,True,Sweden Women's,7,33,20,4.71
+72,107,Women's World Cup,2023,tournament,female,True,Japan Women's,5,25,17,5.0
+72,107,Women's World Cup,2023,tournament,female,True,Colombia Women's,5,23,20,4.6
+72,107,Women's World Cup,2023,tournament,female,True,Brazil Women's,3,22,13,7.33
+72,107,Women's World Cup,2023,tournament,female,True,Netherlands Women's,5,21,18,4.2
+72,107,Women's World Cup,2023,tournament,female,True,New Zealand Women's,3,20,10,6.67
+72,107,Women's World Cup,2023,tournament,female,True,Norway Women's,4,18,14,4.5
+72,107,Women's World Cup,2023,tournament,female,True,Nigeria Women's,4,16,10,4.0
+72,107,Women's World Cup,2023,tournament,female,True,Denmark Women's,4,15,13,3.75
+72,107,Women's World Cup,2023,tournament,female,True,Canada Women's,3,15,14,5.0
+72,107,Women's World Cup,2023,tournament,female,True,Jamaica Women's,4,14,13,3.5
+72,107,Women's World Cup,2023,tournament,female,True,South Africa Women's,4,14,9,3.5
+72,107,Women's World Cup,2023,tournament,female,True,Haiti Women's,3,14,8,4.67
+72,107,Women's World Cup,2023,tournament,female,True,Republic of Ireland Women's,3,14,12,4.67
+72,107,Women's World Cup,2023,tournament,female,True,Italy Women's,3,13,8,4.33
+72,107,Women's World Cup,2023,tournament,female,True,Germany Women's,3,12,11,4.0
+72,107,Women's World Cup,2023,tournament,female,True,Morocco Women's,4,11,6,2.75
+72,107,Women's World Cup,2023,tournament,female,True,Korea Republic Women's,3,11,7,3.67
+72,107,Women's World Cup,2023,tournament,female,True,Zambia W,3,11,6,3.67
+72,107,Women's World Cup,2023,tournament,female,True,Portugal Women's,3,11,7,3.67
+72,107,Women's World Cup,2023,tournament,female,True,China PR Women's,3,11,7,3.67
+72,107,Women's World Cup,2023,tournament,female,True,Switzerland Women's,4,9,8,2.25
+72,107,Women's World Cup,2023,tournament,female,True,Panama Women's,3,8,7,2.67
+72,107,Women's World Cup,2023,tournament,female,True,Argentina Women's,3,7,5,2.33
+72,107,Women's World Cup,2023,tournament,female,True,Vietnam Women's,3,4,3,1.33
+72,107,Women's World Cup,2023,tournament,female,True,Costa Rica Women's,3,4,2,1.33
+72,107,Women's World Cup,2023,tournament,female,True,Philippines Women's,3,3,2,1.0

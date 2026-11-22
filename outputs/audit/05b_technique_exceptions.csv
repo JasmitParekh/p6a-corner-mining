@@ -1,0 +1,1430 @@
+competition_id,season_id,competition,season,match_id,corner_id,team,minute,second,pass_height,pass_length,end_x,end_y,delivery_category
+37,4,FA Women's Super League,2018/2019,19714,e7b55644-779a-4a10-88ed-8b7b5ba0b174,Manchester City WFC,20,1,High Pass,79.9062,108.0,79.0,short
+37,4,FA Women's Super League,2018/2019,19714,4e862f17-f052-4901-9129-271b5ed4ffa1,Chelsea FCW,40,39,High Pass,65.0,120.0,66.0,short
+37,4,FA Women's Super League,2018/2019,19714,44eeb5df-deae-43f6-901a-594775514870,Chelsea FCW,44,49,High Pass,37.64306,109.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19714,ce4d1f9f-1c03-4e4f-a088-5aa270049fa4,Manchester City WFC,55,19,High Pass,49.0408,106.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19714,bef09cb2-c820-4076-8921-b3bc4e043bb7,Manchester City WFC,61,26,High Pass,50.289165,105.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19714,ea75adb5-583d-41c1-bd5d-1922e4997770,Manchester City WFC,71,12,High Pass,47.539455,102.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19714,ac5866dc-0b64-4f00-bfb0-e88d38d2e073,Manchester City WFC,74,27,High Pass,45.122055,110.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19714,d472efac-e7d4-46b1-bab1-6092a0c32b48,Manchester City WFC,75,8,High Pass,44.27189,106.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19715,268b7c24-6e0b-460f-89f4-d65163714712,Brighton & Hove Albion WFC,3,32,High Pass,52.23983,115.0,53.0,unknown
+37,4,FA Women's Super League,2018/2019,19715,c0ec2362-5c2a-4f98-b510-f66d4b32c3d1,Brighton & Hove Albion WFC,18,45,High Pass,42.107006,117.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19715,5ec8fcec-6681-4b26-8828-e7cbfd6fdb3d,Bristol City WFC,42,46,High Pass,79.51101,111.0,79.0,short
+37,4,FA Women's Super League,2018/2019,19715,782d9a46-a184-4e0a-a807-ef44e0a59c04,Brighton & Hove Albion WFC,53,30,High Pass,41.59327,113.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19715,6a22d393-ba02-4f24-8fab-63ce707cb5f8,Bristol City WFC,77,44,High Pass,32.0,120.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19715,1db62742-1d2a-4920-b3df-c939a2123eb9,Bristol City WFC,79,34,High Pass,74.330345,113.0,75.0,short
+37,4,FA Women's Super League,2018/2019,19715,ef64dcd7-5e38-4091-8f87-5f14c28abf56,Brighton & Hove Albion WFC,84,46,High Pass,39.217342,107.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19715,8e5f4cd1-f865-4f66-9d6c-524dcf88e9b6,Brighton & Hove Albion WFC,85,22,High Pass,45.39824,114.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19716,fe3bce1e-b27a-45ce-9192-840244bb0458,Yeovil Town LFC,29,44,High Pass,39.051247,111.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19716,886ae73a-b40e-4914-93ea-7186518bf021,Yeovil Town LFC,38,2,High Pass,58.137768,116.0,58.0,unknown
+37,4,FA Women's Super League,2018/2019,19716,0fd65d92-848d-4431-8c5a-efff19c8582a,Reading WFC,47,22,High Pass,41.303753,115.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19716,896d90c0-da96-488a-9f72-4063f636c9ff,Reading WFC,73,23,High Pass,45.891174,111.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,bf45d9dc-e5cd-4262-a776-9673187e984e,Arsenal WFC,16,59,High Pass,44.922153,107.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,e2117932-27cf-4b32-a7ff-162b403d96f9,Arsenal WFC,19,19,High Pass,48.052055,110.0,48.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,91ab02b4-3d64-44b4-81e6-d7458ea4b580,Liverpool WFC,21,22,High Pass,40.112343,117.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,fd9f0b71-e4a4-4e91-9d40-387146e540d8,Arsenal WFC,22,37,High Pass,44.553337,113.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,05d35a32-eff1-44c0-9b08-9ac76faecb4d,Arsenal WFC,25,22,High Pass,41.231056,110.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,fa41fc55-3bbd-4253-a4cd-57998cbca561,Liverpool WFC,29,31,High Pass,44.181442,116.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,0574189b-2d4c-4e36-b3ca-ff44edc2fc0d,Arsenal WFC,36,49,High Pass,37.12142,117.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,2c9cbea4-498e-435e-ab2d-469be0cdbdb4,Arsenal WFC,40,24,High Pass,42.755116,112.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,bf13058e-8245-4d43-a624-568221c03142,Arsenal WFC,62,19,High Pass,39.0,120.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,f4bf12e6-fed5-48ff-904c-0f2d5acdbbb4,Arsenal WFC,74,3,High Pass,36.0,120.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,ad78df19-3902-4b38-b6ac-f9dab00d0da0,Arsenal WFC,75,58,High Pass,43.56604,113.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19717,0002c7b1-11e1-40fb-8787-1d58cdeff1e6,Liverpool WFC,78,18,High Pass,47.539455,108.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19718,fee72dd1-6395-4af3-8bf8-81cf85cbcaaf,Birmingham City WFC,49,27,High Pass,44.407207,114.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19718,f3965641-32b6-4906-85ad-1345b43a10d9,Birmingham City WFC,52,13,High Pass,44.72136,112.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19718,053492af-34ad-4e4d-8f1c-fbbafc55112a,Everton LFC,53,44,High Pass,38.63936,113.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19718,fbea41da-45e6-4ded-80b3-a7cd4a931227,Birmingham City WFC,74,14,High Pass,35.510563,114.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19718,2a7e0629-eab5-4781-90f0-d064f33f72eb,Birmingham City WFC,85,9,High Pass,46.09772,117.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19718,5c1bae25-7974-45bb-bc27-975c8e8030d8,Birmingham City WFC,89,16,High Pass,38.0,120.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19718,72fdbd1c-2f2e-4b41-a906-86e109b26bf8,Everton LFC,93,7,High Pass,43.416588,109.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19719,b4f2bdb9-2acc-438f-bc9d-619252812161,Reading WFC,4,54,High Pass,40.60788,113.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19719,67fa375f-53a8-4fd6-9a84-062f15533a73,West Ham United LFC,26,26,High Pass,34.132095,117.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19719,52f5f1d4-2144-46bc-94da-538d49c52025,Reading WFC,31,39,High Pass,55.31727,108.0,55.0,unknown
+37,4,FA Women's Super League,2018/2019,19719,90895224-1c48-44da-ac68-0dfd8a4b4bb8,West Ham United LFC,39,56,High Pass,35.510563,114.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19719,008711a6-fe66-4101-bfb9-baf4b0576a23,West Ham United LFC,41,50,High Pass,42.296574,115.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19719,0c870325-2d69-4785-aa20-66b35184cd63,Reading WFC,45,6,High Pass,45.705578,112.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19719,e44c4e7e-60d5-4fd8-92a0-0648fe1deaf2,Reading WFC,45,24,High Pass,42.426407,114.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19719,f3a8ee46-7d40-4a4c-bb03-339fd385d10f,Reading WFC,60,22,High Pass,36.221542,116.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19719,c077ec2b-c2a2-4512-9eab-7b94e4659754,Reading WFC,77,49,High Pass,40.04997,118.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19720,a43904e2-f785-4a2b-9cb8-74d1d2c9c689,Chelsea FCW,11,16,High Pass,41.59327,113.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19720,56b8ca58-7006-4659-9411-3a7c55fe2b41,Chelsea FCW,35,53,High Pass,36.345562,115.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19720,802211eb-2504-4e8c-99ec-b274690b0a19,Chelsea FCW,53,58,High Pass,40.112343,117.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19720,12c55e51-36b3-47cd-a79c-2ba93436e2cc,Chelsea FCW,56,58,High Pass,35.057095,118.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19720,6b873cd2-0f4e-474f-8bce-81e4bf784804,Chelsea FCW,58,58,High Pass,44.94441,104.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19720,464f64df-5575-4cd3-a47d-748b1d5318ef,Chelsea FCW,69,24,High Pass,39.623226,113.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19720,55807f5a-6d7a-48eb-81fd-542b7c467a85,Chelsea FCW,75,55,High Pass,39.293766,110.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19722,fb543757-ebff-4a2a-838c-0f4a1ff3a78b,Arsenal WFC,17,9,High Pass,40.60788,113.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19722,ed3f6292-16d5-4afd-9fb5-6d3d1c1c68d4,Arsenal WFC,19,15,High Pass,41.303753,115.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19722,d5160cca-b8c2-4d2c-bd74-1942433beb92,Arsenal WFC,30,11,High Pass,42.426407,114.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19722,5f089422-865c-4973-8c87-e0ec36313995,Arsenal WFC,43,33,High Pass,34.058773,118.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19722,3d467788-4a9b-4c90-b5c2-e6ff27560c2c,Arsenal WFC,46,30,High Pass,37.336308,115.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19722,807b202e-8e3b-4778-88da-6e5a52723ffb,Arsenal WFC,49,3,High Pass,45.39824,114.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19722,f7abfd75-a612-48c0-b09a-eb31ad211009,Arsenal WFC,49,32,Low Pass,35.128338,117.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19722,e473ed92-1ce3-4d25-86d1-bb8f0d681523,Arsenal WFC,56,21,High Pass,39.812057,112.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19723,9eeb4ead-62fe-4f50-a0d3-71b9eb2fb959,Manchester City WFC,13,39,High Pass,45.39824,114.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19723,ef38b884-8d92-4298-b6ba-fb1dfdf01ed2,Manchester City WFC,20,32,High Pass,44.922153,107.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19723,b9b2cba3-0d79-44f3-bac5-d1f1edc07fa4,Everton LFC,25,58,High Pass,35.128338,117.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19723,a3735621-3358-4458-88b3-cdb0bbc58e2b,Everton LFC,39,43,High Pass,41.04875,118.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19723,3d20d936-2868-48e2-8ff7-7c67ab46e812,Manchester City WFC,48,2,High Pass,37.336308,115.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19723,793651bf-2a6a-4039-ab23-6953204ef66d,Manchester City WFC,48,41,High Pass,61.294373,114.0,61.0,unknown
+37,4,FA Women's Super League,2018/2019,19723,cf92a299-7efe-4f47-a5d3-648994ec72c7,Manchester City WFC,65,46,High Pass,56.82429,93.0,51.0,short
+37,4,FA Women's Super League,2018/2019,19723,725a2ad4-8323-4c66-bcbb-4fae7cfb33d0,Manchester City WFC,66,16,High Pass,41.484936,109.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19723,415571a2-52bd-4d54-a090-0485f4292a60,Everton LFC,79,41,High Pass,39.45884,114.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19723,f5f758a1-92aa-458c-927d-0b12d7932542,Everton LFC,86,41,High Pass,45.891174,111.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19724,21d52d7a-a5b8-4f85-8c76-825efb743a0b,Arsenal WFC,5,38,High Pass,38.209946,116.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19724,5d032a3f-75c0-4649-8270-da19dea7f100,Arsenal WFC,11,27,High Pass,40.261642,110.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19724,e702a631-44a4-4825-ad0e-ba42ae18b97a,Arsenal WFC,40,37,High Pass,49.24429,109.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19724,4c10d346-3fe8-417a-b042-97f8099bab5d,Arsenal WFC,60,1,High Pass,41.109608,117.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19724,88cba68f-f5ea-496a-a626-c02fdeea9961,Arsenal WFC,61,37,High Pass,51.41984,108.0,50.0,unknown
+37,4,FA Women's Super League,2018/2019,19724,38438971-dd99-4290-905d-5aeb797a5eb8,West Ham United LFC,66,9,High Pass,65.74192,91.0,59.0,short
+37,4,FA Women's Super League,2018/2019,19724,46157621-f9e6-4366-99c3-6da902b04ada,Arsenal WFC,67,25,High Pass,40.112343,117.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19724,93f8ad1c-757e-4007-b1f2-04ab124cb80f,Arsenal WFC,77,40,High Pass,43.931767,111.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19725,1f47179b-8f9d-42a4-b14c-1e5cf61e04cf,Brighton & Hove Albion WFC,11,44,Low Pass,33.06055,118.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19725,3d65b47a-c0f4-4275-94bc-955c96f25367,Brighton & Hove Albion WFC,21,1,High Pass,75.58439,87.0,69.0,short
+37,4,FA Women's Super League,2018/2019,19725,1119e365-73c7-4c5e-89f3-38fce715de46,Brighton & Hove Albion WFC,32,22,High Pass,40.1995,116.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19725,a15fbef8-cbb4-48e4-a337-9a40879dba30,Brighton & Hove Albion WFC,77,27,Low Pass,33.24154,116.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19726,f24002b1-8711-4ff7-8028-a2209eb4d643,Chelsea FCW,13,54,High Pass,32.06244,118.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19726,f036d0b8-5c3f-4e1c-8a54-9b1a704cc668,Everton LFC,18,48,High Pass,47.38143,114.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19726,4123824a-f36e-4e40-a157-915551a4837f,Chelsea FCW,36,41,High Pass,40.311287,115.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19726,42c34e30-da19-49e7-bb32-9a76ec256302,Chelsea FCW,52,25,High Pass,45.705578,112.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19726,fe141557-23c7-4dbb-be27-5ad4d01d5552,Chelsea FCW,57,15,High Pass,42.426407,114.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19726,672a6027-04ba-4dae-88bd-71485004ef66,Everton LFC,74,29,High Pass,39.319206,115.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19726,ce82e5ad-770d-437a-98ef-0b1bfb2d04ad,Chelsea FCW,84,29,High Pass,45.17743,116.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19726,c4e26880-2c55-433e-b7c7-6534734a2324,Chelsea FCW,95,21,High Pass,42.426407,114.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19726,eb6c149b-6ce5-47fd-8cd9-e0df3bcee0fe,Chelsea FCW,96,36,High Pass,46.389652,114.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19727,69c0054d-e367-40ed-98bb-0b7c56b0e8ee,Birmingham City WFC,2,13,High Pass,37.12142,117.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19727,5a3464ff-bf49-4668-a7e3-2cb77ce90ad3,Birmingham City WFC,9,25,High Pass,39.319206,115.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19727,6c8b0b59-f65c-4345-ba7f-6a1bcaddbaad,Birmingham City WFC,37,35,High Pass,39.45884,114.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19727,47257ed4-3ef9-4bd9-89f5-5e0d3f3ff8b5,Birmingham City WFC,41,6,High Pass,54.0,120.0,55.0,unknown
+37,4,FA Women's Super League,2018/2019,19727,83337cdb-a8be-47f4-a01a-9f0645790075,Reading WFC,43,57,Low Pass,34.058773,118.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19727,804d9956-2eaf-46b4-9bd9-97979fefc70b,Reading WFC,44,11,High Pass,47.042534,118.0,48.0,unknown
+37,4,FA Women's Super League,2018/2019,19727,d672dc5d-5df0-4443-bda8-d2c30daf006c,Reading WFC,65,46,High Pass,46.270943,115.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19727,1a7794bf-3956-4750-a5e8-6486978bd625,Reading WFC,71,30,High Pass,46.270943,115.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19727,dff4f191-5b7f-440b-8462-a8dcf9a29768,Reading WFC,74,36,High Pass,44.102154,117.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,f65068f6-83c8-425a-88ce-f1c5f0f29e80,Manchester City WFC,0,46,High Pass,38.078865,111.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,89d74fb0-9bec-4ce8-b532-e309d1991590,Manchester City WFC,3,17,High Pass,34.928497,112.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,2dfe9d7c-0f76-4e3d-a0cf-95b0cde09306,Manchester City WFC,8,6,High Pass,39.45884,114.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,e2019b04-74ef-41fb-95dc-f9c2d242d0ce,Manchester City WFC,24,51,High Pass,38.078865,111.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,e3cd0a0c-8b17-4137-8360-2363149cc234,Manchester City WFC,33,9,High Pass,37.363083,110.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,bd1191eb-448b-4853-9fcb-db5740e15569,Manchester City WFC,39,3,High Pass,38.63936,113.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,176fd61c-6511-42dd-a0ca-dc462bfd2f5f,Manchester City WFC,39,51,Low Pass,36.138622,111.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,60291698-1f3f-4b9a-be4d-f20af65db70e,Manchester City WFC,45,47,High Pass,39.012817,119.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,31ad50ab-d45c-4231-ba74-36e8ec1678c3,Manchester City WFC,48,17,High Pass,37.65634,113.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,51c9801a-2ebe-49ec-8e6f-c4c8b5b258c9,Manchester City WFC,48,35,High Pass,36.878178,112.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,11953901-58e0-4436-86ab-54ed1a5358ab,Manchester City WFC,48,0,High Pass,33.955853,112.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,5da897fd-97f6-416c-b8c2-1ec6402f2c78,Manchester City WFC,49,10,High Pass,41.4367,114.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,fc751b6f-cace-44b3-8304-a02c9ff63b4f,Manchester City WFC,54,12,High Pass,30.016663,119.0,31.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,292bf342-b517-43aa-84b1-42916ec92b92,Manchester City WFC,54,16,High Pass,40.1995,116.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,384a2812-c3f5-420c-8dea-21594896391b,Manchester City WFC,59,24,High Pass,41.19466,116.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,1f5bd590-00a5-478c-9a55-f8cc08439a32,Manchester City WFC,69,27,High Pass,35.22783,116.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,4b0e9472-1f45-4c5f-bf74-7e9c4508eaff,Manchester City WFC,69,43,High Pass,43.931767,111.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19728,473d010e-b62f-4779-811b-97650dd9c2b6,Manchester City WFC,91,36,High Pass,46.32494,109.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,b70e0cfe-5130-4cea-ab74-57a38ae8cda3,Chelsea FCW,15,24,High Pass,38.626415,106.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,ea9ac8d4-f5da-4a3b-acc3-4b85aff87d27,Chelsea FCW,30,32,High Pass,44.911022,111.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,b9836bfe-5b77-4a8a-8add-3fae903e23d2,Brighton & Hove Albion WFC,33,34,High Pass,40.012497,119.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,925b2421-551a-4351-ad72-5da3f4adf11b,Brighton & Hove Albion WFC,50,30,High Pass,43.965897,107.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,538894e2-98f4-4b85-9794-1221ef066bf7,Chelsea FCW,56,43,High Pass,36.878178,112.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,5e3181c2-ccc4-4a13-aea4-331f5cb5d479,Brighton & Hove Albion WFC,60,33,High Pass,47.127487,106.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,5d1f944f-0497-4d7b-8c39-fd1571ad36b3,Brighton & Hove Albion WFC,61,15,High Pass,47.539455,108.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,360a91b5-181c-4055-b5f4-589b7e36832a,Brighton & Hove Albion WFC,62,1,High Pass,39.319206,115.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,460b5e5d-3d16-412b-ba81-4c22b6d53e68,Chelsea FCW,63,51,High Pass,50.803543,111.0,50.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,12a2302f-9100-4f77-85c7-03a13c2878ac,Chelsea FCW,79,56,High Pass,37.336308,115.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19730,5aa60b3f-a402-4612-b6ef-301721e65fab,Brighton & Hove Albion WFC,81,23,High Pass,33.955853,112.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19731,9ddda5f1-afea-4637-8b40-511dce150455,West Ham United LFC,2,34,High Pass,39.39543,104.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19731,71117265-704e-40a8-9072-9f6efafaa889,West Ham United LFC,36,24,High Pass,44.38468,109.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19731,1cb7a1a8-f06a-4e3a-a2fa-ba5681d96110,West Ham United LFC,57,13,High Pass,38.013157,119.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19731,8a66a9d0-04d0-43d2-99c2-e29ac7d02efd,West Ham United LFC,58,32,High Pass,34.058773,118.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19731,125392f3-1f61-449c-8ab4-e5e6f439b663,West Ham United LFC,63,50,High Pass,40.4475,114.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19731,e44ae0be-80c0-451a-88bd-488d7495151c,West Ham United LFC,65,59,High Pass,39.45884,114.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19731,f5f7e4c9-4bc2-44c0-8529-e2f91a6b4447,West Ham United LFC,75,46,High Pass,44.407207,114.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19731,3b21ffc8-ea12-4b9a-b0b2-22708074afac,West Ham United LFC,85,9,Low Pass,32.0,120.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19732,5b370f2f-3c08-4497-a1ae-aececb277415,Reading WFC,50,2,High Pass,43.416588,114.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19732,e405fead-eb92-4032-825a-18f3cc1e9704,Reading WFC,62,19,High Pass,45.54119,113.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19733,27daed16-ba38-4918-b1ca-bf7348532ef1,Manchester City WFC,13,46,High Pass,38.626415,106.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19733,4b8b9712-2ca1-4dac-abd5-8f0d8d0af5a5,Manchester City WFC,40,25,High Pass,35.1141,108.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19733,70b73527-7f76-47c8-b205-3e5cc532fae2,Birmingham City WFC,48,20,High Pass,43.416588,114.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19733,0e5859f5-4170-4329-b7b1-dbb8f4ee38df,Manchester City WFC,56,37,High Pass,41.303753,115.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19733,5cffea4e-308e-404c-9c45-c69c9627080f,Manchester City WFC,60,7,Low Pass,32.06244,118.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19734,fa384f74-ce04-48aa-a73f-e45163743958,Brighton & Hove Albion WFC,1,44,High Pass,36.138622,111.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19734,dc6b48ab-759a-457a-ab0c-407823574df7,Brighton & Hove Albion WFC,39,38,High Pass,46.043457,118.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19734,d895afb8-2198-4910-b129-6c1f04f14582,Everton LFC,45,20,Low Pass,44.553337,113.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19734,a1328c2f-99ca-4226-a92b-05f2404c7d9d,Brighton & Hove Albion WFC,48,29,High Pass,51.971146,110.0,51.0,unknown
+37,4,FA Women's Super League,2018/2019,19734,dbe76098-5586-4a4f-9971-7e75d7018591,Everton LFC,51,44,High Pass,74.10803,116.0,75.0,short
+37,4,FA Women's Super League,2018/2019,19734,4a9d47be-af23-4fed-b7a7-1b0e19f5c6c4,Brighton & Hove Albion WFC,66,41,High Pass,44.181442,116.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19734,bf78920d-6cd1-4a32-ad64-dec856064814,Everton LFC,72,37,High Pass,39.115215,117.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19734,373da3c9-f3e5-435e-8d6c-6eb267d9c5bf,Brighton & Hove Albion WFC,83,57,High Pass,43.737854,112.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19735,6426184c-7d8c-4d6c-bad8-b6edf768b238,West Ham United LFC,19,36,High Pass,43.174065,110.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19735,afbac957-acf8-4799-8e67-df51c61e18eb,Manchester City WFC,21,50,High Pass,35.22783,116.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19735,73a246c2-ba16-44fa-9802-2dedc492f6e3,West Ham United LFC,54,54,High Pass,36.769554,106.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19735,cc271957-e24a-4610-8033-7e91f15e496e,West Ham United LFC,69,9,High Pass,41.773197,112.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19735,637accd7-8d6d-4f85-9246-9dbc19c458ba,West Ham United LFC,73,26,High Pass,32.31099,108.0,31.0,unknown
+37,4,FA Women's Super League,2018/2019,19735,f0f8658c-8065-4b70-8df3-0fd2e56463ed,Manchester City WFC,93,19,High Pass,37.48333,114.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19736,1142b0c0-5882-4c41-9677-bba2748c6ac7,Arsenal WFC,12,51,High Pass,49.729267,107.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19736,6b7ca857-2d68-4af8-b365-eab395fd8b2d,Chelsea FCW,15,47,High Pass,41.4367,114.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19736,fa875116-0db8-4464-9e50-7b0ef3ce94d7,Arsenal WFC,18,47,High Pass,42.296574,115.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19736,b7d6ddb8-cdba-4b3e-8316-8de109c5e9c2,Chelsea FCW,21,36,High Pass,36.687874,109.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19736,98a5bd2b-23a9-4648-8d52-afeed4bf6ba2,Arsenal WFC,40,9,High Pass,41.976185,111.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19736,8b81ff09-f59f-4e17-a6ff-f0cad99f7429,Chelsea FCW,89,35,High Pass,30.413813,115.0,30.0,unknown
+37,4,FA Women's Super League,2018/2019,19737,9c11b97d-80d4-4ef3-b494-41d75d944543,Yeovil Town LFC,7,17,High Pass,35.128338,117.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19737,b38dfe5a-e29b-4789-9613-39fc1a8c0f9b,Liverpool WFC,26,13,High Pass,40.60788,113.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19737,4c4b5841-5d89-4736-9380-2f4f0474b405,Liverpool WFC,30,56,High Pass,42.190044,116.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19737,fdfb37e8-9885-4420-aa4e-fb8088723e56,Liverpool WFC,37,2,High Pass,34.713108,113.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19737,c18aa4ac-7b6f-4e05-bcc6-90b002116c68,Yeovil Town LFC,39,37,High Pass,24.5153,115.0,25.0,unknown
+37,4,FA Women's Super League,2018/2019,19737,9a508c64-5125-4236-bdbc-91ff9721e5bc,Liverpool WFC,50,42,Low Pass,31.144823,117.0,31.0,unknown
+37,4,FA Women's Super League,2018/2019,19737,51631069-0a54-432a-8335-37ae2240ab0b,Liverpool WFC,60,58,High Pass,49.0306,110.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19737,3ac504af-68d6-42ec-a6e4-8cfaf30bf096,Liverpool WFC,67,51,High Pass,39.051247,118.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19737,4daa35a0-5bfa-4819-a3b3-d909dd5d881a,Liverpool WFC,69,14,Low Pass,45.607018,108.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19737,75165455-6170-4cf6-bfa4-a69f0f2f67b4,Liverpool WFC,72,56,High Pass,41.59327,113.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19738,f68b4eb4-1277-4d36-a56e-28fb9d1e1022,Birmingham City WFC,9,19,High Pass,53.160137,105.0,51.0,unknown
+37,4,FA Women's Super League,2018/2019,19738,00161410-c58d-4073-8f63-b38b99cfd7b2,Birmingham City WFC,32,15,High Pass,46.09772,110.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19738,c556c351-edc3-47ec-802a-8effcc4cd994,Birmingham City WFC,45,57,High Pass,35.902645,112.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19738,b1e33055-f9e4-4c60-90e4-bf689fa3bc2b,Birmingham City WFC,74,27,High Pass,44.72136,112.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19739,0602e724-fbc9-4a00-943e-d262ad717414,Brighton & Hove Albion WFC,7,23,High Pass,43.289722,115.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19739,2295c06e-0f1b-4049-baec-85a72062c9ac,Manchester City WFC,28,52,High Pass,34.785053,109.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19739,408aec31-8592-4231-bdd6-7fce2b185225,Manchester City WFC,40,54,High Pass,37.107952,111.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19739,41a5a402-1c89-41dd-baf6-c5b3d4d1489e,Brighton & Hove Albion WFC,55,31,High Pass,41.4367,114.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19739,ab43baff-e743-4a62-9cf8-859b0ffff8c9,Brighton & Hove Albion WFC,72,0,High Pass,36.67424,113.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19739,b18688da-0ec6-4b5a-993b-69afff9c2759,Brighton & Hove Albion WFC,84,54,High Pass,46.52956,113.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19739,1c50c23b-d5d9-4c93-8cd7-2012f7adf4e4,Brighton & Hove Albion WFC,91,47,High Pass,37.107952,111.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19740,efd446fe-7df8-4216-95f8-b24bc9cd2846,West Ham United LFC,14,31,High Pass,46.872166,111.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19740,ba3a72d8-0bee-429b-ae76-5c28f9f4328a,West Ham United LFC,42,39,High Pass,59.413803,113.0,59.0,unknown
+37,4,FA Women's Super League,2018/2019,19740,ee9036b2-3517-4c82-88c8-c08277f02f9e,West Ham United LFC,46,27,High Pass,29.832869,113.0,29.0,unknown
+37,4,FA Women's Super League,2018/2019,19740,1f882c1d-f4ba-4684-b655-2ebc9ca63a2e,West Ham United LFC,47,5,High Pass,49.648766,104.0,48.0,unknown
+37,4,FA Women's Super League,2018/2019,19740,bcc4cbef-878c-4978-a259-6a349b87bdc4,West Ham United LFC,79,45,High Pass,37.85499,112.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19740,94804bb0-0e2b-44a1-87de-5833fe303a3e,Liverpool WFC,81,48,High Pass,36.345562,115.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19740,ff28d615-1346-4e87-aa63-1abf27826f91,Liverpool WFC,85,17,High Pass,63.953106,109.0,64.0,short
+37,4,FA Women's Super League,2018/2019,19740,a4e30436-3b0c-4e66-b639-56c10b6bbf47,West Ham United LFC,90,40,High Pass,42.426407,114.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19740,db3b3151-5f4d-48a8-a4cb-5a02047262dc,West Ham United LFC,94,44,High Pass,38.63936,113.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19741,545611ed-1afd-4630-bd03-4bdb64dc4836,Arsenal WFC,25,31,High Pass,45.17743,116.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19741,d4045a12-d9ef-4adb-be63-a3ae957f00b7,Arsenal WFC,53,15,High Pass,44.72136,112.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19741,3db4028f-a717-4720-9e48-fadbd6f69118,Arsenal WFC,67,41,Low Pass,38.078865,105.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19741,f0b06979-9196-41b0-974b-db575907624f,Arsenal WFC,90,24,High Pass,30.016663,105.0,27.0,unknown
+37,4,FA Women's Super League,2018/2019,19741,1f904aa8-cd75-4912-a948-d3e9dd1480ee,Arsenal WFC,90,55,High Pass,51.62364,112.0,51.0,unknown
+37,4,FA Women's Super League,2018/2019,19741,12ec04b2-464b-4ffb-b80d-340ffa03ba51,Arsenal WFC,92,26,High Pass,33.955853,112.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19742,98066567-8c03-4085-9974-b4c27b276834,Yeovil Town LFC,26,6,High Pass,36.769554,106.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19742,93f4844e-1dc8-487f-9412-7e72fbfff25f,Yeovil Town LFC,48,25,High Pass,34.525352,114.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19742,878a768f-b6f4-4309-8d59-bb8e8de77f94,Yeovil Town LFC,61,27,High Pass,39.20459,116.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19742,eac656c3-f927-4cfe-9ccf-0394e2ad2b78,Yeovil Town LFC,70,54,High Pass,37.054016,118.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19742,cc51b689-d766-4330-bb56-2896d893a7c4,Bristol City WFC,75,28,Low Pass,34.058773,118.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19742,1f5121fc-29fb-443d-af57-5cf0db12f902,Yeovil Town LFC,76,45,High Pass,38.052597,118.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19743,aa3392e1-cbe9-4f83-872a-e9abcdbaf770,Birmingham City WFC,44,8,High Pass,44.011364,104.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19743,8dbff2e6-4e74-4af9-9d20-8331f88e1095,Birmingham City WFC,50,17,High Pass,61.351448,100.0,59.0,short
+37,4,FA Women's Super League,2018/2019,19743,ac1d08c7-5164-42d3-9975-1337e838e99b,Chelsea FCW,54,3,Low Pass,34.20526,111.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19743,60d70ed3-a91f-4d9b-a3fc-f57a226165ea,Chelsea FCW,70,50,High Pass,41.773197,112.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19743,c399fdb5-5a9a-4d8e-ae3a-586614f9adca,Chelsea FCW,75,6,High Pass,39.56008,109.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19743,c28208a9-2ca6-4a8b-b7f6-3917492d5b19,Chelsea FCW,87,18,Low Pass,32.280025,111.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19744,40d39c6c-12fb-4b33-83d6-535b79255a11,Arsenal WFC,5,10,Low Pass,33.06055,118.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19744,6d56a256-e975-45ac-b2ce-f5503cf2265e,Arsenal WFC,5,31,High Pass,49.25444,115.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19744,a1801bcf-3caf-4320-9d24-2c721eae0706,Arsenal WFC,22,56,High Pass,44.407207,114.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19744,ea1d95ef-6c13-4e3b-b061-3e00e70528cb,Arsenal WFC,60,14,High Pass,48.83646,111.0,48.0,unknown
+37,4,FA Women's Super League,2018/2019,19744,6ac1144b-fd5a-4b71-8081-6d6bdd7c7cd3,Arsenal WFC,85,58,High Pass,48.04165,118.0,48.0,unknown
+37,4,FA Women's Super League,2018/2019,19745,695a039c-3d75-4aef-af51-969d6199b368,Brighton & Hove Albion WFC,5,12,High Pass,40.311287,115.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19745,99d77d75-afb8-4a50-abb3-ccf77df548d7,Yeovil Town LFC,18,48,High Pass,45.54119,113.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19745,647677e9-c843-4fed-ab58-9451ddc5edde,Brighton & Hove Albion WFC,24,21,High Pass,38.0,120.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19745,76e43a2a-46fb-49d2-aece-879c13da49b7,Brighton & Hove Albion WFC,31,33,High Pass,44.28318,115.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19745,7c153a23-4dab-4310-83a6-f1378ff70cea,Yeovil Town LFC,38,27,High Pass,37.85499,112.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19745,8cf98435-ec2c-4ed7-8e60-d098e3a23514,Brighton & Hove Albion WFC,44,10,High Pass,40.04997,118.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19745,6f994c79-25df-40e1-88a3-f64e89199dea,Brighton & Hove Albion WFC,53,2,High Pass,41.4367,106.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19745,910c7bc3-996d-4bf6-89e9-a505774f2cd4,Yeovil Town LFC,73,20,High Pass,37.336308,115.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19745,eebc1f2a-3225-433f-95fa-e0149b02a9bc,Brighton & Hove Albion WFC,79,16,High Pass,38.63936,113.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19746,db21f37c-b01b-4eaf-a855-eb3a656bfcaf,Everton LFC,1,13,High Pass,41.303753,115.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19746,bb71eec2-0d96-49ca-b517-754fc2d75e33,West Ham United LFC,13,27,High Pass,41.4367,114.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19746,d3eab236-5ae9-46b0-a729-62c315f20daf,West Ham United LFC,14,32,High Pass,38.832977,112.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19746,fd236e1c-3aaf-461b-8898-b942932894a1,West Ham United LFC,19,44,High Pass,46.09772,117.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19746,f4620c2f-632a-41e0-8f64-e0040fb78d86,Everton LFC,24,46,High Pass,47.127487,106.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19746,0620d799-c838-4970-91a9-7f3fb60213af,West Ham United LFC,32,19,High Pass,40.0,120.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19746,2c859e1e-b619-4981-9c9f-d153dee7abd5,Everton LFC,80,37,High Pass,34.0147,119.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19747,43c1e661-4cac-400b-ac78-d13136128700,Manchester City WFC,16,7,High Pass,36.124783,117.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19747,371611ea-26ab-44a8-a5f8-f63865ae4e61,Manchester City WFC,29,33,High Pass,44.911022,111.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19747,34637ef2-09cf-4ea9-a12d-9bafbdada950,Manchester City WFC,36,6,High Pass,36.496574,114.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19747,51be80ce-f78d-43d9-b60d-e9f608c8486c,Reading WFC,37,10,High Pass,25.495098,115.0,25.0,unknown
+37,4,FA Women's Super League,2018/2019,19747,fb98190f-8ca1-4d4f-b30d-e80ccae4a9d6,Reading WFC,49,45,High Pass,45.891174,111.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19747,1343eb6d-4c36-44b5-afc9-56c4a73cc85d,Reading WFC,52,44,High Pass,41.4367,114.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19747,a67ce467-e312-40a3-a73c-4b15835da308,Reading WFC,64,56,High Pass,25.96151,113.0,26.0,unknown
+37,4,FA Women's Super League,2018/2019,19747,d02b31a9-7c28-4d3b-a1f7-1b8c8007e16a,Manchester City WFC,71,18,High Pass,37.215588,116.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19747,3ff966a3-7f3d-4fa0-bd69-f8856728457b,Manchester City WFC,83,33,High Pass,40.1995,116.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19747,214c48a8-d0b7-48e5-b0ef-e67056806523,Manchester City WFC,89,3,High Pass,36.345562,115.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19748,c4006cd7-b434-4b9a-a16a-86a717fa91d6,Chelsea FCW,12,55,High Pass,13.601471,109.0,9.0,short
+37,4,FA Women's Super League,2018/2019,19748,e9b1d293-7833-4d1d-af96-17887f209e20,Chelsea FCW,23,7,High Pass,33.13608,117.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19748,c3b7e470-12b3-4067-9c86-1fe49e11d3da,Chelsea FCW,25,57,High Pass,46.52956,113.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19748,84f286a6-f754-4b84-95bb-69aee7c7dea3,Chelsea FCW,53,58,High Pass,41.303753,115.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19748,88b66fbe-8c37-47f2-bb91-deb4950089f7,Chelsea FCW,57,17,High Pass,41.303753,115.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19748,70ef5480-0d31-422e-a6ef-64ef50f10e65,Chelsea FCW,57,56,High Pass,36.67424,113.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19748,6a828081-f1ca-47bd-b66f-b22c9410dc5e,Chelsea FCW,81,7,High Pass,37.336308,115.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19749,74b0cfdb-e746-405e-a1d7-f47e13acecc5,Arsenal WFC,30,20,High Pass,43.104523,117.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19749,1a6f61bf-f792-4958-9d9b-6df80b386a40,Arsenal WFC,36,22,High Pass,42.953465,111.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19749,55ab4a57-7300-45a7-8fbc-036811cef7d2,Arsenal WFC,47,42,High Pass,31.257,116.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19749,2b2e43d1-9b65-47c9-8ff3-6a012169e982,Birmingham City WFC,49,45,High Pass,40.04997,118.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19749,10268a63-25ea-414e-80d4-6240c722ffc2,Arsenal WFC,65,5,High Pass,44.72136,112.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19749,60bfe0c2-d354-49ac-bdfe-dde6e0c187a8,Arsenal WFC,72,28,High Pass,39.45884,114.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19749,65dd28dc-3590-45c6-8f75-7b429f0adf9b,Arsenal WFC,78,44,High Pass,40.60788,113.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19749,6aadf8e7-ad15-4dcd-a7e2-4b5ebf897258,Birmingham City WFC,80,32,High Pass,42.755116,112.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19750,36c13957-1254-4661-add4-840ff45af9f5,Everton LFC,10,48,High Pass,38.118237,117.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19750,cc225da0-7401-4099-ae0d-25640280dfe7,Everton LFC,32,46,High Pass,39.115215,117.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19750,b9fca284-0791-413c-98cc-e7fe47e6fcfc,Everton LFC,37,49,High Pass,38.63936,113.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19750,06ee0acd-d09f-4701-9b59-60856caeaa20,Everton LFC,42,2,High Pass,43.56604,113.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19750,d67d8451-626e-4433-b404-9b48a719111c,Everton LFC,48,55,High Pass,35.510563,114.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19750,83c799d8-327e-4e18-b134-33af9867ba5c,Everton LFC,52,22,High Pass,36.878178,112.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19750,b49154dd-9d4f-4509-aa4e-c67fedaf0b07,Everton LFC,68,10,High Pass,37.85499,112.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19750,81280ef4-225d-4251-a823-8f3c6a9ec906,Everton LFC,76,7,High Pass,40.792156,112.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19750,bcdf9c71-1953-4375-ba04-7cd316a536ec,Everton LFC,78,2,High Pass,43.737854,112.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,ca522ce2-397a-4f31-a49d-df260c5aad35,Chelsea FCW,2,11,Low Pass,35.510563,114.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,a8806223-acce-495a-a40d-454ff4fdc081,Chelsea FCW,5,34,High Pass,31.400637,115.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,93579ed4-8580-4f7d-af53-b41a55940784,West Ham United LFC,10,23,High Pass,43.104523,117.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,88fe061c-172e-4f29-a286-370f52ff8c2c,Chelsea FCW,11,40,High Pass,40.60788,113.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,1dc63b88-4fd3-4c7b-b7f6-44c2ef8161d3,Chelsea FCW,13,4,High Pass,45.39824,114.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,2e8a41d8-3f29-4605-a4b2-9541f6fc006b,Chelsea FCW,23,49,High Pass,47.853943,111.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,965d24d2-06a8-4e69-8915-fc44add90f31,Chelsea FCW,29,52,High Pass,42.426407,114.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,28c85cf9-25a3-4c02-8b4b-9296e5ca621d,Chelsea FCW,40,19,High Pass,37.696156,106.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,0416a78c-16f7-43f4-a58a-f6601dee9e5a,West Ham United LFC,45,40,High Pass,46.389652,114.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,379f34d8-ab05-4646-801b-4b7bff65ec09,Chelsea FCW,56,47,Low Pass,37.94733,108.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19751,98200b6b-6d92-4a08-a7cb-966a0b97fda1,West Ham United LFC,60,18,High Pass,48.270073,109.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19752,a53598fc-5eef-4e5a-9057-ce905e9a10ad,Manchester City WFC,8,6,High Pass,33.24154,116.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19752,ac52e4c4-3687-453f-8eea-8d54d8dde755,Manchester City WFC,28,48,Low Pass,36.67424,113.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19752,66cd6d71-a5f8-45c7-9788-a6fc3222c571,Manchester City WFC,32,1,High Pass,40.1995,116.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19752,7f2490de-8764-4e33-b866-94bb1a6e3efc,Manchester City WFC,41,51,High Pass,34.132095,117.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19752,34c4fc99-01a3-4219-9bb7-f17f4cebf41f,Manchester City WFC,53,11,High Pass,38.327538,115.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19753,bf354f27-beff-4652-95a4-e661e937c453,Reading WFC,13,44,High Pass,23.345236,116.0,23.0,unknown
+37,4,FA Women's Super League,2018/2019,19753,c8fb3295-9134-4f49-8321-50f16bb7b12e,Reading WFC,14,31,High Pass,45.276924,115.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19753,189bbf66-ef7f-4244-9a3d-c886c07d0829,Bristol City WFC,43,21,High Pass,46.09772,110.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19753,cbee685c-150c-45e9-a914-9dacaeb250df,Bristol City WFC,44,1,High Pass,37.48333,114.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19753,82e9495a-1f5c-4a2b-abd9-623d33b08309,Reading WFC,86,38,High Pass,44.72136,112.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19753,7b59bc15-fed5-4c35-8e6f-647f94810046,Reading WFC,93,49,High Pass,40.60788,113.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19755,7fd6e562-962b-489e-b6ba-2cb88e10cfc7,Chelsea FCW,1,51,High Pass,32.24903,116.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19755,74ef5f6c-2267-41c9-b1d0-c5d03485ce01,Chelsea FCW,4,27,High Pass,34.058773,118.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19755,eb8c2953-83ab-4929-b9a7-5d52750389d4,Chelsea FCW,31,55,High Pass,38.470768,114.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19755,4096c9b4-0e9d-4c8f-bc1c-71dc36d0554f,Manchester City WFC,41,7,High Pass,29.427877,115.0,30.0,unknown
+37,4,FA Women's Super League,2018/2019,19755,cfbaee24-4ae1-4d94-aea7-048ba54d1321,Chelsea FCW,44,53,High Pass,40.311287,115.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19755,33468458-67e3-4a99-ba6b-d62d8a59b489,Manchester City WFC,48,13,High Pass,41.19466,116.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19755,3a69cbc0-d978-42d3-bec9-f224b6e5c8bc,Manchester City WFC,48,49,High Pass,33.0,120.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19755,56384178-b0a0-4b61-869f-3b6c3a1b7ae8,Chelsea FCW,66,58,High Pass,35.77709,104.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19755,d9a0493b-54b8-4964-b3ab-c1158961df4a,Chelsea FCW,75,3,High Pass,47.67599,112.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19755,727bf1c6-6d5f-4a09-afce-39fe8ebc574d,Chelsea FCW,76,34,High Pass,44.922153,107.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19757,3432b759-bcea-4ffe-a2c7-3904211d4553,Bristol City WFC,19,37,High Pass,43.737854,112.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19757,d54c78f8-fbe4-45a5-b2f5-d44896c1bbd0,Brighton & Hove Albion WFC,42,35,High Pass,52.886673,106.0,52.0,unknown
+37,4,FA Women's Super League,2018/2019,19757,10a57005-322e-467e-b650-4b467a67c9ae,Bristol City WFC,60,38,High Pass,40.496914,106.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19757,d15313b6-1f29-410a-8a4d-0cdd35cc5f97,Bristol City WFC,62,17,High Pass,39.051247,118.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19757,b2b75169-8877-4348-9f78-81841a84fe6a,Bristol City WFC,77,6,High Pass,44.922153,107.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19757,d4beaad1-12d5-483d-96f6-900f6f43427f,Brighton & Hove Albion WFC,79,22,High Pass,42.426407,114.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19757,61676134-4348-41bb-ba26-748511250691,Brighton & Hove Albion WFC,80,18,High Pass,34.36568,115.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19757,289324cf-81c7-4cff-954c-d416db052106,Brighton & Hove Albion WFC,84,27,High Pass,45.39824,114.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19757,2ecf2e4b-7340-4be1-b1b5-08d76af1da9b,Bristol City WFC,91,28,High Pass,32.140316,117.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19759,9b9b906d-7116-41fb-ae0f-40cb9553d269,Arsenal WFC,3,41,High Pass,49.819675,111.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19759,bff208a5-864f-445e-a56d-1e9e66ba0994,Arsenal WFC,10,46,Low Pass,27.073973,118.0,28.0,unknown
+37,4,FA Women's Super League,2018/2019,19759,b31e03b1-f7b5-46e7-ac39-4d23fd1cc3e1,Everton LFC,12,58,High Pass,46.872166,111.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19759,00d68f54-038e-49e5-a72b-9c0dd38a05cc,Arsenal WFC,16,46,High Pass,40.04997,118.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19759,b44e3c7f-882d-473e-a26c-874e096e5391,Arsenal WFC,22,37,High Pass,39.012817,119.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19759,52e54b97-3f09-49f6-a048-a540c197c5f1,Arsenal WFC,45,40,High Pass,36.40055,107.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19759,cf9e60e7-737e-4cea-9b6d-c1d40b9ec28e,Arsenal WFC,70,24,High Pass,36.345562,115.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19760,9f4868c7-5393-4eff-9593-9b8b57269073,Chelsea FCW,12,44,High Pass,44.72136,112.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19760,bd38302c-4bfc-4925-aa72-be1f28a226dc,Chelsea FCW,19,3,High Pass,49.648766,104.0,48.0,unknown
+37,4,FA Women's Super League,2018/2019,19760,a2ee377e-4f14-4298-a4d2-3a92d7e427a4,Chelsea FCW,30,55,High Pass,77.62087,100.0,75.0,short
+37,4,FA Women's Super League,2018/2019,19760,79797258-2bb9-4224-8afb-b9a93b89f492,Chelsea FCW,52,53,High Pass,75.18643,102.0,73.0,short
+37,4,FA Women's Super League,2018/2019,19760,13959cd1-cd5a-4695-9af8-ee49aec29c95,Chelsea FCW,82,1,High Pass,45.39824,114.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19760,94bffd07-6e5a-499f-a30a-ee7b167675cb,Chelsea FCW,82,55,Low Pass,29.206163,102.0,24.0,unknown
+37,4,FA Women's Super League,2018/2019,19760,8775b9e5-d6a2-4b93-b824-aa58574d4e32,Chelsea FCW,86,25,High Pass,42.296574,115.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19761,cc42953f-e632-42eb-b6bb-1b44aab0e346,Bristol City WFC,11,52,High Pass,37.215588,116.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19761,f2ba23d5-0190-4362-9361-cd83b5f06e93,Bristol City WFC,15,11,High Pass,43.185646,116.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19761,3655c8ca-82de-4f38-9d64-90444dcd7f3c,Liverpool WFC,27,32,High Pass,39.20459,116.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19761,4b4820a5-dc3c-4259-bc75-ae5c94f85020,Liverpool WFC,30,39,High Pass,35.902645,112.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19761,b74a591a-38cd-42b1-8120-80426f1fda3f,Liverpool WFC,35,22,High Pass,37.65634,113.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19761,2d696a7f-ae2a-410c-8273-c86304f29db6,Bristol City WFC,39,41,High Pass,43.289722,115.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19761,766482a0-b87f-4d02-8da6-2c3fac0df992,Liverpool WFC,64,11,High Pass,43.046486,118.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19762,2b9dfb04-f1e6-4e6b-b41d-163bfeb3a22c,Reading WFC,33,20,High Pass,46.872166,111.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19762,01f377ef-9a37-4616-b71b-b9fc57a02bed,Reading WFC,38,42,High Pass,78.64477,104.0,77.0,short
+37,4,FA Women's Super League,2018/2019,19762,04da35a1-b8ac-4d73-9c95-65be00908409,Reading WFC,47,35,High Pass,33.24154,116.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19762,41387918-ef8f-455a-a4b9-ce8dbdb6bd01,Reading WFC,48,0,High Pass,36.013885,119.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19762,de15092f-8200-4417-b560-274372e3321f,Brighton & Hove Albion WFC,82,6,High Pass,46.69047,112.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19762,044b4358-4764-407c-8951-4152050c6793,Reading WFC,86,57,High Pass,59.008472,119.0,60.0,unknown
+37,4,FA Women's Super League,2018/2019,19763,a6dc3db4-cab5-4c21-8fbb-bd34eabffa8c,West Ham United LFC,13,44,High Pass,40.496914,106.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19763,a076a3d5-6919-4031-a1af-4369260f34a4,Birmingham City WFC,18,46,High Pass,40.1995,116.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19763,2fd51fe5-3812-482e-ab5f-a40e10935858,Birmingham City WFC,22,30,High Pass,33.54102,114.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19763,bbd5cb1a-66b5-4d19-9f7f-6a59a336d017,West Ham United LFC,88,21,High Pass,48.373547,114.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,0045ae99-7c03-4cb0-a013-f938f4c35df1,Manchester City WFC,5,55,High Pass,41.04875,118.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,f103f2e4-44fd-49a1-8c6f-8b60674ac11c,Manchester City WFC,6,27,High Pass,67.06713,117.0,68.0,short
+37,4,FA Women's Super League,2018/2019,19764,95beeebc-d5d2-497e-8e6b-bcdb1dc58c68,Manchester City WFC,7,52,High Pass,46.389652,114.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,e14a4b7e-9fb0-4327-877f-e5e21ca854bc,Manchester City WFC,14,58,High Pass,43.56604,113.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,258eb14c-1a6f-40aa-b7a3-1c9911ca6b91,Manchester City WFC,20,10,High Pass,42.379242,106.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,1f54810a-e89e-4d58-85a9-737a6cc6db13,Manchester City WFC,26,27,High Pass,49.0,120.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,2a832f85-5050-4e99-94fb-3f1258e9fbcd,Manchester City WFC,42,57,High Pass,44.27189,106.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,7a805df3-0bce-466a-b554-c12c227a4bc2,Manchester City WFC,44,46,High Pass,52.23983,115.0,53.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,03df91ae-ff47-461a-870c-6d8c4ce2f473,Yeovil Town LFC,54,19,High Pass,40.112343,117.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,a86e85ca-b727-4227-b0ea-de8a7f738f71,Yeovil Town LFC,56,51,High Pass,43.965897,107.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,33bb5454-e152-46c4-b24d-972f50813765,Yeovil Town LFC,58,0,High Pass,57.21888,115.0,57.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,11a971a6-e95e-47fd-8a25-400cdb929a77,Manchester City WFC,61,20,High Pass,40.261642,110.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19764,cf4ab70b-2715-46de-a147-2fcccb7eaa60,Manchester City WFC,72,12,High Pass,41.976185,111.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19765,e316765e-b9fc-4c33-8a62-71ea4d5b8c66,Liverpool WFC,20,32,High Pass,42.426407,114.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19765,538a7879-f4bc-435f-b97b-8cf2d0235d31,Liverpool WFC,23,1,High Pass,62.201286,115.0,63.0,short
+37,4,FA Women's Super League,2018/2019,19765,145f7765-97a1-4160-944a-9d8c206d46a0,Birmingham City WFC,47,39,High Pass,56.142673,116.0,56.0,unknown
+37,4,FA Women's Super League,2018/2019,19765,c798742f-4bf4-4cd7-840c-eb97045ed434,Birmingham City WFC,48,45,High Pass,76.05919,117.0,77.0,short
+37,4,FA Women's Super League,2018/2019,19766,39ac93b8-d3ca-4454-9eac-00db9419fb13,Arsenal WFC,3,47,Low Pass,33.24154,108.0,31.0,unknown
+37,4,FA Women's Super League,2018/2019,19766,0ff645d0-de6b-4e6b-88c7-f44035ed71d8,Arsenal WFC,18,3,Low Pass,37.64306,109.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19766,ca4ee190-829d-4f18-b755-64d7ddeee58f,Arsenal WFC,29,43,High Pass,36.40055,110.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19766,5cf64933-7c7c-4884-bfed-c203a40e800d,Arsenal WFC,31,23,High Pass,45.96738,88.0,34.0,short
+37,4,FA Women's Super League,2018/2019,19766,1c788aff-d071-4d88-83bf-31775a5d60db,Arsenal WFC,35,31,High Pass,49.24429,109.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19766,6037b94b-3dbc-405a-9cc3-c5c224098f7d,Brighton & Hove Albion WFC,37,14,High Pass,42.0119,119.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19766,307300a1-0bd2-44e9-91fb-075af48aef0b,Arsenal WFC,38,38,High Pass,41.59327,113.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19766,a4bf882c-8fc3-450b-ad6a-aa1e90fb2b04,Arsenal WFC,61,52,High Pass,73.34848,106.0,72.0,short
+37,4,FA Women's Super League,2018/2019,19766,0e097001-bd15-4b4d-892d-282aec832467,Arsenal WFC,64,30,High Pass,39.012817,119.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19766,e250afe4-c751-46c8-8c03-5bd41e262cc5,Brighton & Hove Albion WFC,76,26,High Pass,52.46904,113.0,53.0,unknown
+37,4,FA Women's Super League,2018/2019,19766,addc8dbe-719c-45fa-a1a6-5d4f35f1bacb,Arsenal WFC,89,33,High Pass,51.088158,117.0,51.0,unknown
+37,4,FA Women's Super League,2018/2019,19766,fa64363a-b673-47b6-be8b-663f8d574653,Arsenal WFC,89,58,High Pass,31.04835,112.0,30.0,unknown
+37,4,FA Women's Super League,2018/2019,19767,ac268fa0-e266-4e92-bbb9-e6692efc5f69,Reading WFC,8,6,High Pass,45.39824,114.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19767,0afebc73-c9b1-43fc-ba5f-589eb3f59269,Reading WFC,11,15,High Pass,49.25444,115.0,50.0,unknown
+37,4,FA Women's Super League,2018/2019,19767,05ddbcb1-ac7b-47ba-93bf-c0b311732bfd,Reading WFC,17,30,High Pass,41.4367,114.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19767,17bd3608-062d-4789-83bd-b86d52784782,Reading WFC,23,55,High Pass,44.922153,107.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19767,40827e2e-0e80-4e8f-868b-38b37ea98fa2,Reading WFC,26,2,Low Pass,24.186773,117.0,25.0,unknown
+37,4,FA Women's Super League,2018/2019,19767,2a744245-6cb6-4bb8-8f37-371ac22007b2,Reading WFC,33,10,High Pass,40.311287,115.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19767,d35e0fff-329a-4612-893f-3d22405eabcc,Reading WFC,45,50,High Pass,36.124783,117.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19767,1eb5929b-fe30-4b86-abdc-245dd16734a0,Reading WFC,61,17,High Pass,81.7435,99.0,79.0,short
+37,4,FA Women's Super League,2018/2019,19767,95b91780-b3b7-484e-91f7-6c21d761a2dc,Everton LFC,69,15,High Pass,34.058773,118.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19767,14fb2672-92a4-438b-8d01-8931b7f9c671,Reading WFC,72,32,Low Pass,29.274563,116.0,29.0,unknown
+37,4,FA Women's Super League,2018/2019,19767,4041584d-8749-4b40-a700-8725b2c88bfc,Everton LFC,89,32,High Pass,57.428215,113.0,57.0,unknown
+37,4,FA Women's Super League,2018/2019,19768,77ca1d37-f55c-456c-8a6c-15ff63448ce8,West Ham United LFC,7,25,High Pass,43.174065,110.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19768,0b9b7ffd-8f79-40de-8fc3-c374355b0226,Bristol City WFC,86,5,High Pass,34.20526,111.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19768,56e0ad14-c7c4-4764-bc8a-ce09488451bc,Bristol City WFC,91,50,High Pass,54.129475,109.0,54.0,unknown
+37,4,FA Women's Super League,2018/2019,19769,756ece1a-0363-4147-94a1-099b9d53dff1,West Ham United LFC,2,0,High Pass,45.54119,113.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19769,8a73ffd4-fc59-44e9-bfab-070dd1bcafb8,Brighton & Hove Albion WFC,26,41,High Pass,47.169907,116.0,48.0,unknown
+37,4,FA Women's Super League,2018/2019,19769,60dd21b3-c3f3-42da-b179-8aacbc7e42ae,Brighton & Hove Albion WFC,32,36,High Pass,42.44997,109.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19769,00976e98-242f-47b0-967c-2354f70c3525,Brighton & Hove Albion WFC,37,35,High Pass,42.953465,111.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19769,1c01fc74-373a-48f8-aa2a-160c0e5a66d2,West Ham United LFC,65,40,High Pass,44.407207,114.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19769,f3a1c456-5dae-4514-99f1-df8421fda030,West Ham United LFC,66,57,High Pass,42.953465,111.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19769,d804af84-a29c-479a-a0ec-a77de915184b,West Ham United LFC,84,6,High Pass,37.48333,114.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19770,fe5b5b70-67b8-430f-bfdb-070f274c6f3b,Arsenal WFC,8,26,Low Pass,31.144823,117.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19770,2ebec234-4ef0-4879-bd21-cad6ca52add0,Manchester City WFC,24,29,High Pass,35.1141,108.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19770,4049b0df-4522-4ff6-9cb2-26cc0d8223b6,Arsenal WFC,36,51,High Pass,45.35416,109.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19770,72d7e385-d85e-446e-afaf-f59f8342017f,Arsenal WFC,55,18,High Pass,38.832977,112.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19770,5740a41b-157a-4742-b347-ca69b0362987,Arsenal WFC,65,20,High Pass,49.0408,106.0,48.0,unknown
+37,4,FA Women's Super League,2018/2019,19770,0302c6d1-3af0-4399-9a72-ff4cdcf2ad45,Arsenal WFC,69,41,High Pass,37.65634,113.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19770,8c2f432c-bc29-4e58-9ef4-a138dfdc7b69,Arsenal WFC,78,38,High Pass,34.234486,116.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19771,3cd3712a-2ba0-4c1b-931b-6716561ff667,Yeovil Town LFC,10,56,High Pass,43.931767,111.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19771,5cc6ab68-be51-4b7a-b424-eae5b127c9ca,Birmingham City WFC,22,58,High Pass,37.85499,112.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19771,15e6be22-9a6f-44a0-bd0f-26db2681ef6b,Birmingham City WFC,34,16,High Pass,39.319206,115.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19771,00d89b95-ad89-4048-8343-6664a7fe512a,Birmingham City WFC,36,36,High Pass,66.0,120.0,66.0,short
+37,4,FA Women's Super League,2018/2019,19771,31ae23d9-f744-4e78-b133-f87a4f5ba157,Birmingham City WFC,44,26,High Pass,41.04875,118.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19771,5a5951d9-f54d-42bd-84b3-6a71f9894179,Birmingham City WFC,52,18,High Pass,46.69047,112.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19771,b29914a4-87c8-4afb-8687-eee1499746c5,Birmingham City WFC,57,38,High Pass,44.181442,116.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19771,12bfcb81-fc72-4f86-a796-3d30811e9def,Birmingham City WFC,58,4,High Pass,46.52956,113.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19772,c8b9fa9b-53a6-47d4-8e2c-abce3cca95e4,Chelsea FCW,4,42,High Pass,36.40055,110.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19772,e48ca35f-cda6-40b2-b576-64f483b7c8af,Reading WFC,14,49,High Pass,53.460266,113.0,53.0,unknown
+37,4,FA Women's Super League,2018/2019,19772,9092b394-6d4a-4c65-bee9-6e9cf4719919,Chelsea FCW,31,1,High Pass,46.389652,114.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19772,56baead6-96dc-47d9-93f9-6007260c9931,Chelsea FCW,33,54,High Pass,47.853943,111.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19772,be68c8dc-9e6e-4148-8d32-a9de1383f8e9,Chelsea FCW,35,29,High Pass,37.85499,112.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19772,9a978b24-2baa-4b1b-a733-82d23b1614a1,Reading WFC,37,18,High Pass,52.886673,106.0,52.0,unknown
+37,4,FA Women's Super League,2018/2019,19772,aab8daee-d621-4b28-8e7a-6b52d1056b33,Reading WFC,46,37,High Pass,42.190044,116.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19772,eb759eb0-44c8-4919-9b02-bda55fc83297,Chelsea FCW,47,38,High Pass,44.553337,113.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19772,258acdbd-d257-4a4e-8036-92bb33195e5c,Reading WFC,91,59,High Pass,40.012497,119.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19773,94893214-81b7-47c9-b952-d9c3aadf1ed5,Everton LFC,16,43,High Pass,45.099888,117.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19773,496bdfa7-8319-4665-9e81-e289ed2c573a,Liverpool WFC,25,33,High Pass,50.447994,108.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19773,66b6ee82-14b6-4303-9c3f-dbdf66272eae,Everton LFC,33,57,High Pass,42.296574,115.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19773,4e130919-b304-44b9-9602-b25d1d3b9067,Everton LFC,63,52,High Pass,32.01562,119.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19774,3b78d4e4-cf1f-45f4-b344-be883f198fff,Everton LFC,7,16,High Pass,38.118237,117.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19774,d10c1cd2-16c4-441b-b149-1e5af03d7fbe,Bristol City WFC,34,36,High Pass,40.04997,118.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19774,6dea7b4e-9dc7-45eb-ae19-f19755cab325,Everton LFC,36,37,High Pass,40.012497,119.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19774,2dd94e18-1a78-4c69-beea-361616a1bab8,Bristol City WFC,49,31,High Pass,39.051247,118.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19774,0c5279c9-1149-4349-b37f-2391b169d245,Bristol City WFC,59,59,High Pass,43.737854,112.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19774,387debd6-6848-4b68-8837-335892062488,Everton LFC,87,2,High Pass,34.058773,118.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19774,29f77bda-914a-4aae-9ca5-2586a127da4a,Everton LFC,88,5,High Pass,38.470768,114.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19775,d5e59e00-189a-430e-b0e6-3fc4a30e2601,Reading WFC,11,51,High Pass,47.67599,112.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19775,e20ff198-09bc-48a8-a583-e81b28a6e7ef,Liverpool WFC,28,53,High Pass,36.05551,118.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19775,677b0e1b-1a11-4fd1-b34d-63a7f7e4874b,Reading WFC,77,25,High Pass,37.054016,118.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19775,fb00fd78-6eea-46a6-8664-545638a00f52,Reading WFC,90,20,High Pass,37.054016,118.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19776,ea4b6816-6219-4182-b51b-9c5556de8d11,Brighton & Hove Albion WFC,8,30,High Pass,59.808025,99.0,57.0,short
+37,4,FA Women's Super League,2018/2019,19776,a9fb7461-d3bd-48f1-b953-e083404f08f5,Chelsea FCW,23,22,High Pass,34.132095,117.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19776,0e36a6a8-a2e4-44f8-9bd9-d8db31687d9c,Chelsea FCW,33,4,High Pass,52.46904,113.0,53.0,unknown
+37,4,FA Women's Super League,2018/2019,19776,98509486-b2cc-459f-b777-1a2e80ae265a,Chelsea FCW,52,29,High Pass,43.289722,115.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19776,97077ec9-6a7f-4eb7-ad03-89c3a9379d27,Brighton & Hove Albion WFC,53,38,High Pass,46.09772,110.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19776,6a444b59-84a8-46a9-a680-bf2255071d1f,Chelsea FCW,71,45,High Pass,39.051247,118.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19776,f8e62081-d45f-444f-9c4c-c59dcca601d4,Chelsea FCW,74,48,High Pass,39.623226,113.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19777,bd0d7392-2881-40f6-8968-6b7f6d4e33aa,West Ham United LFC,24,3,High Pass,19.416489,116.0,19.0,unknown
+37,4,FA Women's Super League,2018/2019,19777,cf8e4c26-c5fd-4424-a020-da4f0ac893a4,West Ham United LFC,41,33,High Pass,43.56604,113.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19777,1e7500fa-cfa7-4081-ba03-a6ba6242ebb2,West Ham United LFC,45,34,High Pass,40.024994,111.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19777,b1c76b2d-8096-4f06-babe-b49da90082ce,West Ham United LFC,46,13,High Pass,35.902645,112.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19778,f61ed398-dd09-47a1-8f2a-8fb49a388677,Manchester City WFC,47,5,High Pass,32.06244,118.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19778,40227405-0ee1-4842-a41e-c005ccd8f75f,Birmingham City WFC,51,44,High Pass,43.289722,115.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19778,d8eeb547-8528-45e1-883f-43d50e9a7597,Birmingham City WFC,53,21,High Pass,44.407207,114.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19778,7046ce3f-423c-46a3-9b3f-89076754905f,Manchester City WFC,56,28,High Pass,34.132095,117.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19778,1616b215-1a04-44d2-9fbb-40a75eef233c,Manchester City WFC,58,23,High Pass,46.69047,112.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19778,73d1f7ff-6247-4026-96bd-8d198259ee3c,Birmingham City WFC,78,59,High Pass,45.39824,114.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19778,ffb801ec-2197-4377-9c00-44edad338fec,Birmingham City WFC,82,58,High Pass,71.00704,119.0,72.0,short
+37,4,FA Women's Super League,2018/2019,19778,ce9c8e74-1d1a-4fc6-a796-4a446db5f32d,Manchester City WFC,85,56,High Pass,56.0,120.0,56.0,unknown
+37,4,FA Women's Super League,2018/2019,19778,f3481bce-dd8e-4013-9a52-828973ed61ce,Manchester City WFC,94,19,High Pass,37.48333,114.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,60423b35-2e94-4aef-8f16-9f681b01beb9,Manchester City WFC,31,43,High Pass,41.303753,115.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,9d2145ea-47ca-4be4-a251-4dcc2e01694f,Bristol City WFC,37,12,High Pass,35.22783,116.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,ef06ae79-db7c-4853-8edd-8f7ed024e2c0,Manchester City WFC,45,0,High Pass,41.976185,111.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,ecf8f3a2-38e7-4ce1-9b11-41cd7e5d434b,Manchester City WFC,50,35,Low Pass,33.37664,115.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,a028acd0-6afc-4785-a883-3723a9dc0286,Manchester City WFC,52,6,High Pass,33.37664,115.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,08541459-49ed-46f4-9f0e-792445472244,Manchester City WFC,64,8,High Pass,38.832977,112.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,03526c84-ae31-430a-94a3-652886f03603,Manchester City WFC,73,14,High Pass,37.336308,115.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,681b4fa0-b3d1-4e2f-b3a8-881cf8616445,Manchester City WFC,74,57,High Pass,32.24903,116.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,dc2f74f2-029c-431e-a841-945ed2ce1cd8,Manchester City WFC,80,44,High Pass,39.849716,108.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,a2753c55-41f5-4a97-83f6-53e8f47f615b,Manchester City WFC,81,10,High Pass,48.507732,113.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19779,ec121fae-c4db-4c59-b3e4-a3a39f660a14,Manchester City WFC,89,4,High Pass,37.336308,115.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19780,61e5305b-9805-4f0a-8c54-d97e402820a2,Brighton & Hove Albion WFC,5,47,High Pass,35.35534,115.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19780,0c1e001c-c2a0-4821-8ad4-437ea2c52a4c,Brighton & Hove Albion WFC,32,58,High Pass,46.270943,115.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19780,419e65d5-2af8-48d2-bf61-405ae29c44ae,Liverpool WFC,57,57,High Pass,39.45884,114.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19780,96ceb361-05af-409f-8557-3a6fbc3e0513,Brighton & Hove Albion WFC,63,29,High Pass,55.7315,111.0,55.0,unknown
+37,4,FA Women's Super League,2018/2019,19780,2ccbbac0-2cda-43e0-aab2-9a34fde92635,Brighton & Hove Albion WFC,65,4,High Pass,43.174065,110.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19780,d8d6091a-516f-4b76-89d3-fed53bbf8a17,Liverpool WFC,81,37,High Pass,49.365982,114.0,50.0,unknown
+37,4,FA Women's Super League,2018/2019,19780,71cb5f9e-8db5-47ff-b425-8b5af744a592,Liverpool WFC,83,32,High Pass,38.327538,115.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19781,0ddcd39d-6234-447a-b74c-60c8b2d72373,Arsenal WFC,8,38,High Pass,35.22783,116.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19781,bdc561a5-5092-4668-9d16-50cbfab0c1ca,Arsenal WFC,24,38,High Pass,47.67599,112.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19781,6cbba7d5-f5c4-4157-9d15-4ef730caffa5,Arsenal WFC,29,58,High Pass,43.416588,114.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19781,b2557dfa-ed8f-490d-b59f-05f71ec51449,West Ham United LFC,37,9,High Pass,79.025314,118.0,79.0,short
+37,4,FA Women's Super League,2018/2019,19781,6c50d19b-1fc6-475f-94a5-9bba9bb425ad,Arsenal WFC,39,26,High Pass,48.270073,109.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19781,3c20a4fb-63c3-4e79-a41a-6903cee65129,Arsenal WFC,41,51,High Pass,28.284271,116.0,28.0,unknown
+37,4,FA Women's Super League,2018/2019,19781,4b74623c-928d-4ed7-b419-1a6b32424407,Arsenal WFC,53,39,High Pass,43.737854,112.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19781,1ed2381f-d5ba-4942-848e-4213f01bda11,Arsenal WFC,54,31,High Pass,42.426407,114.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19781,50cdd4c6-6b23-4968-ad9d-0dfee996cf63,Arsenal WFC,64,5,High Pass,39.623226,113.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19781,fde5288c-8526-4050-b1e5-55d23c32c06a,Arsenal WFC,84,3,Low Pass,25.612497,100.0,16.0,short
+37,4,FA Women's Super League,2018/2019,19782,f9942ab6-0b20-4bf0-8f56-5d265704a7a1,Birmingham City WFC,50,14,High Pass,44.102154,117.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19782,d703cf11-c65d-49f8-a74c-c98e726a14be,Birmingham City WFC,53,21,High Pass,47.042534,118.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19782,33ed7a8f-f8f5-40a4-943a-d8431a13a64c,Reading WFC,62,38,High Pass,43.737854,112.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19782,4cbab395-55ea-469c-a26c-4cfb1534f493,Reading WFC,65,57,Low Pass,22.022715,119.0,23.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,ef28889f-7553-4e17-97ba-9a65f91507bf,Chelsea FCW,2,59,High Pass,26.019224,119.0,27.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,68f717e7-2d35-47cf-8db9-5638c619ccc5,Chelsea FCW,10,26,High Pass,31.144823,117.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,054c106a-3896-40c4-8d2d-77d3b735d5ce,Chelsea FCW,14,42,High Pass,37.65634,113.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,7a1a35c8-354a-4881-b231-a02a809474b2,Chelsea FCW,16,28,High Pass,27.89265,113.0,28.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,b2335ffb-ac33-477a-9d96-678f4f45f7ee,Chelsea FCW,19,55,High Pass,40.60788,113.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,7a85d473-47d4-43e7-b33e-731cfae4a070,Chelsea FCW,25,14,Low Pass,31.320919,111.0,30.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,8676bb4d-5379-4a4f-8991-76078661a7ff,Chelsea FCW,35,50,High Pass,43.931767,111.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,4ad8dac2-44d8-4291-9908-6c48e1d276b8,Chelsea FCW,49,15,High Pass,33.955853,112.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,5e2c6d12-1d4c-43c5-8dba-209667453283,Chelsea FCW,50,53,High Pass,42.755116,112.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,76c33bc7-6416-4aa3-b84b-8539c7a7d46d,Chelsea FCW,59,30,High Pass,42.047592,118.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,ab1e1461-d086-4b93-b3ed-da88e802750a,Everton LFC,71,37,High Pass,41.0,111.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19783,fe320bd0-d9aa-440f-89ea-2970aed3ff01,Everton LFC,93,40,High Pass,43.56604,113.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19784,d74fbd21-c863-45c2-9465-ab2ec52de06b,Brighton & Hove Albion WFC,3,33,High Pass,39.20459,116.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19784,90f51d03-b774-4263-8bcf-5d6bc5d26665,Brighton & Hove Albion WFC,18,52,High Pass,31.400637,115.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19784,50f67c89-efa7-49cf-a830-8fb9f329a37a,Everton LFC,35,50,High Pass,79.40403,112.0,80.0,short
+37,4,FA Women's Super League,2018/2019,19784,6937fac1-f909-48e8-a739-f15e233fa128,Everton LFC,49,19,High Pass,38.118237,117.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19784,a8fb90c1-9e59-4eae-935e-d7978253020b,Brighton & Hove Albion WFC,60,8,High Pass,45.276924,115.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19784,7e7659a0-b4b8-45c7-b022-1e8764df946e,Brighton & Hove Albion WFC,90,27,High Pass,43.737854,112.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19785,743e09e8-e570-406f-8477-b2cd0841d41d,Arsenal WFC,14,3,High Pass,33.24154,116.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19785,0b1b0391-d58d-4122-8da9-90b75b295d97,Arsenal WFC,68,33,High Pass,45.54119,113.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19785,6965dab9-2fcf-4e47-9edc-ff8c25731b1d,Chelsea FCW,73,58,High Pass,34.713108,113.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19785,89e60144-bba4-477e-b62f-00cc67a55c97,Chelsea FCW,74,32,High Pass,69.00725,119.0,69.0,short
+37,4,FA Women's Super League,2018/2019,19785,64739140-55ce-46c1-ae72-d68841507c14,Arsenal WFC,82,25,High Pass,43.56604,113.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19785,a60356e2-8372-4624-b674-b707f0fab088,Arsenal WFC,89,42,High Pass,37.64306,109.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19785,cdd450ad-aecf-402e-878f-4df9423c3627,Arsenal WFC,92,18,High Pass,46.389652,114.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19785,b9ffa3f1-2ec1-4d9f-88d0-55c3836967aa,Arsenal WFC,93,31,High Pass,38.470768,114.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19786,1a77bc45-e5b3-461e-86d0-32826fb78dde,Manchester City WFC,21,31,High Pass,37.48333,114.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19786,a6de97ac-b665-43b3-9ab8-a92a773ff685,West Ham United LFC,37,51,High Pass,40.792156,112.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19786,88e9cf22-24b2-4977-b12d-4651a831829d,West Ham United LFC,43,17,High Pass,35.902645,112.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19786,923df7a0-df7b-471d-b9ce-3325b95c2813,West Ham United LFC,43,59,High Pass,45.221676,106.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19786,726c01cd-2366-4e81-839a-00c375fc9bd1,Manchester City WFC,48,9,High Pass,38.118237,117.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19786,5c68ebde-2fe2-4983-adab-a8e41327c5c9,Manchester City WFC,70,22,High Pass,37.12142,117.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19786,9f06e719-881f-4e55-8b1e-0c41c85d23fa,Manchester City WFC,79,24,High Pass,39.20459,116.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19786,93a58aca-e367-4420-880d-812310ecc1ed,Manchester City WFC,82,18,High Pass,39.115215,117.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19787,34fb4d45-6f79-4a3e-ac42-35b7e2b97be2,Birmingham City WFC,43,33,High Pass,46.389652,114.0,46.0,unknown
+37,4,FA Women's Super League,2018/2019,19788,6874af9a-cfe3-43f0-b17d-215804acfbb6,Yeovil Town LFC,42,7,High Pass,36.878178,112.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19788,95cc583a-2fb8-428e-8fc1-8a8c48e359f1,Liverpool WFC,65,16,High Pass,35.510563,114.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19788,4df63aa5-3bca-4d21-a0b8-c469cb748dae,Liverpool WFC,68,44,High Pass,44.911022,111.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19788,41f5e6e3-d79f-4557-99a3-9fc8f0fc5e04,Liverpool WFC,89,13,High Pass,41.19466,116.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19788,ef886849-d9f9-48ed-a2bf-f3fbd308a3a1,Yeovil Town LFC,95,9,High Pass,35.510563,114.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19789,304f8919-698b-4b53-8397-698c6f8d6711,Chelsea FCW,10,45,High Pass,33.13608,117.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19789,4422dbd9-6c8d-40a0-8fb1-ef48d8f691cf,Birmingham City WFC,40,4,High Pass,32.06244,118.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19789,a80edc24-ca88-49ad-a94f-47ca8968a6bb,Chelsea FCW,44,39,High Pass,48.6621,112.0,49.0,unknown
+37,4,FA Women's Super League,2018/2019,19789,348ccde3-2b83-469e-83c7-a6da6417eb64,Chelsea FCW,45,3,High Pass,43.416588,109.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19789,3e0e3bb9-903e-49bd-9030-533612f91415,Birmingham City WFC,77,2,High Pass,48.052055,110.0,48.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,a6ff0917-b628-4867-90de-7cd9f5ab7fab,Manchester City WFC,19,46,High Pass,37.12142,117.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,d08a96ef-cc87-422e-b172-ef4d3f451bb4,Manchester City WFC,20,24,High Pass,43.104523,117.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,8e1bb549-0044-4cbf-a8c4-41e55b98a200,Manchester City WFC,24,28,High Pass,69.856995,104.0,68.0,short
+37,4,FA Women's Super League,2018/2019,19790,3b242c9c-7e63-4a93-903e-d7401f02cdb9,Manchester City WFC,39,25,High Pass,41.303753,115.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,77d61e6c-653d-43fc-9988-22f0f83f04fe,Manchester City WFC,47,44,High Pass,39.319206,115.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,a95168e9-c3d0-4adc-bbef-5d078b00c8c0,Manchester City WFC,48,12,High Pass,43.289722,115.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,30bf45ca-46c7-49b7-9935-c4247ca4949d,Manchester City WFC,51,27,High Pass,36.345562,115.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,c73a37a1-050b-4656-9126-1503599e8b91,Manchester City WFC,51,46,High Pass,41.303753,115.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,2cb91d38-c54d-42e6-913f-346e5898f260,Brighton & Hove Albion WFC,59,59,High Pass,57.0,120.0,58.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,a2fc3212-0742-4531-a677-8d29c7f0e370,Manchester City WFC,67,44,High Pass,40.853397,105.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,c2a8264e-dc79-4cd2-b141-650ebacaa62c,Manchester City WFC,75,45,High Pass,40.1995,116.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,3c231255-9d72-41cc-8fc5-61b32e2ddd2e,Manchester City WFC,82,53,High Pass,47.095646,117.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,cffdaed7-823b-4521-a25a-4fee3fc07456,Brighton & Hove Albion WFC,90,17,High Pass,43.416588,114.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19790,b9887ab1-769a-4bc3-9a4b-3f7162db247f,Manchester City WFC,93,45,High Pass,53.75872,111.0,54.0,unknown
+37,4,FA Women's Super League,2018/2019,19791,042b14fa-45e4-46da-afc3-fbc2379c0790,Reading WFC,47,37,High Pass,46.52956,113.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19791,97c9cbfb-37a1-48a5-8aad-1b17fa6fe501,Reading WFC,55,25,High Pass,38.327538,110.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19791,096760f4-3b3b-4315-9541-d573f571badc,Arsenal WFC,60,25,High Pass,42.579338,113.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19791,b59c73cd-11ce-467a-8464-73cbdf01b36f,Arsenal WFC,78,6,High Pass,37.85499,112.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19792,d6ca8cec-f594-41e7-b1c3-eecdc9ca0ef9,Bristol City WFC,16,11,High Pass,43.289722,115.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19792,96fcdfa1-d553-43eb-9af6-cff6b6fad10b,Bristol City WFC,36,49,High Pass,39.45884,114.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19792,0e0acb1f-dfc1-474c-ac15-70e1ae03b674,Bristol City WFC,37,50,High Pass,37.12142,117.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19792,57cdb75a-4188-4ffa-a8fa-5f4e9d0dbbfc,Bristol City WFC,69,52,High Pass,43.65776,105.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19792,cc0d2b52-eca9-45f2-8fdb-12829fb18ccc,Yeovil Town LFC,86,18,High Pass,38.013157,119.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19792,6ce6caab-90f1-40d9-a840-52a4a939cad6,Bristol City WFC,88,39,High Pass,40.1995,116.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19793,532dbcdb-09b7-40de-bbc7-5f573a128ad1,West Ham United LFC,5,59,High Pass,36.05551,118.0,36.0,unknown
+37,4,FA Women's Super League,2018/2019,19793,12829c29-c960-45de-8234-fbfd52e94245,West Ham United LFC,38,35,High Pass,32.06244,118.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19793,99cb227c-25f8-4aef-8390-8de81ceea552,West Ham United LFC,82,41,High Pass,39.56008,106.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19793,24f04ef8-b674-4666-91db-a0699bf9d978,West Ham United LFC,87,46,High Pass,45.891174,111.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19794,1c1569bd-acd9-4800-aa57-18a31bfc902a,Bristol City WFC,11,13,High Pass,38.327538,115.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19794,4ce3fbb5-ee7b-4b49-965a-ea3af8752299,Bristol City WFC,13,11,High Pass,52.17279,109.0,51.0,unknown
+37,4,FA Women's Super League,2018/2019,19794,4c666330-9e51-4fc1-a491-43f1da8d76b9,Chelsea FCW,53,8,High Pass,43.416588,114.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19795,21753ae3-1d7d-41bc-918a-07801b31e525,West Ham United LFC,12,5,Low Pass,27.0,120.0,28.0,unknown
+37,4,FA Women's Super League,2018/2019,19795,b38177a2-464f-4f3e-9e4b-a26d27f008a5,West Ham United LFC,17,43,High Pass,46.010868,119.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19795,75864f63-7d5a-4af9-becf-c4173aff3caa,Reading WFC,22,29,High Pass,28.160255,112.0,28.0,unknown
+37,4,FA Women's Super League,2018/2019,19795,c5e54755-22d5-4ce4-90b1-cc732d851232,Reading WFC,36,30,High Pass,43.931767,111.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19795,523c152d-89fd-4c25-9156-290557e7d35a,Reading WFC,36,58,High Pass,41.231056,104.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19795,469ea433-d514-4642-9a26-0847df17aec6,West Ham United LFC,43,26,Low Pass,29.0,120.0,30.0,unknown
+37,4,FA Women's Super League,2018/2019,19795,9b8c0e7b-66ac-4301-afda-e899bc7c5fdd,West Ham United LFC,83,55,High Pass,43.56604,113.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19796,351d224d-c75b-4fc0-9577-759721b5fea2,Birmingham City WFC,2,59,High Pass,34.20526,111.0,33.0,unknown
+37,4,FA Women's Super League,2018/2019,19796,a057dd37-397e-445c-a8a9-e14f2029cc71,Brighton & Hove Albion WFC,11,37,High Pass,80.80842,103.0,80.0,short
+37,4,FA Women's Super League,2018/2019,19796,838f8082-25da-4550-b4f9-7082850e76c4,Brighton & Hove Albion WFC,62,2,High Pass,36.67424,113.0,37.0,unknown
+37,4,FA Women's Super League,2018/2019,19796,1ca92fca-14fc-4d5f-aa09-2f997d6caac5,Birmingham City WFC,63,18,High Pass,49.365982,114.0,50.0,unknown
+37,4,FA Women's Super League,2018/2019,19796,dd0e6fad-7b9c-455c-a059-c775223620a3,Brighton & Hove Albion WFC,64,35,High Pass,46.173584,116.0,47.0,unknown
+37,4,FA Women's Super League,2018/2019,19796,464c1660-1ce4-46b9-ab2d-fde6bf30d6e0,Brighton & Hove Albion WFC,70,28,High Pass,33.06055,118.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19796,4f49d0c7-9161-4e22-add0-2b1b12c5f352,Brighton & Hove Albion WFC,71,0,High Pass,38.118237,117.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19797,b92a723d-6ee6-4353-af5d-c127c3b9bc6d,Arsenal WFC,4,35,High Pass,33.37664,115.0,34.0,unknown
+37,4,FA Women's Super League,2018/2019,19797,ded9b1ae-a5cb-4eeb-ac12-f41dbe62a5fc,Arsenal WFC,19,24,Low Pass,34.132095,117.0,35.0,unknown
+37,4,FA Women's Super League,2018/2019,19797,8845608f-e59b-4b98-8a06-50a98e5c8521,Arsenal WFC,32,19,High Pass,43.416588,109.0,43.0,unknown
+37,4,FA Women's Super League,2018/2019,19797,47cd57bc-12cd-4963-afdf-c6b931a37583,Arsenal WFC,56,35,High Pass,44.553337,113.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19797,62460790-503c-4802-89ea-7235104c7049,Arsenal WFC,76,15,Low Pass,37.054016,118.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19797,5156c86c-f7a8-4038-884f-ec4e8f8305f6,Arsenal WFC,82,10,Low Pass,74.30343,84.0,65.0,short
+37,4,FA Women's Super League,2018/2019,19798,bf908d90-a653-48ef-b894-753e4de6c3ee,Everton LFC,7,55,High Pass,37.01351,119.0,38.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,73be9ba9-c44b-4c77-b882-a5e9ea3c7930,Everton LFC,8,48,High Pass,40.024994,111.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,8693211b-aba4-41ad-9a90-fa314a0418a5,Manchester City WFC,13,16,High Pass,65.00769,119.0,66.0,short
+37,4,FA Women's Super League,2018/2019,19798,84ff0f7d-c381-46b9-aa28-e8f71963574a,Manchester City WFC,15,23,High Pass,46.32494,109.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,61992b8a-b69d-431f-a6cb-01e6bae08b60,Everton LFC,26,22,High Pass,43.104523,117.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,fff1440e-1139-4992-80ed-19f2ac2af3e1,Manchester City WFC,39,43,High Pass,40.024994,111.0,39.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,86919629-b4ce-40ae-bf38-e73443f17bf8,Manchester City WFC,49,50,High Pass,67.0,120.0,67.0,short
+37,4,FA Women's Super League,2018/2019,19798,fb7e4324-d1c7-4840-83ce-e2760e0f72f3,Manchester City WFC,54,53,High Pass,45.39824,114.0,45.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,502380c8-0589-4449-835e-a09ef9fbab69,Manchester City WFC,75,6,High Pass,44.553337,113.0,44.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,b04a6338-0c02-417a-9142-b0c2431ed98e,Manchester City WFC,80,25,High Pass,40.012497,119.0,40.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,0427cab2-e9ea-4272-be4c-1c2b716296a3,Manchester City WFC,81,3,High Pass,41.19466,116.0,42.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,cb9dbec6-319d-45e2-8426-8475fbcfdb9c,Everton LFC,85,30,High Pass,40.311287,115.0,41.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,67b544d5-302d-4a46-b1eb-001b66f5114e,Manchester City WFC,89,24,High Pass,32.01562,119.0,32.0,unknown
+37,4,FA Women's Super League,2018/2019,19798,d90597ae-e874-45ac-b4d7-3c77185af03d,Manchester City WFC,93,10,High Pass,38.052597,118.0,38.0,unknown
+182,281,Liga F,2023/2024,3911312,c819c839-0789-4451-a623-5a254a8781c8,Levante UD Femenino,27,34,High Pass,37.098923,115.3,36.9,unknown
+16,21,Champions League,2009/2010,18235,ca894de9-b8bf-4af1-95e0-dcc1970b0a0d,Bayern Munich,13,18,High Pass,49.25444,115.0,49.0,unknown
+16,21,Champions League,2009/2010,18235,65beff83-2539-4730-8b95-f38ed74fe744,Inter Milan,47,22,High Pass,38.600517,109.0,37.0,unknown
+16,21,Champions League,2009/2010,18235,78c83ef4-28cb-419e-af9b-60d47cc6d2dd,Inter Milan,55,40,High Pass,44.64303,108.0,43.0,unknown
+16,21,Champions League,2009/2010,18235,b8740f66-402e-459e-bebf-1c7a9b74611c,Bayern Munich,57,5,High Pass,78.63841,110.0,78.0,short
+16,21,Champions League,2009/2010,18235,3da46557-7c0d-4172-94e9-6f865b4f7777,Bayern Munich,75,47,High Pass,42.190044,116.0,42.0,unknown
+16,22,Champions League,2010/2011,18236,63772e64-3aaa-4381-802f-eedcb8d7dac1,Barcelona,66,7,High Pass,37.215588,116.0,38.0,unknown
+16,23,Champions League,2011/2012,18237,e7c5d258-ea65-45f7-ac99-2f73616ad13a,Bayern Munich,4,22,High Pass,38.327538,115.0,39.0,unknown
+16,23,Champions League,2011/2012,18237,59be132f-92cc-4089-904e-421563a7d3e0,Bayern Munich,17,46,High Pass,44.911022,111.0,45.0,unknown
+16,23,Champions League,2011/2012,18237,884aaed4-78ed-4186-8509-af874fa1e9b1,Bayern Munich,18,0,High Pass,44.28318,115.0,45.0,unknown
+16,23,Champions League,2011/2012,18237,cc56ff4b-691e-4c93-9534-3239282fca38,Bayern Munich,21,10,High Pass,42.579338,113.0,43.0,unknown
+16,23,Champions League,2011/2012,18237,47011f21-6356-472f-be6e-69bfccccbdd7,Bayern Munich,22,38,High Pass,33.54102,114.0,33.0,unknown
+16,23,Champions League,2011/2012,18237,c6a0b785-3270-400d-b3e4-3e1be860712c,Bayern Munich,24,28,High Pass,45.54119,113.0,46.0,unknown
+16,23,Champions League,2011/2012,18237,6b082574-4b45-4504-9561-e477ef2d60fa,Bayern Munich,39,9,High Pass,79.51101,111.0,79.0,short
+16,23,Champions League,2011/2012,18237,b2254001-21a8-4f2c-ae5d-6e38661b3461,Bayern Munich,60,56,High Pass,47.853943,111.0,47.0,unknown
+16,23,Champions League,2011/2012,18237,f8814ba8-dfdc-4691-9756-727c3784681a,Bayern Munich,65,43,High Pass,41.19466,116.0,41.0,unknown
+16,23,Champions League,2011/2012,18237,b2b689e1-a935-4874-94cd-a787c13e85fe,Bayern Munich,68,28,High Pass,29.274563,116.0,29.0,unknown
+16,23,Champions League,2011/2012,18237,63850274-ffd8-4182-a576-d98236fce7d8,Bayern Munich,68,49,High Pass,36.345562,115.0,36.0,unknown
+16,23,Champions League,2011/2012,18237,8c66587f-1382-4c26-97c7-e0a397e7c4a5,Bayern Munich,75,40,High Pass,28.442924,115.0,28.0,unknown
+16,23,Champions League,2011/2012,18237,ad8cbf53-be02-48e5-889c-d7fb16e3efad,Bayern Munich,76,4,High Pass,41.0,111.0,40.0,unknown
+16,23,Champions League,2011/2012,18237,85607a42-f7ad-4b61-aec3-47841b078000,Chelsea,87,51,High Pass,33.734257,113.0,33.0,unknown
+16,23,Champions League,2011/2012,18237,a147a034-12f0-48ab-85d4-c42457951fe1,Bayern Munich,90,32,High Pass,48.270073,109.0,47.0,unknown
+16,23,Champions League,2011/2012,18237,b8d6aeae-a755-4e0b-a76a-a9efc457655b,Bayern Munich,97,13,Low Pass,26.172504,117.0,26.0,unknown
+16,23,Champions League,2011/2012,18237,324dfd7c-bc3b-4b47-9c65-9fe6b7bf739d,Bayern Munich,107,3,High Pass,32.984844,112.0,33.0,unknown
+16,23,Champions League,2011/2012,18237,63c00e41-191d-4f10-8378-dc3f24cb9fa5,Bayern Munich,112,26,High Pass,48.08326,106.0,46.0,unknown
+16,24,Champions League,2012/2013,18240,291614d1-869c-4f66-af79-6b25677eb33c,Borussia Dortmund,2,59,High Pass,33.734257,113.0,33.0,unknown
+16,24,Champions League,2012/2013,18240,2899c198-64c3-4489-b984-8235905ae1cf,Borussia Dortmund,6,39,High Pass,42.296574,115.0,43.0,unknown
+16,24,Champions League,2012/2013,18240,9af0b126-1e89-4e57-8ca1-21003d473df8,Borussia Dortmund,13,49,High Pass,32.55764,114.0,32.0,unknown
+16,24,Champions League,2012/2013,18240,9275e9e8-96fa-417d-b496-ee5c6b83cadd,Borussia Dortmund,14,24,High Pass,41.773197,112.0,41.0,unknown
+16,24,Champions League,2012/2013,18240,8a1bf327-6935-46f3-99c1-aace3f63462a,Borussia Dortmund,19,7,High Pass,28.160255,112.0,28.0,unknown
+16,24,Champions League,2012/2013,18240,f8708ebb-178b-48e9-aaac-0112e2adc7e7,Bayern Munich,26,24,High Pass,42.953465,111.0,42.0,unknown
+16,24,Champions League,2012/2013,18240,dd58f3cf-f24a-4726-90c3-d918602dd2e7,Bayern Munich,30,5,High Pass,26.476404,115.0,26.0,unknown
+16,24,Champions League,2012/2013,18240,88820068-29f1-4cd7-a5a2-694451e9b16e,Bayern Munich,36,30,High Pass,43.416588,114.0,43.0,unknown
+16,24,Champions League,2012/2013,18240,290f8ca0-193b-4c68-a6c9-f6fd1594f803,Bayern Munich,58,20,High Pass,36.496574,114.0,36.0,unknown
+16,24,Champions League,2012/2013,18240,dbc5640f-fd0b-4da1-a79d-54b0d16d5f4f,Borussia Dortmund,62,49,High Pass,28.460499,111.0,28.0,unknown
+16,24,Champions League,2012/2013,18240,ec2ee26e-ef09-4819-a0e8-c13c1ea1f825,Bayern Munich,69,0,High Pass,30.413813,115.0,30.0,unknown
+16,24,Champions League,2012/2013,18240,5d50aa46-82da-4d7f-b5ed-d945f1309852,Bayern Munich,75,46,High Pass,39.319206,115.0,39.0,unknown
+16,24,Champions League,2012/2013,18240,3e48b4a0-f02e-4f22-a0fa-99136f0531d8,Bayern Munich,82,24,High Pass,43.185646,116.0,44.0,unknown
+16,24,Champions League,2012/2013,18240,715fc20b-0107-4665-9d80-183961b9577f,Bayern Munich,87,21,High Pass,56.142673,116.0,57.0,unknown
+16,25,Champions League,2013/2014,18241,0e3e3357-933b-4847-8f38-e42215f64eff,Atlético Madrid,25,47,High Pass,39.45884,114.0,39.0,unknown
+16,25,Champions League,2013/2014,18241,1df7d80a-bd4d-4463-bdbb-53c8e0e44319,Atlético Madrid,35,20,High Pass,42.201897,110.0,41.0,unknown
+16,25,Champions League,2013/2014,18241,9ad9ba2c-35e3-4577-8209-c61678745058,Real Madrid,38,44,High Pass,68.70953,95.0,65.0,short
+16,25,Champions League,2013/2014,18241,c2bca9f4-d246-4fab-a15f-96ade793c5b8,Atlético Madrid,40,29,High Pass,34.928497,112.0,34.0,unknown
+16,25,Champions League,2013/2014,18241,422b532e-579d-4521-b962-9449ae05a58a,Real Madrid,44,45,High Pass,41.109608,107.0,40.0,unknown
+16,25,Champions League,2013/2014,18241,9a330a10-793f-40d3-8ef1-85afdfa0b68b,Real Madrid,54,1,High Pass,36.138622,111.0,36.0,unknown
+16,25,Champions League,2013/2014,18241,02fa4cc0-a8d5-4429-820d-7607d95750b8,Real Madrid,54,16,High Pass,45.88028,107.0,45.0,unknown
+16,25,Champions League,2013/2014,18241,61ad9752-d756-4e72-aafb-4c572b8f058a,Atlético Madrid,55,52,High Pass,30.016663,119.0,31.0,unknown
+16,25,Champions League,2013/2014,18241,d44d43e3-f7c0-45f2-8dda-8e874baf719d,Atlético Madrid,56,38,High Pass,37.336308,115.0,37.0,unknown
+16,25,Champions League,2013/2014,18241,5b546067-47bb-41d7-be61-d7a2bc8d0750,Atlético Madrid,63,36,High Pass,31.016125,119.0,32.0,unknown
+16,25,Champions League,2013/2014,18241,62c163a3-c293-4ec4-bf26-7144ea203fc9,Atlético Madrid,63,56,High Pass,37.12142,117.0,38.0,unknown
+16,25,Champions League,2013/2014,18241,7d6f8d0a-310d-46c6-a37f-c3d7af01b9be,Atlético Madrid,64,29,Low Pass,29.017237,119.0,30.0,unknown
+16,25,Champions League,2013/2014,18241,cb0d3ff6-dde2-4eb5-abc1-5b8af196b44e,Real Madrid,84,55,Low Pass,36.05551,108.0,35.0,unknown
+16,25,Champions League,2013/2014,18241,52c82eda-75ed-4d33-8072-b730c1962f7b,Real Madrid,92,46,High Pass,39.293766,110.0,38.0,unknown
+16,25,Champions League,2013/2014,18241,60a82be9-e9c3-45e9-97ef-9995e64a7921,Real Madrid,100,20,High Pass,32.38827,115.0,32.0,unknown
+16,25,Champions League,2013/2014,18241,26bcd716-6b17-49c9-b959-dedd2faffb2f,Atlético Madrid,103,27,Low Pass,27.294687,116.0,28.0,unknown
+16,25,Champions League,2013/2014,18241,601e0e21-fbcf-4685-82d1-cb216ff90697,Real Madrid,106,10,High Pass,45.35416,109.0,45.0,unknown
+16,26,Champions League,2014/2015,18242,17abfbaf-61a8-416a-b294-d9a503d87f00,Juventus,1,34,High Pass,37.94733,108.0,36.0,unknown
+16,26,Champions League,2014/2015,18242,274b5d91-555a-4c06-bf6c-0e1bd9182cd3,Juventus,19,31,High Pass,41.773197,112.0,42.0,unknown
+16,26,Champions League,2014/2015,18242,d216a8b9-5b9f-4426-8fab-3d37e2a13285,Barcelona,40,9,High Pass,40.024994,111.0,40.0,unknown
+16,26,Champions League,2014/2015,18242,9d1f3e4d-5b35-4b12-a51a-641ba8fd8269,Juventus,47,47,High Pass,29.427877,115.0,29.0,unknown
+16,26,Champions League,2014/2015,18242,0abb89a0-b636-4bc2-a8ff-5039a51bc194,Barcelona,48,39,High Pass,31.257,116.0,32.0,unknown
+16,26,Champions League,2014/2015,18242,b6fb2262-3ece-4057-ab02-b3838680941b,Barcelona,73,3,High Pass,68.42514,89.0,61.0,short
+16,26,Champions League,2014/2015,18242,8877f4cd-6063-4eb4-a901-9fbac10c47f8,Juventus,74,20,High Pass,34.525352,114.0,35.0,unknown
+16,26,Champions League,2014/2015,18242,c99ca0ed-a127-4e04-a93b-f535880881e1,Juventus,74,39,High Pass,32.55764,114.0,33.0,unknown
+16,26,Champions League,2014/2015,18242,5e677e1f-f660-4756-8c83-0212b5631f10,Juventus,78,11,High Pass,46.389652,114.0,47.0,unknown
+16,26,Champions League,2014/2015,18242,1e6e7089-19c1-4a1e-a6a5-253bc5d2ea27,Juventus,89,18,High Pass,37.363083,110.0,36.0,unknown
+16,27,Champions League,2015/2016,18243,cdb52264-490f-449e-883f-388dad970ed6,Atlético Madrid,29,51,High Pass,34.058773,118.0,35.0,unknown
+16,27,Champions League,2015/2016,18243,5ab38751-0e6b-49c2-97f1-ad456b5285fa,Atlético Madrid,53,28,High Pass,46.173584,116.0,47.0,unknown
+16,27,Champions League,2015/2016,18243,5a9627b8-1d21-4f74-829e-f3abd5aa07be,Real Madrid,56,18,High Pass,34.36568,115.0,34.0,unknown
+16,27,Champions League,2015/2016,18243,516ad132-ffc1-4efd-ae85-ac88166186e2,Real Madrid,67,33,High Pass,40.60788,113.0,41.0,unknown
+16,27,Champions League,2015/2016,18243,b0f13e1f-c99e-47b6-827d-e6ebfc26a59d,Real Madrid,85,26,High Pass,40.1995,116.0,41.0,unknown
+16,27,Champions League,2015/2016,18243,00f93c7b-1757-4bdc-ac7e-34cc9f107b2a,Real Madrid,93,50,High Pass,37.48333,114.0,38.0,unknown
+16,27,Champions League,2015/2016,18243,75ac5532-24ad-4f95-81cf-dca9520f151c,Atlético Madrid,98,1,High Pass,47.26521,115.0,48.0,unknown
+16,27,Champions League,2015/2016,18243,d3ad1c30-cd61-409f-b90e-261756264f22,Atlético Madrid,99,52,High Pass,32.55764,114.0,32.0,unknown
+16,27,Champions League,2015/2016,18243,394a5a48-bdfb-45ce-ad9c-f0434ed4ba33,Atlético Madrid,100,7,High Pass,36.878178,112.0,36.0,unknown
+16,27,Champions League,2015/2016,18243,0e45c9a7-75d1-4c00-8ffe-db9b79c33f41,Atlético Madrid,104,49,High Pass,35.057095,118.0,36.0,unknown
+16,27,Champions League,2015/2016,18243,79408dd0-966b-49dd-bc01-f31694e845ad,Real Madrid,110,8,High Pass,28.86174,113.0,28.0,unknown
+16,27,Champions League,2015/2016,18243,4ed46e18-3be5-4862-b448-30d66327a7d1,Real Madrid,121,48,High Pass,34.928497,112.0,34.0,unknown
+16,2,Champions League,2016/2017,18244,a12abcf2-d79f-46aa-bd97-58e0f930b561,Juventus,36,55,High Pass,44.38468,109.0,44.0,unknown
+16,2,Champions League,2016/2017,18244,1b21c0c3-f3b8-41dd-b9bf-779632f5f968,Real Madrid,47,44,High Pass,41.19466,116.0,42.0,unknown
+43,3,FIFA World Cup,2018,7525,2d409856-dab4-4e88-97b6-a18f400d4676,Russia,2,44,High Pass,32.140316,117.0,33.0,unknown
+43,3,FIFA World Cup,2018,7525,dbf88320-2019-4933-aff8-64ae08039ec1,Russia,9,13,High Pass,57.280014,104.0,56.0,unknown
+43,3,FIFA World Cup,2018,7525,88a132d7-941a-4501-9a1d-f40fcb09032d,Russia,11,23,High Pass,33.13608,117.0,35.0,unknown
+43,3,FIFA World Cup,2018,7525,c0a0798f-87a5-461c-89f8-69e3807dd9ca,Saudi Arabia,20,55,High Pass,15.033297,118.0,16.0,short
+43,3,FIFA World Cup,2018,7525,1780dbd1-fdc1-4570-a456-56ac687b7665,Saudi Arabia,21,31,High Pass,43.737854,111.0,44.0,unknown
+43,3,FIFA World Cup,2018,7525,679dc4c7-0a23-432d-b26d-4e844a896b97,Russia,49,55,High Pass,37.85499,112.0,38.0,unknown
+43,3,FIFA World Cup,2018,7525,5b3aaf7c-dbe1-416b-9b0a-4247e3d8c7a8,Russia,86,25,High Pass,32.01562,112.0,31.0,unknown
+43,3,FIFA World Cup,2018,7525,2921e150-7f50-4195-978e-bf67b342b4e8,Russia,89,33,High Pass,31.780497,112.0,32.0,unknown
+43,3,FIFA World Cup,2018,7529,80f02fa0-b110-431f-8aa5-3050d149e410,Croatia,17,12,High Pass,30.149628,116.0,32.0,unknown
+43,3,FIFA World Cup,2018,7529,87203dc0-eece-40ca-b956-e0a7e4061e5d,Nigeria,21,24,High Pass,38.470768,114.0,39.0,unknown
+43,3,FIFA World Cup,2018,7529,51e45f32-5997-49a7-9d02-8dc18a7e1ba9,Croatia,31,49,High Pass,32.75668,113.0,32.0,unknown
+43,3,FIFA World Cup,2018,7529,19ed4688-ecb2-4f67-a351-c4747605eff5,Nigeria,46,22,High Pass,33.37664,114.0,34.0,unknown
+43,3,FIFA World Cup,2018,7529,cfb58961-75ec-45ac-8926-1fcdfbfd6bdc,Nigeria,46,48,High Pass,36.878178,112.0,38.0,unknown
+43,3,FIFA World Cup,2018,7529,81a7c4f3-b91d-4685-b1e4-6da8af8bd6f2,Nigeria,47,17,High Pass,33.13608,116.0,34.0,unknown
+43,3,FIFA World Cup,2018,7529,71353632-bd4f-4049-aa19-d9fff7353b88,Croatia,62,42,High Pass,37.363083,110.0,37.0,unknown
+43,3,FIFA World Cup,2018,7529,6e70e45c-3476-46ad-9ba4-5df4dd0641d8,Croatia,68,58,High Pass,38.118237,116.0,39.0,unknown
+43,3,FIFA World Cup,2018,7529,a599f5aa-ef42-4aa4-ae0e-9734b781b6c9,Croatia,73,24,High Pass,50.219517,109.0,49.0,unknown
+43,3,FIFA World Cup,2018,7530,7e52a886-1cd2-43f6-a566-7eeca29d0c11,France,2,1,High Pass,33.06055,117.0,33.0,unknown
+43,3,FIFA World Cup,2018,7530,97a5cfec-ebe2-4d22-869d-eb149927c6ef,France,13,38,High Pass,33.13608,117.0,35.0,unknown
+43,3,FIFA World Cup,2018,7530,39d545cc-67a6-4524-9b1d-ec2b9ee36b99,Australia,17,29,High Pass,45.54119,105.0,44.0,unknown
+43,3,FIFA World Cup,2018,7530,7848d269-fa88-4c39-be85-a19839190d04,France,33,16,High Pass,37.12142,117.0,39.0,unknown
+43,3,FIFA World Cup,2018,7530,9f402be1-d45e-4fb2-b143-63f0f46d8ae4,France,71,53,High Pass,31.400637,114.0,32.0,unknown
+43,3,FIFA World Cup,2018,7530,9e36f4b4-a845-4ca4-a682-dd0d1d01bdaa,France,83,27,High Pass,32.24903,116.0,32.0,unknown
+43,3,FIFA World Cup,2018,7531,12f0825d-485b-48ae-b611-cc903ecad842,Argentina,11,30,High Pass,50.0,106.0,49.0,unknown
+43,3,FIFA World Cup,2018,7531,c4c1ea08-9f51-4a1e-8d69-9fc097e2c25d,Argentina,26,58,High Pass,35.17101,111.0,35.0,unknown
+43,3,FIFA World Cup,2018,7531,ac837db3-d893-448a-b211-71f9eae3ed03,Argentina,27,21,High Pass,34.785053,109.0,34.0,unknown
+43,3,FIFA World Cup,2018,7531,ea403d33-290f-456c-b937-f2480ac5c541,Argentina,38,35,High Pass,30.066593,118.0,32.0,unknown
+43,3,FIFA World Cup,2018,7531,be04958d-a7d9-4f02-add8-b47211e06bae,Argentina,40,22,High Pass,41.19466,115.0,42.0,unknown
+43,3,FIFA World Cup,2018,7531,6cb6cb3f-8db4-458d-a316-5040a954f5cb,Argentina,41,38,High Pass,33.54102,114.0,34.0,unknown
+43,3,FIFA World Cup,2018,7531,d4ec9759-5426-4574-b4f7-9b89fe65cb1d,Argentina,47,28,High Pass,41.773197,111.0,43.0,unknown
+43,3,FIFA World Cup,2018,7531,e050ad68-f8bb-42e7-9e17-b8e7f1b38047,Iceland,50,25,High Pass,38.209946,115.0,40.0,unknown
+43,3,FIFA World Cup,2018,7531,fe687e6c-670b-4e66-9b16-a6320885aa46,Argentina,56,0,High Pass,37.85499,111.0,37.0,unknown
+43,3,FIFA World Cup,2018,7531,6ecdd42d-292e-4268-bacf-2e7335f154eb,Iceland,67,9,High Pass,68.0,120.0,70.0,short
+43,3,FIFA World Cup,2018,7531,06e3fc2f-c360-4fb4-ab18-6e63137274aa,Argentina,78,18,High Pass,35.69314,112.0,38.0,unknown
+43,3,FIFA World Cup,2018,7532,76abc089-6ab5-40e3-a101-3186e5ad3e49,Peru,14,9,High Pass,38.27532,106.0,38.0,unknown
+43,3,FIFA World Cup,2018,7532,e80c97c4-67a1-4731-a9fa-7e5ec0a427a3,Denmark,18,31,High Pass,39.115215,117.0,40.0,unknown
+43,3,FIFA World Cup,2018,7532,9f54330e-0b79-412a-8b0c-bc0c25dd4e5b,Denmark,24,44,High Pass,35.35534,115.0,35.0,unknown
+43,3,FIFA World Cup,2018,7532,65d73f88-fa2e-421f-bf97-1e86c063b92f,Denmark,25,13,High Pass,36.345562,114.0,37.0,unknown
+43,3,FIFA World Cup,2018,7532,43e0bf78-0f3a-4bf7-b3a1-dab5f1d972b6,Denmark,46,57,High Pass,34.234486,115.0,35.0,unknown
+43,3,FIFA World Cup,2018,7532,4b7f5592-b0e3-4a80-8e02-88ca0c9e7a10,Denmark,73,4,Low Pass,13.038404,119.0,13.0,short
+43,3,FIFA World Cup,2018,7532,fc96d697-19ea-422f-bf93-ae41698d2f27,Denmark,73,38,High Pass,36.345562,115.0,36.0,unknown
+43,3,FIFA World Cup,2018,7532,aac7ada9-2f80-4f6d-9bc9-ad1593daec5f,Peru,93,48,High Pass,41.19466,115.0,41.0,unknown
+43,3,FIFA World Cup,2018,7533,08e11587-42d7-4901-8a17-eb17b021589f,Switzerland,25,7,High Pass,38.63936,113.0,39.0,unknown
+43,3,FIFA World Cup,2018,7533,f0357b9e-1bcf-4f5f-abed-97ba41484133,Brazil,32,27,High Pass,44.181442,115.0,45.0,unknown
+43,3,FIFA World Cup,2018,7533,ebfc2c53-eff7-4fa4-b4af-31007953787d,Brazil,46,6,High Pass,31.144823,116.0,33.0,unknown
+43,3,FIFA World Cup,2018,7533,99eb8a5f-0530-4003-b1f7-822e3df506dc,Switzerland,49,27,High Pass,39.051247,117.0,39.0,unknown
+43,3,FIFA World Cup,2018,7533,30eff003-5d64-444e-8f1d-dc9cdeca12ad,Brazil,57,26,High Pass,41.303753,115.0,43.0,unknown
+43,3,FIFA World Cup,2018,7533,6a6ba23b-6ca5-4fed-a450-9ff456ac9a18,Brazil,58,3,High Pass,36.345562,115.0,37.0,unknown
+43,3,FIFA World Cup,2018,7533,336061ec-6ec1-4ab4-8f17-55b056c0bb73,Brazil,65,53,High Pass,33.24154,116.0,35.0,unknown
+43,3,FIFA World Cup,2018,7533,c3d7645f-fd24-4688-9f53-049ffbbdecb2,Brazil,95,56,High Pass,43.931767,111.0,43.0,unknown
+43,3,FIFA World Cup,2018,7534,dcee6c0a-fd3c-4bd4-802b-7c93d2e7fd24,Mexico,1,25,High Pass,45.276924,115.0,46.0,unknown
+43,3,FIFA World Cup,2018,7534,ff438416-409d-4339-82a9-0a3dca012329,Germany,15,25,High Pass,35.510563,113.0,36.0,unknown
+43,3,FIFA World Cup,2018,7534,7ff0eec5-f3ee-4932-895e-fd34213beeae,Germany,68,11,High Pass,50.0,106.0,48.0,unknown
+43,3,FIFA World Cup,2018,7534,f178d0ba-d8e6-4955-9e23-d09fe0d1f368,Germany,92,22,High Pass,35.902645,111.0,36.0,unknown
+43,3,FIFA World Cup,2018,7535,6fa7d8e9-0293-4c0e-90ad-e3c314095023,Serbia,0,57,High Pass,39.051247,111.0,38.0,unknown
+43,3,FIFA World Cup,2018,7535,25af6084-ac49-48a9-9b64-b637f8136b1e,Costa Rica,2,7,High Pass,35.35534,115.0,35.0,unknown
+43,3,FIFA World Cup,2018,7535,629552c6-8cb2-40c3-a033-34f3e4ced149,Serbia,4,24,High Pass,78.0,90.0,72.0,short
+43,3,FIFA World Cup,2018,7535,a7b3aad1-578b-4ba9-8c3f-ea2b3dbff251,Costa Rica,39,45,High Pass,39.115215,117.0,40.0,unknown
+43,3,FIFA World Cup,2018,7535,010d8500-cef4-449a-b86c-fe5e6e96e5d7,Serbia,50,18,High Pass,31.780497,113.0,31.0,unknown
+43,3,FIFA World Cup,2018,7535,53fec93d-23bc-4e90-b36b-db0c87c16d61,Serbia,53,53,High Pass,41.773197,112.0,41.0,unknown
+43,3,FIFA World Cup,2018,7535,4ed64ccb-9a67-4f52-92f6-c2a89d2d0473,Costa Rica,72,29,High Pass,37.215588,116.0,38.0,unknown
+43,3,FIFA World Cup,2018,7535,ca1f1cdb-9dc9-4c5d-82dd-78552908907e,Costa Rica,92,16,High Pass,48.507732,113.0,48.0,unknown
+43,3,FIFA World Cup,2018,7536,f16ea026-6ed7-4890-a58d-cd3285e66b7f,Belgium,24,46,High Pass,47.296936,108.0,47.0,unknown
+43,3,FIFA World Cup,2018,7536,7e805d35-284d-4055-aa46-f0e73f19c978,Belgium,30,48,High Pass,31.575306,114.0,32.0,unknown
+43,3,FIFA World Cup,2018,7536,d7b253d2-1526-4c5d-834a-834edae41743,Panama,34,26,High Pass,32.06244,117.0,33.0,unknown
+43,3,FIFA World Cup,2018,7536,70095373-7428-4145-8509-89bf15672306,Belgium,37,23,High Pass,37.48333,114.0,38.0,unknown
+43,3,FIFA World Cup,2018,7536,b31c71df-dc81-4ea5-a795-b23cfb3283dd,Panama,38,28,High Pass,55.443665,113.0,55.0,unknown
+43,3,FIFA World Cup,2018,7536,6b1a076d-edc6-4928-bd49-e5d9d63e8f41,Panama,54,40,High Pass,41.484936,109.0,40.0,unknown
+43,3,FIFA World Cup,2018,7536,3157cd70-1d1e-450a-be75-7b8323e4c27f,Belgium,62,1,High Pass,44.38468,108.0,44.0,unknown
+43,3,FIFA World Cup,2018,7536,e898272b-f1f7-4275-b0a1-20c67082c225,Belgium,89,58,High Pass,37.215588,116.0,37.0,unknown
+43,3,FIFA World Cup,2018,7537,252ff53e-d27e-449c-98d3-3abeb2496144,England,2,49,High Pass,38.327538,109.0,37.0,unknown
+43,3,FIFA World Cup,2018,7537,ca24f489-5672-4cb1-851e-a8064ad86d26,England,10,34,High Pass,41.976185,111.0,43.0,unknown
+43,3,FIFA World Cup,2018,7537,afb06ef0-133b-4ca3-9caa-2dfcfc1b446d,Tunisia,22,44,High Pass,77.07788,90.0,72.0,short
+43,3,FIFA World Cup,2018,7537,e35049cd-0985-4527-942a-ec2f530439c7,Tunisia,26,45,High Pass,37.12142,116.0,39.0,unknown
+43,3,FIFA World Cup,2018,7537,9ae1a7de-9f4c-4f2f-9157-9e8686c4db86,England,43,17,High Pass,68.94926,97.0,66.0,short
+43,3,FIFA World Cup,2018,7537,1b4e2a6a-c11a-43e9-a38b-db41dd1b0216,England,50,51,High Pass,39.051247,111.0,39.0,unknown
+43,3,FIFA World Cup,2018,7537,6ca3ba14-9028-49d5-9847-9c01384329b8,England,60,32,High Pass,43.32436,106.0,41.0,unknown
+43,3,FIFA World Cup,2018,7537,41af1596-9f09-414f-90a2-e1db526e7f7e,England,82,47,High Pass,39.319206,114.0,40.0,unknown
+43,3,FIFA World Cup,2018,7537,e87e5281-90cf-4ff2-9b71-a51ac176c41f,England,90,29,High Pass,39.623226,112.0,40.0,unknown
+43,3,FIFA World Cup,2018,7538,93675e82-6124-4a67-8561-c96be105918e,South Korea,4,11,High Pass,42.047592,117.0,42.0,unknown
+43,3,FIFA World Cup,2018,7538,9f55e784-928f-4d87-9cee-2cd77c607709,Sweden,20,46,High Pass,41.231056,110.0,42.0,unknown
+43,3,FIFA World Cup,2018,7538,0395c423-3e54-4c69-95c8-83f2d2db6b66,Sweden,28,10,High Pass,45.705578,111.0,46.0,unknown
+43,3,FIFA World Cup,2018,7538,efca942f-38af-413c-b246-4b37104e8601,Sweden,28,46,High Pass,41.4367,113.0,42.0,unknown
+43,3,FIFA World Cup,2018,7538,89254b36-f132-43a1-8b07-ad4eecf983bb,Sweden,43,39,High Pass,51.971146,110.0,51.0,unknown
+43,3,FIFA World Cup,2018,7538,3da2829d-f297-4873-9ba8-3d3326d78ee3,Sweden,46,39,High Pass,40.112343,116.0,40.0,unknown
+43,3,FIFA World Cup,2018,7538,5026bbd1-5aef-4d1d-a7ed-34dfe397eadd,Sweden,70,1,High Pass,31.400637,115.0,31.0,unknown
+43,3,FIFA World Cup,2018,7538,b870e85f-1408-4609-aee5-bd264e1731d4,South Korea,82,1,High Pass,50.48762,112.0,51.0,unknown
+43,3,FIFA World Cup,2018,7539,755815ce-daab-4338-bf7a-f726c8ff316e,Senegal,6,13,Low Pass,30.149628,117.0,31.0,unknown
+43,3,FIFA World Cup,2018,7539,7a76b5f5-82df-4f69-8061-086b35d02c5b,Senegal,41,35,High Pass,38.470768,113.0,39.0,unknown
+43,3,FIFA World Cup,2018,7539,05b087b9-b8b1-4ea2-883c-98e022917c60,Poland,66,50,High Pass,60.299255,114.0,60.0,unknown
+43,3,FIFA World Cup,2018,7539,7879b84b-1495-4cc3-b5f2-a178682d707d,Senegal,89,38,High Pass,40.60788,112.0,42.0,unknown
+43,3,FIFA World Cup,2018,7539,8e95ba71-f8c7-44f5-870f-bcf903df4338,Poland,90,44,High Pass,41.4367,114.0,41.0,unknown
+43,3,FIFA World Cup,2018,7540,058c1632-866c-461c-aeda-8f65b96eab98,Egypt,14,7,High Pass,31.400637,115.0,33.0,unknown
+43,3,FIFA World Cup,2018,7540,8327dd5a-72d3-410f-a282-9e5f9d3a0104,Egypt,33,44,High Pass,28.284271,116.0,30.0,unknown
+43,3,FIFA World Cup,2018,7540,39547c5b-4702-43ff-b7c1-1460ec18f3d4,Russia,40,18,High Pass,45.54119,111.0,47.0,unknown
+43,3,FIFA World Cup,2018,7540,c6c98b13-a58d-4203-abe2-742947400d5f,Russia,42,28,High Pass,59.22837,107.0,60.0,unknown
+43,3,FIFA World Cup,2018,7540,b2e2ba8a-876e-4cc4-9f53-f6ea44892daa,Russia,53,28,High Pass,36.221542,116.0,37.0,unknown
+43,3,FIFA World Cup,2018,7540,3832df51-9693-4902-bf2b-eaf21049e12c,Russia,54,1,High Pass,36.124783,117.0,37.0,unknown
+43,3,FIFA World Cup,2018,7540,e0d68b23-a43d-42fb-9654-4b93946a8cf7,Egypt,55,46,High Pass,62.072536,116.0,64.0,short
+43,3,FIFA World Cup,2018,7540,1d1a80d7-dc23-4524-922f-e32b1f9d7144,Russia,88,36,High Pass,36.496574,113.0,37.0,unknown
+43,3,FIFA World Cup,2018,7541,7ba6704c-b8ee-4909-af49-a77abdf6dd52,Colombia,25,11,High Pass,36.138622,111.0,36.0,unknown
+43,3,FIFA World Cup,2018,7541,4561e68f-915a-4427-8e41-fa9be6b852d3,Japan,32,45,High Pass,34.132095,116.0,35.0,unknown
+43,3,FIFA World Cup,2018,7541,398d3eb9-4323-465b-9524-f608db4e08da,Japan,49,37,High Pass,36.67424,113.0,38.0,unknown
+43,3,FIFA World Cup,2018,7541,fbffc282-b8a8-4443-838a-27af3be03a62,Japan,53,48,High Pass,39.45884,114.0,41.0,unknown
+43,3,FIFA World Cup,2018,7541,5ece0b45-d1c0-4ec6-b4a6-77351d65a86f,Japan,66,22,High Pass,30.805843,112.0,31.0,unknown
+43,3,FIFA World Cup,2018,7541,1dedb5ab-9291-4f40-b62c-50198d5620ed,Japan,72,37,High Pass,38.209946,115.0,40.0,unknown
+43,3,FIFA World Cup,2018,7541,0c5359d3-3c36-4a50-9d7e-8f49e7d23515,Colombia,77,0,High Pass,39.20459,116.0,39.0,unknown
+43,3,FIFA World Cup,2018,7541,50a6cfd5-d5c7-4544-a537-6c22f12f521d,Colombia,77,33,High Pass,34.928497,112.0,34.0,unknown
+43,3,FIFA World Cup,2018,7542,19b2ba3c-765f-4eae-83ea-5fa05d457a65,Portugal,3,29,High Pass,31.400637,115.0,31.0,unknown
+43,3,FIFA World Cup,2018,7542,aa4b8f52-729e-4d89-8732-a329fa47f825,Morocco,10,55,High Pass,46.389652,113.0,48.0,unknown
+43,3,FIFA World Cup,2018,7542,8972daa7-a91a-4aea-b9aa-648544557c05,Morocco,13,23,High Pass,27.89265,112.0,29.0,unknown
+43,3,FIFA World Cup,2018,7542,858e9240-7d9b-430f-8f29-8ffc8e379068,Morocco,19,45,High Pass,33.13608,116.0,34.0,unknown
+43,3,FIFA World Cup,2018,7542,45f08088-80a2-4280-a80a-ee00c9da3a5a,Portugal,32,37,High Pass,53.366657,108.0,54.0,unknown
+43,3,FIFA World Cup,2018,7542,6d899a10-5227-4fae-abb0-15343afb7110,Morocco,56,39,High Pass,35.057095,117.0,37.0,unknown
+43,3,FIFA World Cup,2018,7542,c3467d8e-f57b-4485-8220-754309b3c998,Morocco,79,9,High Pass,43.289722,114.0,45.0,unknown
+43,3,FIFA World Cup,2018,7542,b3c5a996-07e7-49e7-83c5-3c102a71c898,Morocco,80,15,High Pass,41.59327,112.0,43.0,unknown
+43,3,FIFA World Cup,2018,7542,0ae08b50-c7df-4d9f-9617-c14bccab994a,Morocco,90,8,High Pass,52.34501,113.0,54.0,unknown
+43,3,FIFA World Cup,2018,7543,70ebb5aa-7535-4dbc-94b7-16639925b21a,Iran,36,13,High Pass,36.221542,116.0,36.0,unknown
+43,3,FIFA World Cup,2018,7543,43387cfc-e735-42f1-bf70-ce034ac85162,Spain,48,40,High Pass,29.427877,114.0,30.0,unknown
+43,3,FIFA World Cup,2018,7543,dba96c0c-e2bc-4aa6-aa86-e63ca3d2b76c,Spain,53,17,High Pass,33.37664,115.0,35.0,unknown
+43,3,FIFA World Cup,2018,7543,65b18d76-6be3-4372-ae59-6633770fb8bf,Iran,56,21,High Pass,42.0119,119.0,43.0,unknown
+43,3,FIFA World Cup,2018,7544,cd0a071b-53e1-48ac-b918-59eb2b7d59ab,Uruguay,22,9,High Pass,44.28318,114.0,45.0,unknown
+43,3,FIFA World Cup,2018,7544,9656d6ba-33b5-4549-9eb7-3cefd6f04c24,Saudi Arabia,25,46,High Pass,27.073973,117.0,27.0,unknown
+43,3,FIFA World Cup,2018,7544,84a36332-ea67-43df-acc2-3a4a4e096e3c,Saudi Arabia,89,49,High Pass,49.648766,112.0,50.0,unknown
+43,3,FIFA World Cup,2018,7545,56d1daaa-acd8-4be2-b5b9-c3e91647caa0,Croatia,5,9,High Pass,49.819675,110.0,49.0,unknown
+43,3,FIFA World Cup,2018,7545,6d683ea1-1989-4fa6-9d50-164468016856,Argentina,26,48,High Pass,34.0147,120.0,36.0,unknown
+43,3,FIFA World Cup,2018,7545,21581fee-adb0-41f0-92cc-0a6cb0a68040,Croatia,56,44,High Pass,39.20459,116.0,41.0,unknown
+43,3,FIFA World Cup,2018,7545,089840e0-3c20-44da-a9dc-56b14e2040c8,Argentina,63,24,High Pass,40.024994,110.0,41.0,unknown
+43,3,FIFA World Cup,2018,7545,cd72707c-e504-4d2e-b7b4-76a334e6091f,Argentina,77,53,High Pass,31.575306,114.0,32.0,unknown
+43,3,FIFA World Cup,2018,7545,ba6fc6f9-15cf-4c3f-a303-3220e6e5fe3a,Argentina,90,18,High Pass,47.07441,109.0,47.0,unknown
+43,3,FIFA World Cup,2018,7546,06f2d12a-5899-47b1-b5a3-ed087157d2d1,France,13,29,High Pass,31.257,116.0,32.0,unknown
+43,3,FIFA World Cup,2018,7546,4589c5ce-c68e-4619-9b86-80406eb86f2e,France,13,43,High Pass,30.413813,115.0,32.0,unknown
+43,3,FIFA World Cup,2018,7546,744c2c6f-f8a2-4721-9bfd-f454741ba426,Peru,23,17,High Pass,33.13608,117.0,33.0,unknown
+43,3,FIFA World Cup,2018,7546,c4a81551-2fb1-4255-b71d-ec3ae2dd2454,France,55,41,High Pass,39.115215,116.0,41.0,unknown
+43,3,FIFA World Cup,2018,7546,4c29cf9c-12a5-4b58-a3fb-d62cc04f7755,Peru,68,29,High Pass,35.35534,114.0,36.0,unknown
+43,3,FIFA World Cup,2018,7547,55ee369d-35e7-4382-8274-b62461be4e2d,Australia,4,46,High Pass,38.327538,114.0,38.0,unknown
+43,3,FIFA World Cup,2018,7547,3bbd225b-c79d-4a38-8712-4f01a37f68d8,Australia,8,12,High Pass,31.400637,115.0,32.0,unknown
+43,3,FIFA World Cup,2018,7547,e26b87df-3318-4ce6-b18a-c924f060773a,Australia,10,52,High Pass,33.54102,114.0,33.0,unknown
+43,3,FIFA World Cup,2018,7547,8a3f725d-b151-4970-bd37-d05ec3d90221,Australia,35,13,High Pass,41.231056,109.0,41.0,unknown
+43,3,FIFA World Cup,2018,7547,198a4c30-59da-4424-a4bb-2f667421302c,Denmark,56,6,High Pass,58.249462,108.0,57.0,unknown
+43,3,FIFA World Cup,2018,7547,b03bd3b9-098f-4fd9-81c7-49de3345a085,Australia,68,16,High Pass,36.878178,112.0,36.0,unknown
+43,3,FIFA World Cup,2018,7547,a9b01c9a-83f7-48db-b9dd-8a8ce6ce20c0,Denmark,91,49,High Pass,51.24451,105.0,49.0,unknown
+43,3,FIFA World Cup,2018,7548,66de7094-c9b1-4698-a403-a6616f81f55b,Brazil,38,19,High Pass,63.06346,103.0,62.0,unknown
+43,3,FIFA World Cup,2018,7548,ca51d508-4c54-45f2-9348-abf81dc64da7,Brazil,50,10,High Pass,35.510563,114.0,36.0,unknown
+43,3,FIFA World Cup,2018,7548,5ab55987-98c0-4757-ba93-884e8912e0b4,Brazil,50,52,High Pass,41.59327,113.0,41.0,unknown
+43,3,FIFA World Cup,2018,7548,bf5d2bb8-fa19-41a9-85df-641742e79326,Brazil,56,11,High Pass,9.055386,119.0,9.0,short
+43,3,FIFA World Cup,2018,7548,29b605ea-ffd6-462c-8bc6-8e6a8e3e1231,Brazil,56,29,High Pass,30.594116,114.0,30.0,unknown
+43,3,FIFA World Cup,2018,7548,be710539-9fe5-4e44-85c3-9ae5a6791157,Costa Rica,59,42,High Pass,29.068884,117.0,30.0,unknown
+43,3,FIFA World Cup,2018,7548,9f8b8d57-28cd-410c-987c-2a496d537d4f,Brazil,68,57,High Pass,36.878178,111.0,36.0,unknown
+43,3,FIFA World Cup,2018,7548,29061f96-53e7-4948-9a0c-ef3c5a965676,Brazil,69,46,High Pass,40.792156,111.0,40.0,unknown
+43,3,FIFA World Cup,2018,7548,33a4af5e-f6b0-4712-b219-3ad2860858c6,Brazil,75,29,High Pass,37.336308,115.0,38.0,unknown
+43,3,FIFA World Cup,2018,7549,e8cbd886-8c39-4eb4-a716-12ab19f3cf8e,Iceland,3,0,High Pass,40.4475,113.0,43.0,unknown
+43,3,FIFA World Cup,2018,7549,444b873e-1cc3-457d-8f40-f821540b6cf6,Nigeria,6,47,High Pass,36.345562,114.0,36.0,unknown
+43,3,FIFA World Cup,2018,7549,cbb1fc72-e03c-4489-8104-83f9aaa1ba41,Iceland,20,59,High Pass,39.20459,115.0,41.0,unknown
+43,3,FIFA World Cup,2018,7549,d442e07d-32a5-4d95-a483-929d127e8287,Iceland,21,39,High Pass,39.051247,116.0,41.0,unknown
+43,3,FIFA World Cup,2018,7549,5e540c7d-2cff-45d2-a05e-a1ef3dc382ea,Nigeria,42,40,High Pass,55.00909,120.0,55.0,unknown
+43,3,FIFA World Cup,2018,7549,e267dfc1-8cae-4c56-8f8f-4d048e5401ec,Iceland,46,12,High Pass,49.819675,109.0,50.0,unknown
+43,3,FIFA World Cup,2018,7549,8e4666e5-5bfb-47ee-8c37-fc51c3eca0e9,Iceland,58,59,High Pass,38.63936,112.0,40.0,unknown
+43,3,FIFA World Cup,2018,7549,a1bad94c-0d5e-4171-96ca-3b550dde89a5,Nigeria,69,32,High Pass,39.623226,113.0,40.0,unknown
+43,3,FIFA World Cup,2018,7549,f6d5c633-52b8-46ef-9586-be251a3aa821,Nigeria,71,28,High Pass,35.510563,113.0,36.0,unknown
+43,3,FIFA World Cup,2018,7549,b6f86b28-9820-4f0a-8418-afecc7259a95,Nigeria,78,19,High Pass,33.13608,117.0,35.0,unknown
+43,3,FIFA World Cup,2018,7550,e6431e84-f8b8-4c1c-bba6-2352736c9536,Switzerland,8,1,High Pass,35.22783,115.0,36.0,unknown
+43,3,FIFA World Cup,2018,7550,72151fd3-7ea6-4183-9824-021faa70e28d,Switzerland,25,22,High Pass,38.832977,112.0,39.0,unknown
+43,3,FIFA World Cup,2018,7550,1071c3ca-2d5d-4190-b182-bad0d2ef90fd,Switzerland,30,5,High Pass,41.773197,112.0,43.0,unknown
+43,3,FIFA World Cup,2018,7550,913f52d2-5871-4102-8c24-92f8c7d2d339,Serbia,43,2,High Pass,47.042534,118.0,48.0,unknown
+43,3,FIFA World Cup,2018,7550,fdfd1e2c-4c13-4e1a-b6dc-8c672c3859bd,Serbia,51,26,High Pass,43.289722,114.0,44.0,unknown
+43,3,FIFA World Cup,2018,7550,e92a742b-82c1-4855-a676-8a78d3e7a91e,Switzerland,82,27,High Pass,37.65634,112.0,39.0,unknown
+43,3,FIFA World Cup,2018,7550,c421649e-809b-4cc3-84b0-34151eaa27c0,Switzerland,85,38,Low Pass,33.37664,114.0,35.0,unknown
+43,3,FIFA World Cup,2018,7550,1f33a545-e969-4c0c-9fbf-ebf15c631e5d,Serbia,86,37,High Pass,41.303753,115.0,42.0,unknown
+43,3,FIFA World Cup,2018,7550,874ebe7e-1b69-4fe8-98a7-a19e458773ce,Switzerland,88,25,High Pass,36.345562,114.0,38.0,unknown
+43,3,FIFA World Cup,2018,7551,13de29fa-d754-4477-8a3f-657eb73187b0,Germany,23,28,High Pass,34.234486,115.0,37.0,unknown
+43,3,FIFA World Cup,2018,7551,84267684-de82-42a6-bb03-dd90cd5a97d5,Sweden,28,34,High Pass,40.4475,113.0,41.0,unknown
+43,3,FIFA World Cup,2018,7551,9fb7d149-85f3-4178-aad4-2d191bc874e4,Germany,64,47,High Pass,39.115215,115.0,41.0,unknown
+43,3,FIFA World Cup,2018,7551,dd290500-b446-4187-8d11-4acb48103d70,Sweden,75,4,High Pass,47.26521,114.0,47.0,unknown
+43,3,FIFA World Cup,2018,7551,0484c407-30df-41c6-8d39-51fdc3a0b94d,Sweden,83,14,High Pass,76.00658,120.0,79.0,short
+43,3,FIFA World Cup,2018,7552,a6cdc01d-2e45-476d-9806-8792b3bfb8da,Belgium,81,6,High Pass,45.17743,116.0,46.0,unknown
+43,3,FIFA World Cup,2018,7552,9b5c5492-9589-436a-b40b-ae7482ccbdcd,Belgium,88,34,High Pass,51.42956,97.0,46.0,short
+43,3,FIFA World Cup,2018,7553,64251430-fed7-4cb5-9559-502c5092e561,Mexico,7,6,High Pass,36.496574,113.0,37.0,unknown
+43,3,FIFA World Cup,2018,7553,91f9e909-87bf-4ebd-adf2-2dad6200a3cf,Mexico,9,43,High Pass,48.507732,113.0,50.0,unknown
+43,3,FIFA World Cup,2018,7553,a0c0324a-7828-4a37-8922-a35d7469ac74,Mexico,16,18,High Pass,44.14748,110.0,45.0,unknown
+43,3,FIFA World Cup,2018,7553,fb34ee71-00fa-40d9-81d2-244e53c17675,South Korea,22,14,High Pass,38.078865,110.0,37.0,unknown
+43,3,FIFA World Cup,2018,7553,680e617d-a41a-48b2-8aa4-6ee71631fb12,South Korea,22,38,High Pass,35.35534,114.0,36.0,unknown
+43,3,FIFA World Cup,2018,7553,35ad01e1-54e4-468d-8937-9de802aaa86e,Mexico,27,47,High Pass,40.311287,115.0,42.0,unknown
+43,3,FIFA World Cup,2018,7553,ffd3fe91-414c-4ba9-8922-aef65e24ba6d,South Korea,39,16,High Pass,74.00676,118.0,76.0,short
+43,3,FIFA World Cup,2018,7554,2ada90d0-b5f5-4afc-ab91-75f41c949265,England,7,46,High Pass,37.64306,109.0,37.0,unknown
+43,3,FIFA World Cup,2018,7554,89b1bed8-d0c4-4b7e-9980-602c8e317482,England,42,50,High Pass,43.65776,105.0,42.0,unknown
+43,3,FIFA World Cup,2018,7554,01557d5e-cb8d-41cf-b9a8-bce5059b99f4,Panama,50,13,High Pass,34.525352,114.0,35.0,unknown
+43,3,FIFA World Cup,2018,7554,b8cca2df-0a4e-4bb5-8be8-56d22d53af7f,England,53,33,High Pass,41.0,111.0,40.0,unknown
+43,3,FIFA World Cup,2018,7554,fd50c4b4-0e3f-4668-a088-80f9c6adbb26,Panama,75,29,High Pass,28.442924,114.0,29.0,unknown
+43,3,FIFA World Cup,2018,7555,e5766dd3-629e-42c5-934c-41af28d29032,Poland,1,25,High Pass,67.41662,95.0,64.0,short
+43,3,FIFA World Cup,2018,7555,b0c09f85-3bb6-4e65-b7c3-42ed451494f4,Poland,18,16,High Pass,32.38827,115.0,33.0,unknown
+43,3,FIFA World Cup,2018,7555,dceb6155-7855-411e-9e4f-6a52aab9137f,Poland,23,2,High Pass,33.37664,115.0,33.0,unknown
+43,3,FIFA World Cup,2018,7555,3ec1ec91-7b44-4ac3-8fd3-2ecc3183def7,Colombia,25,7,High Pass,30.0,118.0,32.0,unknown
+43,3,FIFA World Cup,2018,7555,9766d566-b38f-4a20-bfc8-9ab1ecc24251,Colombia,36,16,High Pass,41.303753,114.0,43.0,unknown
+43,3,FIFA World Cup,2018,7555,f2eaca50-05f3-4b45-81d6-e05a72d701d2,Poland,48,8,High Pass,37.12142,117.0,39.0,unknown
+43,3,FIFA World Cup,2018,7555,fb350508-b69b-4962-8e62-fa7343e9bbbc,Colombia,56,8,High Pass,39.319206,113.0,40.0,unknown
+43,3,FIFA World Cup,2018,7555,6dfbabf5-a710-4dc4-8055-a0f59b6882b9,Poland,80,6,High Pass,45.122055,109.0,45.0,unknown
+43,3,FIFA World Cup,2018,7555,dd9fe073-7f7a-4c36-b633-8cc6bb0b807b,Poland,88,18,High Pass,37.12142,116.0,39.0,unknown
+43,3,FIFA World Cup,2018,7556,cea81d89-9418-472f-bf38-51ff433e8ef5,Senegal,2,50,High Pass,68.88396,103.0,67.0,short
+43,3,FIFA World Cup,2018,7556,1c596434-77a6-4173-9b5f-833b79d46052,Senegal,5,9,High Pass,32.55764,113.0,33.0,unknown
+43,3,FIFA World Cup,2018,7556,ac7d0ffb-cf93-480d-981e-6d553a157b3e,Senegal,26,44,High Pass,39.45884,114.0,39.0,unknown
+43,3,FIFA World Cup,2018,7556,280634c2-b2fd-44c5-9a55-fbbf5eb89a65,Senegal,42,58,Low Pass,29.427877,114.0,31.0,unknown
+43,3,FIFA World Cup,2018,7556,f234a2a4-43f6-402b-8dbd-773f52398395,Senegal,47,24,High Pass,35.69314,113.0,35.0,unknown
+43,3,FIFA World Cup,2018,7556,f15547f8-3e27-438e-959f-49f0ba480ec2,Japan,74,9,High Pass,37.215588,115.0,38.0,unknown
+43,3,FIFA World Cup,2018,7557,dbfc5f56-3090-497e-a833-dad61f287156,Portugal,14,14,High Pass,30.016663,117.0,33.0,unknown
+43,3,FIFA World Cup,2018,7557,be56a74e-1c07-4c29-ad8a-efafb6555776,Portugal,14,47,High Pass,32.38827,113.0,33.0,unknown
+43,3,FIFA World Cup,2018,7557,fb1fa256-8b19-446e-b752-069c052fc32c,Portugal,16,32,High Pass,54.33231,113.0,56.0,unknown
+43,3,FIFA World Cup,2018,7557,f2fda3e0-607b-4c09-8e64-c2af62ec2a73,Portugal,29,13,High Pass,29.614185,113.0,31.0,unknown
+43,3,FIFA World Cup,2018,7558,f01f7993-688c-4471-8bbc-3d4c012939c7,Russia,13,3,High Pass,40.1995,115.0,41.0,unknown
+43,3,FIFA World Cup,2018,7558,18dddd6d-1b72-4318-afdc-26ab0cf53525,Russia,16,36,High Pass,44.407207,114.0,45.0,unknown
+43,3,FIFA World Cup,2018,7558,f33ca99f-c3a7-4061-b7ec-c741b4c51296,Uruguay,22,36,High Pass,35.44009,110.0,34.0,unknown
+43,3,FIFA World Cup,2018,7558,e614ef17-8d63-4602-b7d1-4e8ae4dc92fb,Uruguay,83,22,High Pass,39.20459,116.0,41.0,unknown
+43,3,FIFA World Cup,2018,7558,5fe52518-243f-4432-96c7-e499b2b7fd62,Uruguay,86,20,High Pass,39.0,119.0,41.0,unknown
+43,3,FIFA World Cup,2018,7558,939bd8fa-d63a-43cc-988d-815209d5baa1,Uruguay,89,45,High Pass,40.4475,114.0,40.0,unknown
+43,3,FIFA World Cup,2018,7559,73fcdf33-f451-4445-9f76-28b5c7050a22,Saudi Arabia,8,25,High Pass,37.48333,114.0,38.0,unknown
+43,3,FIFA World Cup,2018,7559,d1a2d892-6fd9-4aff-9b46-a81c246e141f,Saudi Arabia,31,10,High Pass,30.265491,116.0,32.0,unknown
+43,3,FIFA World Cup,2018,7559,f159b5d9-ce8c-4682-abf1-407e994d2371,Saudi Arabia,37,19,High Pass,33.06055,117.0,34.0,unknown
+43,3,FIFA World Cup,2018,7559,22f71745-a3f8-4632-aa83-ee92bcaa929c,Saudi Arabia,40,49,High Pass,39.115215,116.0,40.0,unknown
+43,3,FIFA World Cup,2018,7559,d3a555e4-8c4f-4b1e-986e-60967ec40ee3,Saudi Arabia,48,54,High Pass,58.420887,112.0,59.0,unknown
+43,3,FIFA World Cup,2018,7559,86e65379-467d-48dd-9dd1-03eb376785ed,Saudi Arabia,69,6,High Pass,49.497475,113.0,50.0,unknown
+43,3,FIFA World Cup,2018,7559,487cbf69-0da0-4136-8b50-c3a501849fd6,Egypt,76,54,Low Pass,34.713108,112.0,36.0,unknown
+43,3,FIFA World Cup,2018,7560,7770ad43-2e01-4634-bd38-ed9cbb4d9ad9,Spain,5,32,High Pass,41.4367,113.0,42.0,unknown
+43,3,FIFA World Cup,2018,7560,1d705808-d9b5-4691-b12e-d64100de4bcf,Spain,22,57,High Pass,45.39824,114.0,47.0,unknown
+43,3,FIFA World Cup,2018,7560,5eae240a-2a81-4aa3-92dd-3b91e98c02bc,Spain,34,41,High Pass,38.118237,116.0,39.0,unknown
+43,3,FIFA World Cup,2018,7560,6217d4aa-ed13-4418-8548-7c640304664f,Spain,36,23,High Pass,37.65634,112.0,39.0,unknown
+43,3,FIFA World Cup,2018,7560,3a0ea7b4-122c-45f5-96e9-a530e562ea67,Spain,54,4,High Pass,39.319206,115.0,39.0,unknown
+43,3,FIFA World Cup,2018,7560,6c44e8f0-c509-4825-809e-718e98e420db,Spain,62,23,High Pass,45.35416,109.0,44.0,unknown
+43,3,FIFA World Cup,2018,7560,c52d9546-e2e5-4c70-8bf8-e4f2c30a757c,Morocco,80,32,High Pass,42.755116,111.0,42.0,unknown
+43,3,FIFA World Cup,2018,7561,1a3c3ea8-3586-4e37-aaa0-11d7875f2f03,Croatia,19,27,High Pass,46.09772,109.0,47.0,unknown
+43,3,FIFA World Cup,2018,7561,bd565c4c-b86b-41e8-848c-71c4c9d198e6,Iceland,27,48,High Pass,48.6621,112.0,48.0,unknown
+43,3,FIFA World Cup,2018,7561,b0bd7fdf-e87b-4533-a8fd-11c943e3fe70,Iceland,33,29,High Pass,51.971146,109.0,51.0,unknown
+43,3,FIFA World Cup,2018,7561,0922e9c9-7607-4ac0-a968-7872c96c3c45,Iceland,45,1,High Pass,38.470768,114.0,40.0,unknown
+43,3,FIFA World Cup,2018,7561,e984ecad-8a3f-45e1-a796-5904051c43e1,Iceland,47,8,High Pass,44.102154,116.0,45.0,unknown
+43,3,FIFA World Cup,2018,7561,a6613287-0b03-4990-abaa-bcb0a2897aab,Iceland,47,51,High Pass,38.327538,115.0,39.0,unknown
+43,3,FIFA World Cup,2018,7561,c9171167-2a16-40e1-914e-5ac3ab0ea8aa,Croatia,51,35,High Pass,39.20459,115.0,40.0,unknown
+43,3,FIFA World Cup,2018,7561,9d53984c-3391-4c50-9a0d-f25ff675f0c2,Iceland,54,49,High Pass,46.389652,114.0,47.0,unknown
+43,3,FIFA World Cup,2018,7561,1ecd0d4d-4308-4abc-9887-75d8214fafc6,Iceland,55,18,High Pass,41.4367,113.0,42.0,unknown
+43,3,FIFA World Cup,2018,7561,c0f9aa10-2f41-4078-a0bc-c3be5e344f6a,Croatia,66,38,High Pass,38.209946,114.0,40.0,unknown
+43,3,FIFA World Cup,2018,7561,88fbb7c2-8b36-400b-86b8-e07b0a458c0d,Croatia,81,31,High Pass,37.12142,116.0,39.0,unknown
+43,3,FIFA World Cup,2018,7561,3c83a002-b53c-45e0-b7c7-c507f6d9192e,Iceland,93,36,High Pass,34.525352,114.0,36.0,unknown
+43,3,FIFA World Cup,2018,7561,2605b501-62de-44e4-9c26-3b834ad304ac,Iceland,93,57,High Pass,51.1957,109.0,51.0,unknown
+43,3,FIFA World Cup,2018,7562,f3ca63ba-2d11-4b41-a5dc-c72381707bc7,Australia,27,49,High Pass,38.209946,116.0,40.0,unknown
+43,3,FIFA World Cup,2018,7562,7d614748-e45e-4f62-83bc-fc033b713c4b,Australia,34,42,High Pass,46.09772,116.0,47.0,unknown
+43,3,FIFA World Cup,2018,7562,f889bac3-139a-456c-bf0a-656c73466d78,Australia,51,22,High Pass,49.497475,113.0,50.0,unknown
+43,3,FIFA World Cup,2018,7562,726e970b-ac25-449e-9192-6681d11a9537,Australia,55,25,High Pass,29.832869,113.0,29.0,unknown
+43,3,FIFA World Cup,2018,7562,1ced22e2-217e-43d1-9751-4fb2b479595a,Australia,58,54,High Pass,30.364452,111.0,29.0,unknown
+43,3,FIFA World Cup,2018,7562,4285fe5b-5f16-436a-af9b-da156a39a368,Australia,59,19,High Pass,39.319206,114.0,39.0,unknown
+43,3,FIFA World Cup,2018,7562,e2294805-1096-4f44-947b-a0be78a0e45d,Australia,85,46,High Pass,33.734257,112.0,33.0,unknown
+43,3,FIFA World Cup,2018,7563,7c4a8052-7dfc-447f-970d-a8f9a49372aa,Denmark,6,2,High Pass,33.37664,114.0,33.0,unknown
+43,3,FIFA World Cup,2018,7563,a0a1de6d-2672-4131-962a-e96cc97c1644,France,15,30,High Pass,38.832977,112.0,40.0,unknown
+43,3,FIFA World Cup,2018,7563,354ad9f6-0cb9-4591-b5cf-7759567fc43e,Denmark,21,56,High Pass,42.579338,112.0,42.0,unknown
+43,3,FIFA World Cup,2018,7563,f44ab17e-8fe8-40ca-a787-2f056f7ce7af,France,26,53,High Pass,40.4475,113.0,41.0,unknown
+43,3,FIFA World Cup,2018,7563,7ce438dd-e9af-4fd8-8dbc-68c105a3db9d,Denmark,46,46,High Pass,39.45884,113.0,39.0,unknown
+43,3,FIFA World Cup,2018,7563,05b98544-2139-4717-a4b8-429c85da0f93,Denmark,62,18,High Pass,40.04997,117.0,40.0,unknown
+43,3,FIFA World Cup,2018,7564,ca4fdabf-cd61-41bc-8850-032e20962e37,Nigeria,18,30,High Pass,38.327538,114.0,38.0,unknown
+43,3,FIFA World Cup,2018,7564,a79f2c76-a60a-49ac-a4f1-7a81e6fa3123,Nigeria,48,18,High Pass,39.319206,115.0,40.0,unknown
+43,3,FIFA World Cup,2018,7564,08a2d14d-f916-458b-9bae-a78ae13abfc3,Nigeria,53,14,High Pass,29.274563,116.0,31.0,unknown
+43,3,FIFA World Cup,2018,7564,652cfa43-ac23-4dcc-9edf-2d52f4a6f192,Argentina,72,20,Low Pass,33.37664,114.0,34.0,unknown
+43,3,FIFA World Cup,2018,7564,e5794136-8cfb-425b-9bc0-32bec5f9d183,Argentina,74,29,High Pass,31.780497,112.0,32.0,unknown
+43,3,FIFA World Cup,2018,7564,42c6787f-369e-430a-a6c4-703cd444fad0,Argentina,81,57,Low Pass,29.427877,114.0,30.0,unknown
+43,3,FIFA World Cup,2018,7565,29b1a15e-d348-4025-ba8f-9c915862483f,Serbia,14,9,High Pass,43.416588,108.0,45.0,unknown
+43,3,FIFA World Cup,2018,7565,df2f431c-4932-4877-8294-5ce217caaa22,Serbia,21,11,High Pass,40.1995,115.0,42.0,unknown
+43,3,FIFA World Cup,2018,7565,2e9cf6ff-a68f-4210-a738-b14774b68d1e,Serbia,39,30,High Pass,37.054016,117.0,40.0,unknown
+43,3,FIFA World Cup,2018,7565,f2c5007c-3d92-45cf-b3e2-60fa519e156e,Serbia,40,50,High Pass,34.132095,115.0,37.0,unknown
+43,3,FIFA World Cup,2018,7565,f0883f5f-8742-4328-acba-9345b56773c2,Serbia,56,2,High Pass,33.955853,111.0,35.0,unknown
+43,3,FIFA World Cup,2018,7565,36efd235-09fa-487e-9c1d-6b3d0510378b,Brazil,56,46,High Pass,14.142136,117.0,17.0,short
+43,3,FIFA World Cup,2018,7565,28939daf-3cfd-4970-9fdd-4c0adcce4dc9,Brazil,57,5,High Pass,29.017237,118.0,31.0,unknown
+43,3,FIFA World Cup,2018,7565,8ece68e5-beab-4dab-bc48-41e30bec3830,Brazil,57,40,High Pass,54.129475,108.0,54.0,unknown
+43,3,FIFA World Cup,2018,7565,8527bf0e-d9db-4862-a72a-4301409a19b5,Brazil,67,17,High Pass,32.01562,118.0,34.0,unknown
+43,3,FIFA World Cup,2018,7565,69e92fed-e3f5-4f69-bfc3-c05f8a3b3595,Brazil,70,26,High Pass,37.336308,114.0,38.0,unknown
+43,3,FIFA World Cup,2018,7566,0915d1ce-2f3e-400e-89f2-b1dde4dff739,Sweden,11,17,High Pass,46.270943,114.0,46.0,unknown
+43,3,FIFA World Cup,2018,7566,84b66ce5-5931-48da-8eaf-0a593ba47c58,Sweden,30,22,High Pass,37.65634,113.0,39.0,unknown
+43,3,FIFA World Cup,2018,7566,f4653e41-36e8-48a7-b478-28a7c390f97b,Sweden,31,11,High Pass,79.05694,116.0,79.0,short
+43,3,FIFA World Cup,2018,7567,700dc345-975e-4829-97c2-5877266e3bad,Germany,13,41,High Pass,41.231056,110.0,41.0,unknown
+43,3,FIFA World Cup,2018,7567,9eed93b9-700b-4f8f-863f-dbf9283b0ae9,South Korea,19,0,High Pass,40.4475,113.0,41.0,unknown
+43,3,FIFA World Cup,2018,7567,f0704ed8-bec1-44e9-b7f9-5cbb17683faa,Germany,29,9,High Pass,34.36568,115.0,35.0,unknown
+43,3,FIFA World Cup,2018,7567,265d88f3-86b1-4785-a77c-77d6a3dfbdc1,Germany,38,37,High Pass,39.051247,111.0,38.0,unknown
+43,3,FIFA World Cup,2018,7567,280d085b-dcc1-4ed8-bf8d-bb20b74e0a10,Germany,52,36,High Pass,38.600517,109.0,37.0,unknown
+43,3,FIFA World Cup,2018,7567,c9ec6f41-8e74-4027-a5cd-5524a4bd16cd,Germany,63,34,High Pass,53.338543,114.0,54.0,unknown
+43,3,FIFA World Cup,2018,7567,6e57ce85-22fb-4b3a-bcc6-6d83b59b6898,Germany,74,0,High Pass,32.01562,112.0,33.0,unknown
+43,3,FIFA World Cup,2018,7567,69bf1715-9b30-4c9b-9a01-a2fef802fbe7,Germany,77,26,High Pass,40.311287,115.0,40.0,unknown
+43,3,FIFA World Cup,2018,7567,6c7d3d73-9dad-445f-b840-0e3f7057026b,South Korea,85,50,High Pass,31.400637,115.0,33.0,unknown
+43,3,FIFA World Cup,2018,7567,bd181b72-5817-4311-8ce5-fb6ed58d9b76,South Korea,91,6,High Pass,34.525352,114.0,35.0,unknown
+43,3,FIFA World Cup,2018,7567,c040223d-e3aa-4cef-8a85-6360e711f297,Germany,98,21,High Pass,56.435802,112.0,57.0,unknown
+43,3,FIFA World Cup,2018,7568,3832c83b-8266-4ed7-a295-e62d94890433,Costa Rica,19,20,High Pass,46.010868,119.0,47.0,unknown
+43,3,FIFA World Cup,2018,7568,d0fc542f-8e97-4861-b100-93e0a134826d,Switzerland,25,18,High Pass,37.12142,117.0,38.0,unknown
+43,3,FIFA World Cup,2018,7568,12e0c4b9-ba66-4f37-83e5-4f87e090f128,Switzerland,33,7,High Pass,32.24903,115.0,33.0,unknown
+43,3,FIFA World Cup,2018,7568,f3ad3459-0110-406b-89a9-0ec10ba8ca34,Switzerland,39,2,High Pass,30.413813,114.0,31.0,unknown
+43,3,FIFA World Cup,2018,7568,0fc2e6f3-be05-4acd-9543-da0ea8d5cb3b,Switzerland,45,25,High Pass,39.293766,109.0,39.0,unknown
+43,3,FIFA World Cup,2018,7568,b7b6a474-29e5-4a44-8c93-1c210fdd57ec,Costa Rica,47,27,High Pass,49.0408,118.0,51.0,unknown
+43,3,FIFA World Cup,2018,7568,fdd3725d-9511-4d95-a433-7ba40863b623,Switzerland,51,20,High Pass,39.812057,111.0,40.0,unknown
+43,3,FIFA World Cup,2018,7568,68499575-b35f-4d08-9a9f-f1849c47c488,Costa Rica,55,24,High Pass,38.209946,115.0,39.0,unknown
+43,3,FIFA World Cup,2018,7568,aac0f732-d10d-423e-89e2-af07496f2f70,Switzerland,77,51,High Pass,42.426407,114.0,42.0,unknown
+43,3,FIFA World Cup,2018,7569,ba9a4882-58f0-4135-b81a-780c1c4d3275,Tunisia,18,41,High Pass,22.561028,115.0,22.0,unknown
+43,3,FIFA World Cup,2018,7569,6e695f3b-7d28-41f7-af9a-0317918412e7,Tunisia,55,8,High Pass,29.427877,115.0,30.0,unknown
+43,3,FIFA World Cup,2018,7569,4c3a5afd-82c5-4686-8b4d-c9e0cbfb470f,Tunisia,57,22,High Pass,39.20459,116.0,40.0,unknown
+43,3,FIFA World Cup,2018,7570,1928751b-918b-41cd-9550-dcad65c8c3f3,England,10,58,High Pass,42.953465,110.0,43.0,unknown
+43,3,FIFA World Cup,2018,7570,7c746ffd-0985-40a9-89b6-6d4b5ab4957b,England,11,44,High Pass,46.173584,116.0,48.0,unknown
+43,3,FIFA World Cup,2018,7570,60a96f6e-8c7c-41f1-b7a7-a8da84a716d3,Belgium,26,38,High Pass,49.47727,107.0,49.0,unknown
+43,3,FIFA World Cup,2018,7570,407b22bd-316a-487f-9945-ca4071fea508,England,33,48,High Pass,39.45884,113.0,41.0,unknown
+43,3,FIFA World Cup,2018,7570,e75748c3-ec37-4aa4-9754-eaf7f8e947e1,Belgium,35,10,High Pass,35.510563,113.0,36.0,unknown
+43,3,FIFA World Cup,2018,7570,1296eccc-99fe-4707-b585-4e311c1aa969,England,44,59,High Pass,31.04835,112.0,30.0,unknown
+43,3,FIFA World Cup,2018,7570,6304dcde-ec20-45c7-adc8-8d9b16db874d,England,65,54,Low Pass,27.45906,115.0,27.0,unknown
+43,3,FIFA World Cup,2018,7570,9a982d71-6bf8-4bf8-aaef-61d98b1bd216,England,82,20,High Pass,39.319206,115.0,41.0,unknown
+43,3,FIFA World Cup,2018,7570,5ac67230-3c8b-4648-be33-0abe6bfc0d50,England,82,43,High Pass,41.19466,116.0,42.0,unknown
+43,3,FIFA World Cup,2018,7571,34644bbf-7d51-4f86-9c4e-8fc74b25d911,Colombia,12,14,High Pass,38.209946,115.0,39.0,unknown
+43,3,FIFA World Cup,2018,7571,64f8f757-0c95-4d74-ab60-c4692dfeda25,Colombia,65,25,High Pass,36.345562,114.0,37.0,unknown
+43,3,FIFA World Cup,2018,7571,bdc0e676-e8a8-4f35-805b-a70408461074,Colombia,73,28,High Pass,34.36568,114.0,35.0,unknown
+43,3,FIFA World Cup,2018,7571,ea6b5d5f-f8b9-4f18-adac-f7cbbe7492be,Senegal,77,7,High Pass,37.215588,115.0,37.0,unknown
+43,3,FIFA World Cup,2018,7572,5366749c-7806-4528-80ec-796d84ba9bc5,Poland,1,20,High Pass,35.510563,113.0,37.0,unknown
+43,3,FIFA World Cup,2018,7572,4ced7d0f-8d5c-4401-be25-127693c95550,Poland,20,31,High Pass,47.67599,111.0,48.0,unknown
+43,3,FIFA World Cup,2018,7572,74b709ec-8f06-4017-b4c0-670d7e51f150,Japan,27,59,High Pass,36.124783,116.0,37.0,unknown
+43,3,FIFA World Cup,2018,7572,9ef0c27b-dad5-4d9c-850f-4044eaa99859,Poland,32,25,High Pass,46.872166,110.0,47.0,unknown
+43,3,FIFA World Cup,2018,7572,07221baa-5f8b-4a5f-9b52-5cd59321f2e3,Poland,36,53,High Pass,36.05551,117.0,37.0,unknown
+43,3,FIFA World Cup,2018,7572,51433b63-f2b1-4969-9df1-88f4e9761e68,Japan,39,0,High Pass,39.20459,115.0,40.0,unknown
+43,3,FIFA World Cup,2018,7572,90647ae1-9915-4dd5-8a88-9b1a20ab0e86,Japan,40,30,High Pass,42.201897,109.0,42.0,unknown
+43,3,FIFA World Cup,2018,7572,40802f35-6a9b-4de4-9ef0-8700632aebe8,Japan,71,44,High Pass,36.67424,113.0,38.0,unknown
+43,3,FIFA World Cup,2018,7572,42105157-9e69-4fa8-96fb-c951bae20d82,Poland,77,34,High Pass,41.0,110.0,40.0,unknown
+43,3,FIFA World Cup,2018,7572,0e6ecfcf-f3be-4c6a-9b35-892d0a032f9c,Poland,81,24,High Pass,39.051247,111.0,39.0,unknown
+43,3,FIFA World Cup,2018,7572,3d6fd099-9690-46bf-8263-9588e6516a6a,Poland,81,46,High Pass,39.051247,110.0,38.0,unknown
+43,3,FIFA World Cup,2018,7576,b170c7aa-be86-4952-b009-daeae79ebf41,Spain,21,5,High Pass,40.4475,114.0,41.0,unknown
+43,3,FIFA World Cup,2018,7576,7ec6a046-60e0-4066-90aa-72e795b03b52,Spain,38,23,High Pass,38.832977,112.0,40.0,unknown
+43,3,FIFA World Cup,2018,7576,2328965b-ea89-42ea-9a53-cf2e406278cf,Spain,42,40,High Pass,39.623226,113.0,41.0,unknown
+43,3,FIFA World Cup,2018,7576,2a231b2f-77ba-4b2e-9f25-41ad8c49f442,Spain,45,53,High Pass,30.413813,114.0,32.0,unknown
+43,3,FIFA World Cup,2018,7576,48e4fed3-c136-46fa-b266-16f96c75152f,Portugal,62,4,High Pass,52.611786,112.0,53.0,unknown
+43,3,FIFA World Cup,2018,7577,21110ad2-4316-4b02-b1a5-165a6ce43a20,Morocco,3,14,High Pass,38.118237,116.0,40.0,unknown
+43,3,FIFA World Cup,2018,7577,b85dfa95-f8db-4a3d-a331-63ef3ffa79e6,Morocco,19,6,High Pass,30.149628,116.0,32.0,unknown
+43,3,FIFA World Cup,2018,7577,ee71408a-1a98-4681-a4a0-3316e8182228,Iran,43,0,High Pass,30.594116,114.0,31.0,unknown
+43,3,FIFA World Cup,2018,7577,d4e5776d-50ac-41e4-9896-4f420ec49ec6,Morocco,61,31,High Pass,39.45884,114.0,39.0,unknown
+43,3,FIFA World Cup,2018,7577,4d44fa76-be36-4886-b7ed-ef090ebb8104,Iran,69,28,High Pass,32.01562,111.0,32.0,unknown
+43,3,FIFA World Cup,2018,7577,a14ebee7-53df-41e8-9cc5-02696e813fc5,Morocco,79,41,High Pass,79.12016,92.0,76.0,short
+43,3,FIFA World Cup,2018,7578,dd5c0d5f-47d5-4060-b461-faf93ad65567,Uruguay,22,8,High Pass,40.112343,117.0,41.0,unknown
+43,3,FIFA World Cup,2018,7578,5fc0b373-6b90-4bf5-b1d3-6a8a6a585d9a,Uruguay,22,59,High Pass,32.55764,114.0,32.0,unknown
+43,3,FIFA World Cup,2018,7578,ef7ef95c-cd23-4843-99fb-8b525312d3ea,Uruguay,69,31,Low Pass,32.280025,111.0,31.0,unknown
+43,3,FIFA World Cup,2018,7578,a7b995d5-1c43-47e3-8b67-76c65a184564,Uruguay,82,48,High Pass,36.138622,111.0,35.0,unknown
+43,3,FIFA World Cup,2018,7578,3f9b974a-f30e-41c3-a8a3-e4bcef284e1d,Uruguay,84,14,High Pass,36.138622,111.0,36.0,unknown
+43,3,FIFA World Cup,2018,7579,366a88b2-7aec-4a6a-8cc2-9c7851b3cbd5,Uruguay,4,7,High Pass,41.303753,114.0,41.0,unknown
+43,3,FIFA World Cup,2018,7579,c1461d9c-8220-4b2f-a6ef-263616299b73,Uruguay,13,52,High Pass,42.579338,113.0,43.0,unknown
+43,3,FIFA World Cup,2018,7579,75065335-4466-4a68-96c1-e47c82f34b07,Portugal,50,57,High Pass,32.38827,114.0,34.0,unknown
+43,3,FIFA World Cup,2018,7579,7a8dcb73-6e8e-43f6-bdca-2ff2743e0bb2,Portugal,60,28,High Pass,47.518417,112.0,49.0,unknown
+43,3,FIFA World Cup,2018,7579,3412b2cd-5892-4261-8c0f-927b9ddeb4fb,Portugal,66,31,High Pass,39.812057,110.0,40.0,unknown
+43,3,FIFA World Cup,2018,7579,516ddb63-7864-4f7b-83bd-1bcf90a0b0e8,Portugal,76,27,High Pass,32.75668,111.0,34.0,unknown
+43,3,FIFA World Cup,2018,7579,968fb93f-502e-4c14-b46b-1b7a9a61fed8,Portugal,94,46,High Pass,42.201897,109.0,43.0,unknown
+43,3,FIFA World Cup,2018,7580,752120b7-6ab1-458a-be37-d5188609b410,Argentina,17,7,High Pass,30.413813,115.0,32.0,unknown
+43,3,FIFA World Cup,2018,7580,52e6ca7a-452e-48a0-8fd9-0775404a1d72,Argentina,22,9,High Pass,43.289722,115.0,45.0,unknown
+43,3,FIFA World Cup,2018,7580,d52177c0-4691-410c-b9a1-8cd301ee4c27,Argentina,40,12,High Pass,40.60788,113.0,41.0,unknown
+43,3,FIFA World Cup,2018,7580,3c705569-951f-4b5e-a924-eee53e50770c,Argentina,89,15,High Pass,32.38827,114.0,33.0,unknown
+43,3,FIFA World Cup,2018,7581,e4db478b-77c5-4dbf-9f36-a1b28a4ea7fb,Croatia,12,6,High Pass,40.804413,108.0,40.0,unknown
+43,3,FIFA World Cup,2018,7581,cbe7c6b1-9d59-49f2-b657-bca4ba96bbeb,Denmark,31,7,High Pass,38.470768,113.0,39.0,unknown
+43,3,FIFA World Cup,2018,7581,f451858b-8641-4d0e-8dae-050891c6255c,Croatia,64,11,High Pass,34.132095,117.0,36.0,unknown
+43,3,FIFA World Cup,2018,7581,e939518a-3bb7-4e76-bd62-9f84fb396f74,Croatia,86,19,High Pass,38.470768,113.0,39.0,unknown
+43,3,FIFA World Cup,2018,7581,832b4cf6-0e57-4792-9dbb-4ec2dfe922cf,Denmark,92,30,High Pass,39.115215,116.0,40.0,unknown
+43,3,FIFA World Cup,2018,7581,e2801237-368f-44d1-8913-97b6bb399ba9,Denmark,95,7,High Pass,39.115215,117.0,40.0,unknown
+43,3,FIFA World Cup,2018,7581,e172da3a-c810-46d3-b555-c71e9e076c7e,Croatia,103,47,High Pass,42.579338,113.0,44.0,unknown
+43,3,FIFA World Cup,2018,7581,face3abc-10f4-46d2-a24c-4d46e69450cd,Croatia,104,29,High Pass,32.06244,118.0,33.0,unknown
+43,3,FIFA World Cup,2018,7582,b2c78c36-5bd6-4d8c-81df-b0b0787eea3f,Russia,4,23,High Pass,55.9017,109.0,56.0,unknown
+43,3,FIFA World Cup,2018,7582,e3606973-af7d-4c55-b89e-158bda89891d,Russia,39,12,High Pass,46.69047,111.0,47.0,unknown
+43,3,FIFA World Cup,2018,7582,23068f97-1990-463f-9912-1f2fd6aa6918,Russia,57,1,High Pass,34.058773,117.0,35.0,unknown
+43,3,FIFA World Cup,2018,7582,f9309849-b52f-4c07-9407-071d8996e016,Spain,58,21,High Pass,32.38827,114.0,34.0,unknown
+43,3,FIFA World Cup,2018,7582,58c40bd8-67da-4029-9ad3-d81f4a12c1f7,Spain,73,17,High Pass,54.571056,106.0,55.0,unknown
+43,3,FIFA World Cup,2018,7582,0e2fcca0-7431-4f50-9375-3067ab4b4187,Spain,81,40,High Pass,41.231056,110.0,42.0,unknown
+43,3,FIFA World Cup,2018,7582,733641ea-45b2-4e41-a8b7-1ee7e7887b32,Spain,88,49,High Pass,44.911022,110.0,44.0,unknown
+43,3,FIFA World Cup,2018,7582,e3f0afe6-b6c1-4194-9743-fad53eab6644,Spain,89,15,High Pass,21.84033,114.0,23.0,unknown
+43,3,FIFA World Cup,2018,7582,d058cf82-c796-4571-ab18-b5fb696f7a45,Spain,89,37,High Pass,43.931767,110.0,44.0,unknown
+43,3,FIFA World Cup,2018,7582,8f08ba54-e1c7-4233-a09b-4fa9182f1a87,Russia,116,49,High Pass,36.345562,114.0,37.0,unknown
+43,3,FIFA World Cup,2018,7583,8d803930-6766-4165-b720-479f25dcedbb,Mexico,2,19,High Pass,33.13608,117.0,33.0,unknown
+43,3,FIFA World Cup,2018,7583,5946070c-cd99-45ba-b1ff-3c7a984a1248,Mexico,8,35,High Pass,43.965897,106.0,43.0,unknown
+43,3,FIFA World Cup,2018,7583,12cf3196-8c21-4d56-a84a-b559be35f0c3,Mexico,12,49,High Pass,30.066593,118.0,31.0,unknown
+43,3,FIFA World Cup,2018,7583,56559d6e-6428-40d8-a65b-2a7be114028d,Brazil,17,8,High Pass,33.37664,114.0,34.0,unknown
+43,3,FIFA World Cup,2018,7583,ecc685c5-4179-4859-bdf0-b4fa6244a234,Brazil,34,32,High Pass,35.510563,113.0,36.0,unknown
+43,3,FIFA World Cup,2018,7583,38ca169d-56d9-4f2e-9770-3ff0cf4a5817,Brazil,41,47,High Pass,34.36568,114.0,35.0,unknown
+43,3,FIFA World Cup,2018,7583,a4fd0e67-346b-4824-bc09-109e6c6d02fc,Brazil,48,6,High Pass,49.0408,118.0,51.0,unknown
+43,3,FIFA World Cup,2018,7583,6cba7058-b8a2-45b6-b901-e8e13e185d35,Brazil,49,15,Low Pass,40.853397,105.0,39.0,unknown
+43,3,FIFA World Cup,2018,7583,05911abf-b44e-4063-a1e3-7bda22ea5d42,Mexico,52,24,High Pass,32.55764,113.0,34.0,unknown
+43,3,FIFA World Cup,2018,7583,a71fdab8-441b-469d-b2c6-5613c156fd8b,Mexico,52,58,High Pass,40.5216,108.0,41.0,unknown
+43,3,FIFA World Cup,2018,7583,4fb1283a-0f05-4b5e-8081-6604a6f513aa,Mexico,61,19,High Pass,34.234486,116.0,34.0,unknown
+43,3,FIFA World Cup,2018,7583,eff02cf7-6aa1-416f-ba42-0a7853dc88bc,Mexico,86,3,High Pass,36.878178,112.0,37.0,unknown
+43,3,FIFA World Cup,2018,7584,5738d452-eeda-41a4-a7e9-657aacb9a3b6,Belgium,17,13,High Pass,46.52956,112.0,48.0,unknown
+43,3,FIFA World Cup,2018,7584,f07984e5-2b7e-48cc-b7fc-e70f30d5ca59,Belgium,20,56,High Pass,41.109608,107.0,40.0,unknown
+43,3,FIFA World Cup,2018,7584,9eebe9f6-839c-4bdb-a357-70fe0a8cbfc6,Belgium,37,31,High Pass,50.08992,116.0,52.0,unknown
+43,3,FIFA World Cup,2018,7584,0e09dee0-a777-4116-8b26-9afd85a77ab5,Japan,59,31,High Pass,33.24154,110.0,33.0,unknown
+43,3,FIFA World Cup,2018,7584,74e00fab-c214-47c0-bf57-8c9dc62e296d,Belgium,68,43,High Pass,46.32494,108.0,45.0,unknown
+43,3,FIFA World Cup,2018,7584,1eb33e0a-ec73-47b9-8499-3e265d860e65,Belgium,73,10,High Pass,40.311287,114.0,41.0,unknown
+43,3,FIFA World Cup,2018,7584,66df17fc-cb58-4b2d-b241-22ebc4ffedc8,Belgium,79,38,High Pass,51.351727,113.0,53.0,unknown
+43,3,FIFA World Cup,2018,7584,167a1c09-501d-4c9b-99e9-5f91d5ae8286,Belgium,85,30,High Pass,38.327538,115.0,40.0,unknown
+43,3,FIFA World Cup,2018,7584,ab6d5faf-25e2-49d7-bdcf-32870b097364,Japan,90,38,High Pass,29.274563,116.0,30.0,unknown
+43,3,FIFA World Cup,2018,7584,47dfae14-9559-4383-8148-4ebeba076531,Japan,93,31,High Pass,39.115215,116.0,40.0,unknown
+43,3,FIFA World Cup,2018,7585,bf664d76-ed4d-4331-a50a-06e55d4fcbea,England,6,1,High Pass,43.046486,117.0,44.0,unknown
+43,3,FIFA World Cup,2018,7585,1e973139-6d38-4192-804f-e0724e401ba9,England,7,57,High Pass,39.812057,111.0,39.0,unknown
+43,3,FIFA World Cup,2018,7585,04a0c5a9-8fbb-4915-926f-b85d9ce60a60,England,9,56,High Pass,30.413813,115.0,31.0,unknown
+43,3,FIFA World Cup,2018,7585,fa688f4e-19b7-44ad-b37a-37788fb2f2a6,England,27,6,High Pass,31.780497,112.0,31.0,unknown
+43,3,FIFA World Cup,2018,7585,2b9b8aa6-68a6-45bb-99f4-ff9ce8e5be77,England,53,20,High Pass,40.4475,113.0,41.0,unknown
+43,3,FIFA World Cup,2018,7585,c796df9c-d275-4d38-bb81-154e902a87ce,England,72,35,High Pass,43.416588,108.0,44.0,unknown
+43,3,FIFA World Cup,2018,7585,f96b32cd-0225-459a-94b1-bf0982178531,Colombia,92,31,High Pass,40.792156,112.0,40.0,unknown
+43,3,FIFA World Cup,2018,7585,87271a83-e650-4c23-b32a-ed1aca5640d4,Colombia,100,59,High Pass,39.293766,110.0,38.0,unknown
+43,3,FIFA World Cup,2018,7585,b0425c99-ddaf-44df-89f4-8ed9829d58a3,England,114,4,High Pass,35.35534,114.0,36.0,unknown
+43,3,FIFA World Cup,2018,7586,157b6eba-2106-4771-ae39-edfe106e3330,Switzerland,35,43,High Pass,50.447994,108.0,50.0,unknown
+43,3,FIFA World Cup,2018,7586,7a952db7-c20c-440d-a7b6-d9bb1a31bb39,Sweden,40,19,High Pass,37.215588,116.0,38.0,unknown
+43,3,FIFA World Cup,2018,7586,b9570ec6-a4a9-4af8-9973-0f06e33316a5,Switzerland,52,49,High Pass,32.140316,116.0,34.0,unknown
+43,3,FIFA World Cup,2018,7586,6bc70b29-6bf3-4f09-b8ee-01c793e4ddc6,Switzerland,53,13,High Pass,42.579338,112.0,44.0,unknown
+43,3,FIFA World Cup,2018,7586,486fb74b-cad6-4a26-8c55-2f16b7b65a9f,Switzerland,71,6,High Pass,42.296574,114.0,43.0,unknown
+43,3,FIFA World Cup,2018,7586,8f8815a6-c16c-40cb-b177-6a1e9f82965d,Switzerland,71,34,High Pass,36.345562,114.0,38.0,unknown
+43,3,FIFA World Cup,2018,7586,98e06c12-6ac6-4b4b-8d9d-46f1674c79df,Switzerland,74,7,High Pass,37.85499,112.0,39.0,unknown
+43,3,FIFA World Cup,2018,7586,465a2228-c9ef-45c0-93fe-53d1615e6d05,Sweden,76,23,High Pass,31.144823,117.0,33.0,unknown
+43,3,FIFA World Cup,2018,7586,591bc786-5dce-4152-8f08-17efca26b8e0,Switzerland,77,45,High Pass,35.35534,114.0,37.0,unknown
+43,3,FIFA World Cup,2018,7586,a62185bd-da38-46a5-8b10-a53ed95e7ccd,Switzerland,78,55,High Pass,44.553337,112.0,45.0,unknown
+43,3,FIFA World Cup,2018,7586,da80e216-5f9f-4f39-b1be-6bde545157eb,Switzerland,85,6,High Pass,40.04997,117.0,41.0,unknown
+43,3,FIFA World Cup,2018,8649,4e3155bd-c76d-4f1d-a76c-59f36a089f19,Uruguay,13,20,High Pass,47.296936,108.0,47.0,unknown
+43,3,FIFA World Cup,2018,8649,2828a539-e9ef-494d-839c-a954afcff10c,France,21,49,High Pass,34.36568,115.0,34.0,unknown
+43,3,FIFA World Cup,2018,8649,74d5a8eb-65fb-4421-a373-58d9638a0d3f,Uruguay,41,37,High Pass,44.38468,108.0,43.0,unknown
+43,3,FIFA World Cup,2018,8649,4b4eff1e-cdd4-490c-bb33-49d3cd7e80e7,France,52,24,High Pass,34.234486,115.0,36.0,unknown
+43,3,FIFA World Cup,2018,8649,092555d4-17d5-4089-a8d2-a3f03b991c1e,Uruguay,62,47,High Pass,47.169907,116.0,49.0,unknown
+43,3,FIFA World Cup,2018,8649,af1c98e7-bc3c-41ce-8d08-467605275faa,Uruguay,63,11,High Pass,39.812057,111.0,39.0,unknown
+43,3,FIFA World Cup,2018,8650,c419d459-7c4a-4c4f-babf-13059e9f0ba9,Brazil,7,10,High Pass,37.12142,116.0,39.0,unknown
+43,3,FIFA World Cup,2018,8650,1605e66a-850a-419a-8eb6-93c15f36e399,Brazil,9,49,High Pass,42.953465,110.0,42.0,unknown
+43,3,FIFA World Cup,2018,8650,2c6cb3ae-79be-43c3-84ed-362b4d94fe22,Belgium,12,47,High Pass,35.128338,117.0,37.0,unknown
+43,3,FIFA World Cup,2018,8650,5785f128-859f-4a75-8516-3d9fee8a9e23,Belgium,22,53,High Pass,85.0,80.0,75.0,short
+43,3,FIFA World Cup,2018,8650,fb8fd39a-810c-4f84-ba8f-27cccb1f400d,Brazil,30,32,High Pass,32.06244,117.0,34.0,unknown
+43,3,FIFA World Cup,2018,8650,fb7fa216-3222-4667-bf0f-220b92cb3bcc,Brazil,37,5,High Pass,37.12142,116.0,37.0,unknown
+43,3,FIFA World Cup,2018,8650,8bc4582c-376f-4e9e-9f68-853880515404,Belgium,41,15,High Pass,30.265491,116.0,32.0,unknown
+43,3,FIFA World Cup,2018,8650,42a0453b-a73c-4aeb-a187-528c0d52d3cb,Brazil,79,3,High Pass,28.86174,113.0,29.0,unknown
+43,3,FIFA World Cup,2018,8650,d73045f2-d64e-40f6-bcf2-60fab72a6a0f,Brazil,93,44,High Pass,35.902645,112.0,36.0,unknown
+43,3,FIFA World Cup,2018,8651,f2e67b75-b462-4c5c-951d-0f6c5c2f8b5e,England,29,45,High Pass,41.976185,110.0,42.0,unknown
+43,3,FIFA World Cup,2018,8651,72bdf992-4f6c-4526-93fb-27d632964b8e,England,45,17,High Pass,38.600517,109.0,38.0,unknown
+43,3,FIFA World Cup,2018,8651,d833603d-a12e-4567-9228-c29799762026,England,46,6,High Pass,39.051247,111.0,38.0,unknown
+43,3,FIFA World Cup,2018,8651,efea1f8f-6866-4034-8189-f6d20dbb1509,England,56,56,High Pass,42.296574,114.0,43.0,unknown
+43,3,FIFA World Cup,2018,8651,f0659dd8-fffa-40ad-aaa0-9a402994fd20,England,65,29,High Pass,40.792156,111.0,40.0,unknown
+43,3,FIFA World Cup,2018,8651,93bb8a32-588a-4c64-ac28-6133d06f4ac5,England,68,47,High Pass,38.63936,113.0,39.0,unknown
+43,3,FIFA World Cup,2018,8651,fc6af3ef-52bf-45eb-8b15-1555fb6555bc,Sweden,71,32,High Pass,53.366657,108.0,53.0,unknown
+43,3,FIFA World Cup,2018,8652,78a66b67-fbf1-4760-849e-bc89bbd83bbf,Russia,4,39,High Pass,48.332184,100.0,44.0,short
+43,3,FIFA World Cup,2018,8652,552104e0-8470-4f0d-bfa2-a69bdc09a565,Croatia,6,11,High Pass,49.47727,107.0,48.0,unknown
+43,3,FIFA World Cup,2018,8652,695bc239-ec90-46d2-898e-9ae1998d1fd4,Croatia,10,7,High Pass,33.13608,117.0,34.0,unknown
+43,3,FIFA World Cup,2018,8652,40168fbf-d1fe-4502-844f-21a87cf586dd,Croatia,34,9,High Pass,37.65634,113.0,37.0,unknown
+43,3,FIFA World Cup,2018,8652,694ab9fb-e8b7-46ee-a46b-602dfc242893,Russia,61,10,High Pass,40.024994,111.0,40.0,unknown
+43,3,FIFA World Cup,2018,8652,32ba868b-4ae3-49e5-83b9-6c068fb912b5,Croatia,76,46,High Pass,40.5216,108.0,40.0,unknown
+43,3,FIFA World Cup,2018,8652,7f48919c-864c-4910-ab41-bf2a9a707439,Croatia,86,56,High Pass,38.63936,113.0,39.0,unknown
+43,3,FIFA World Cup,2018,8652,c628368d-e606-4f78-a608-cafb5b39b99b,Russia,90,48,High Pass,39.115215,116.0,40.0,unknown
+43,3,FIFA World Cup,2018,8652,1ee99074-d4b1-47a0-addd-20a4a489202d,Croatia,100,0,High Pass,42.201897,110.0,41.0,unknown
+43,3,FIFA World Cup,2018,8652,6e4a596d-db17-44b3-aca8-0b3eb4034c0e,Russia,103,36,High Pass,43.289722,114.0,44.0,unknown
+43,3,FIFA World Cup,2018,8652,907a98ac-20bc-4cc1-b0bc-df5f7080d6e0,Russia,104,4,High Pass,29.427877,114.0,31.0,unknown
+43,3,FIFA World Cup,2018,8652,02b46813-2caf-4d21-a732-f9cba2192732,Russia,111,0,High Pass,39.319206,115.0,41.0,unknown
+43,3,FIFA World Cup,2018,8655,61d1cad3-de36-40e1-8044-c512f15e74d3,Belgium,6,7,High Pass,61.0,120.0,63.0,short
+43,3,FIFA World Cup,2018,8655,ee4a5976-3c4d-4139-85df-a13bd28d5ace,Belgium,19,10,High Pass,30.594116,114.0,31.0,unknown
+43,3,FIFA World Cup,2018,8655,f8684619-6244-4ee5-9245-26274b96c696,Belgium,20,57,High Pass,32.55764,114.0,32.0,unknown
+43,3,FIFA World Cup,2018,8655,eb24d315-8315-43bb-b94d-94c4b5a0817a,Belgium,21,40,High Pass,38.327538,115.0,40.0,unknown
+43,3,FIFA World Cup,2018,8655,747b2c86-a87b-4dd7-a318-36f7ed35d74a,France,24,43,High Pass,34.36568,114.0,36.0,unknown
+43,3,FIFA World Cup,2018,8655,2e4b112a-6a3b-43d7-8534-c6d10e59e221,France,39,27,High Pass,29.274563,116.0,30.0,unknown
+43,3,FIFA World Cup,2018,8655,3d6a733e-3f02-44c1-9dfe-202eec26288c,France,50,33,High Pass,34.234486,116.0,35.0,unknown
+43,3,FIFA World Cup,2018,8655,7fdf38d8-8b98-4e1a-b1d8-baca1b9cdbb3,Belgium,62,38,High Pass,28.442924,114.0,29.0,unknown
+43,3,FIFA World Cup,2018,8656,db297d12-c234-4960-a6ea-3210558dcd3a,Croatia,8,26,High Pass,45.276924,114.0,46.0,unknown
+43,3,FIFA World Cup,2018,8656,d48f7307-d292-4792-b0ed-739752aea927,England,11,47,High Pass,47.38143,114.0,48.0,unknown
+43,3,FIFA World Cup,2018,8656,d726c4c9-e0be-4db9-ad0b-37bb600ccffb,England,13,39,High Pass,45.35416,109.0,44.0,unknown
+43,3,FIFA World Cup,2018,8656,99b0b631-e638-427d-a78c-7a6deb1373b7,Croatia,54,38,High Pass,37.336308,115.0,39.0,unknown
+43,3,FIFA World Cup,2018,8656,e3f075ed-54bc-4309-a80f-ff37e8b80d37,England,55,57,High Pass,44.38468,109.0,44.0,unknown
+43,3,FIFA World Cup,2018,8656,8cf6541e-0c50-4a3c-b829-3f7f529f4f68,Croatia,58,50,High Pass,41.109608,117.0,43.0,unknown
+43,3,FIFA World Cup,2018,8656,040b9fac-8934-4ec6-90ea-676e9a7afdc4,England,98,11,High Pass,30.413813,114.0,31.0,unknown
+43,3,FIFA World Cup,2018,8657,eef9547e-aa0c-4e00-bf3a-6ee0370586ab,England,19,25,High Pass,41.231056,109.0,42.0,unknown
+43,3,FIFA World Cup,2018,8657,8e7932c2-fbb8-4c1a-9b16-8d730e5fbb36,Belgium,34,9,High Pass,41.880783,96.0,37.0,short
+43,3,FIFA World Cup,2018,8657,f9068262-7d66-4347-a3e2-7be5a5c94760,Belgium,38,52,High Pass,34.234486,114.0,36.0,unknown
+43,3,FIFA World Cup,2018,8657,af134274-7d1a-4235-8277-c0d0624b6b25,England,50,54,High Pass,37.336308,114.0,40.0,unknown
+43,3,FIFA World Cup,2018,8657,0720b541-448d-4952-9ad2-763494bdbca8,Belgium,62,50,Low Pass,28.86174,112.0,29.0,unknown
+43,3,FIFA World Cup,2018,8657,32779245-ea02-41f2-b339-58da9c544ed9,England,65,11,High Pass,48.466484,100.0,47.0,short
+43,3,FIFA World Cup,2018,8657,301a2f77-2575-457f-89a9-7d91b8a45ead,England,69,57,High Pass,38.832977,111.0,39.0,unknown
+43,3,FIFA World Cup,2018,8657,020d3c0b-c1c4-47b0-8b99-34acb9c76e3c,England,72,17,High Pass,33.06055,116.0,35.0,unknown
+43,3,FIFA World Cup,2018,8658,db22a1eb-8b31-4259-893c-4987c21dd2d5,Croatia,8,1,High Pass,39.051247,118.0,40.0,unknown
+43,3,FIFA World Cup,2018,8658,b604e6d3-54c1-4d18-bad7-4f6dc28846ee,France,33,35,High Pass,30.066593,118.0,31.0,unknown
+43,3,FIFA World Cup,2018,8658,a83e4557-47a8-4ad2-a15e-e6d7ecccef29,Croatia,43,19,High Pass,35.510563,114.0,37.0,unknown
+43,3,FIFA World Cup,2018,8658,136b37d4-52b3-4e26-92a1-71345a9f220e,Croatia,43,34,High Pass,40.311287,115.0,41.0,unknown
+43,3,FIFA World Cup,2018,8658,409d5381-2f20-413b-a94e-d2e378458438,Croatia,45,15,High Pass,39.115215,116.0,41.0,unknown
+43,3,FIFA World Cup,2018,8658,8345cc8b-7609-4b1f-9829-5f2b19e3258d,Croatia,47,30,High Pass,48.507732,112.0,49.0,unknown
+43,3,FIFA World Cup,2018,8658,e7b85417-c5a3-4991-b93b-073ef04cd407,Croatia,49,31,High Pass,29.274563,115.0,29.0,unknown
+43,3,FIFA World Cup,2018,8658,b639f788-343a-4ea2-94bb-e6c9129225e8,France,61,23,High Pass,30.149628,117.0,31.0,unknown
+49,3,NWSL,2018,7430,ade93094-b1f7-4556-80c5-3b62f90a2931,North Carolina Courage,7,54,High Pass,40.311287,104.0,38.0,unknown
+49,3,NWSL,2018,7430,80f33929-f842-418a-ada9-2edbbab8e91e,North Carolina Courage,17,11,High Pass,32.984844,112.0,32.0,unknown
+49,3,NWSL,2018,7430,13e18a99-7008-4c22-907c-9b91f233e6f7,North Carolina Courage,21,52,High Pass,41.59327,113.0,42.0,unknown
+49,3,NWSL,2018,7430,49604641-9920-4c73-bec0-11155c59af1c,Washington Spirit,25,5,Low Pass,34.48188,110.0,33.0,unknown
+49,3,NWSL,2018,7430,e9602ba7-5887-4a3b-80b3-92f2cd1a8480,North Carolina Courage,45,38,High Pass,44.64303,108.0,44.0,unknown
+49,3,NWSL,2018,7430,f05ba567-2545-4bd3-b590-979a1ddc9b11,North Carolina Courage,69,25,High Pass,57.706154,111.0,58.0,unknown
+49,3,NWSL,2018,7430,4d7ba1b3-19d4-4397-b94d-91ba7a348a44,North Carolina Courage,71,36,High Pass,52.392746,108.0,51.0,unknown
+49,3,NWSL,2018,7430,7abe5cbb-bee8-47ff-b1b1-31c7a966548e,Washington Spirit,77,57,High Pass,43.104523,117.0,44.0,unknown
+49,3,NWSL,2018,7443,053fa88c-1533-4ce1-8383-c8bd82fca46a,Portland Thorns,8,28,High Pass,43.174065,110.0,44.0,unknown
+49,3,NWSL,2018,7443,ab50b17b-9956-4f2e-8c8c-c3f23afd2a4b,Seattle Reign,20,24,High Pass,39.051247,118.0,39.0,unknown
+49,3,NWSL,2018,7443,01f89055-8db5-44b3-8d85-1c0dbcd14519,Seattle Reign,21,2,High Pass,29.017237,119.0,30.0,unknown
+49,3,NWSL,2018,7443,acb77967-6ac1-44e0-867f-af3b46328548,Seattle Reign,34,7,Low Pass,31.06445,118.0,32.0,unknown
+49,3,NWSL,2018,7443,3fa65ec0-a7e5-4525-a848-ab5ab018f032,Seattle Reign,35,7,High Pass,39.115215,117.0,41.0,unknown
+49,3,NWSL,2018,7443,f3c4336b-64e1-42b7-a8fd-ba829989d414,Portland Thorns,37,47,High Pass,39.012817,118.0,40.0,unknown
+49,3,NWSL,2018,7443,4376ec20-7674-409b-bf13-8eb4055a14d6,Portland Thorns,59,34,High Pass,37.12142,117.0,37.0,unknown
+49,3,NWSL,2018,7443,f9fc943d-7a46-46ec-960b-4d9ab880b932,Portland Thorns,60,1,High Pass,37.12142,117.0,37.0,unknown
+49,3,NWSL,2018,7443,e6fe424a-904b-4c93-a310-a07086a1603e,Portland Thorns,66,54,High Pass,41.109608,117.0,43.0,unknown
+49,3,NWSL,2018,7443,78792e8d-91e3-422e-aed9-32b7def813eb,Portland Thorns,84,6,High Pass,37.107952,111.0,37.0,unknown
+49,3,NWSL,2018,7443,3ec925f7-ad9b-410d-b103-c60891277c50,Portland Thorns,88,28,High Pass,42.579338,113.0,42.0,unknown
+49,3,NWSL,2018,7443,cb92d050-7a3b-486d-a361-9628ad8fb135,Portland Thorns,88,52,High Pass,37.12142,117.0,37.0,unknown
+49,3,NWSL,2018,7444,2e941d87-5b71-48af-af14-75255e73c99f,North Carolina Courage,8,0,Low Pass,32.140316,117.0,33.0,unknown
+49,3,NWSL,2018,7444,dcc7d2a5-7188-4d19-acb9-c8a264da0792,North Carolina Courage,16,39,High Pass,35.35534,114.0,35.0,unknown
+49,3,NWSL,2018,7444,7d5643a8-266b-4af4-bbce-79313acecae5,North Carolina Courage,19,8,High Pass,50.159744,116.0,52.0,unknown
+49,3,NWSL,2018,7444,9a09ff1b-8591-43a6-8131-55fc2fac16d9,North Carolina Courage,19,50,High Pass,43.289722,115.0,44.0,unknown
+49,3,NWSL,2018,7444,83164ebf-331e-4bc7-970c-cc859d1ecd48,North Carolina Courage,22,3,High Pass,46.52956,113.0,47.0,unknown
+49,3,NWSL,2018,7444,523edc6e-dbc5-4bfd-976e-a2b37e96b2b7,North Carolina Courage,29,48,Low Pass,39.623226,112.0,39.0,unknown
+49,3,NWSL,2018,7444,80e89234-c971-42eb-9562-f7b5e1eed020,Chicago Red Stars,34,9,High Pass,45.35416,108.0,46.0,unknown
+49,3,NWSL,2018,7444,e502270b-2ef5-4cac-b3c5-1aac90c3cd29,North Carolina Courage,35,20,Low Pass,31.06445,117.0,31.0,unknown
+49,3,NWSL,2018,7444,44be16b1-46e3-4bcd-a1c1-50a2feae0f74,Chicago Red Stars,48,23,High Pass,33.0,119.0,33.0,unknown
+49,3,NWSL,2018,7444,2b41c8aa-3394-4887-8f2d-af82b8d46bae,North Carolina Courage,51,8,High Pass,50.01,109.0,50.0,unknown
+49,3,NWSL,2018,7444,6d636688-7a2f-43ae-b69a-3dfdeec9b082,North Carolina Courage,63,55,High Pass,44.553337,113.0,46.0,unknown
+49,3,NWSL,2018,7444,c32097bf-4b91-4f9e-8fe8-b82e4588fd26,North Carolina Courage,65,37,Low Pass,33.37664,115.0,34.0,unknown
+49,3,NWSL,2018,7444,9cedf8d5-366d-4983-90e1-e83bfa88b0e5,Chicago Red Stars,67,30,High Pass,42.44997,108.0,42.0,unknown
+49,3,NWSL,2018,7444,ca494ce8-8b53-4797-a067-ec4905153830,North Carolina Courage,81,40,High Pass,51.351727,113.0,51.0,unknown
+49,3,NWSL,2018,7445,dafc8245-134d-485a-9047-2469d91c0b65,Washington Spirit,15,15,High Pass,44.553337,113.0,45.0,unknown
+49,3,NWSL,2018,7445,73ddd9e1-b37b-47d9-8bdc-03836a719155,Utah Royals,36,13,High Pass,52.009613,118.0,53.0,unknown
+49,3,NWSL,2018,7445,35865e6a-20ab-45f9-a695-250db05b9f2e,Utah Royals,39,25,High Pass,43.56604,112.0,44.0,unknown
+49,3,NWSL,2018,7445,ad8a161d-1068-49c9-ada9-4e881bd6a0cc,Washington Spirit,52,51,High Pass,51.78803,111.0,52.0,unknown
+49,3,NWSL,2018,7445,2a34f07c-c1e1-44ff-8495-edb1d7a49c68,Washington Spirit,82,9,High Pass,50.803543,111.0,51.0,unknown
+49,3,NWSL,2018,7445,93c11567-5175-49d1-b27f-9545eda2b1c0,Utah Royals,89,23,High Pass,42.047592,117.0,42.0,unknown
+49,3,NWSL,2018,7445,419b3ad1-2fe4-4121-98c7-e7d0c142db74,Washington Spirit,90,40,High Pass,44.64303,108.0,44.0,unknown
+49,3,NWSL,2018,7445,de4f9aee-8907-4da8-b056-eb7ffd50d7d2,Washington Spirit,93,31,High Pass,44.553337,113.0,45.0,unknown
+49,3,NWSL,2018,7451,f823fd22-c189-4894-8310-9bbb7c30ef61,North Carolina Courage,43,12,High Pass,39.45884,113.0,40.0,unknown
+49,3,NWSL,2018,7451,2c7a5ccc-a621-4d74-94c0-ba234c9d09c5,North Carolina Courage,52,17,High Pass,59.665737,105.0,59.0,unknown
+49,3,NWSL,2018,7451,e27cf0e1-17b1-4d9b-a5df-8741124eb7d3,North Carolina Courage,75,16,High Pass,38.209946,115.0,39.0,unknown
+49,3,NWSL,2018,7451,fffeac88-61e1-476b-8987-dce9d97a64ea,Washington Spirit,86,52,High Pass,41.01219,118.0,42.0,unknown
+49,3,NWSL,2018,7456,9dbd292d-e662-401c-99b2-8156470e3476,NJ/NY Gotham FC,6,15,High Pass,44.922153,106.0,44.0,unknown
+49,3,NWSL,2018,7456,37d0eeee-e43b-4c97-a965-23016bfc020c,North Carolina Courage,18,30,High Pass,42.201897,110.0,42.0,unknown
+49,3,NWSL,2018,7456,f7a7133c-9419-45d1-8543-9d4b7d8cfb3d,North Carolina Courage,26,8,High Pass,46.52956,113.0,47.0,unknown
+49,3,NWSL,2018,7456,9123e3ca-0af1-4147-a4e0-988cc9d32a79,North Carolina Courage,43,24,High Pass,42.953465,111.0,43.0,unknown
+49,3,NWSL,2018,7456,bce4c914-bf7c-412e-91ef-6fc29eb9ae90,North Carolina Courage,60,41,High Pass,41.785164,104.0,41.0,unknown
+49,3,NWSL,2018,7456,c7c9b50f-1220-45ba-b7dc-e1832da92552,North Carolina Courage,64,21,High Pass,47.759815,103.0,46.0,unknown
+49,3,NWSL,2018,7456,b37a4082-7f5b-453a-94fb-0cde7d34a1d2,NJ/NY Gotham FC,72,22,High Pass,43.185646,115.0,45.0,unknown
+49,3,NWSL,2018,7456,a9f10738-df6f-4f68-a57d-e64f62b6ecac,North Carolina Courage,81,11,High Pass,43.289722,114.0,43.0,unknown
+49,3,NWSL,2018,7456,93d3fcbb-de69-41cb-b559-d52022018b5b,North Carolina Courage,83,42,High Pass,46.32494,109.0,45.0,unknown
+49,3,NWSL,2018,7456,0057246c-44c2-4e8a-89f5-2c9f0ad2fb11,NJ/NY Gotham FC,92,16,High Pass,37.48333,113.0,39.0,unknown
+49,3,NWSL,2018,7457,0ce10cb3-9bd3-4073-aa90-86f6dd1a63ac,North Carolina Courage,3,58,High Pass,53.935146,109.0,53.0,unknown
+49,3,NWSL,2018,7457,505029fa-04d0-4934-acbb-fe18860b7d17,North Carolina Courage,14,0,High Pass,44.777225,101.0,41.0,short
+49,3,NWSL,2018,7457,8de88a17-ef92-41d6-95b4-120bce5d44b9,North Carolina Courage,36,15,High Pass,39.849716,108.0,39.0,unknown
+49,3,NWSL,2018,7457,8f1066c5-e098-41f2-8548-ed199224ef1d,North Carolina Courage,39,25,High Pass,44.14748,110.0,45.0,unknown
+49,3,NWSL,2018,7457,9d096ee4-6683-44a4-883c-3c508368e3a4,North Carolina Courage,60,32,Low Pass,36.05551,108.0,34.0,unknown
+49,3,NWSL,2018,7457,01f62eff-e482-44b9-ac31-82da18ee0d05,Orlando Pride,63,47,High Pass,39.623226,113.0,40.0,unknown
+49,3,NWSL,2018,7457,2804d480-7ea1-4c82-a914-994a6496d4b6,North Carolina Courage,68,55,High Pass,44.102154,116.0,46.0,unknown
+49,3,NWSL,2018,7457,29be89a7-9092-4363-98bb-97170098109b,North Carolina Courage,72,54,High Pass,45.891174,111.0,47.0,unknown
+49,3,NWSL,2018,7457,7495a47d-604f-4b62-aa6d-0792c2b7ac8e,North Carolina Courage,75,27,High Pass,54.34151,108.0,53.0,unknown
+49,3,NWSL,2018,7471,4e5f6d39-4413-4f62-96b2-b9077bfc09a0,North Carolina Courage,6,27,High Pass,38.63936,113.0,39.0,unknown
+49,3,NWSL,2018,7471,c8492695-49d6-4462-9720-c13c60cdb03d,North Carolina Courage,17,27,High Pass,44.27189,106.0,42.0,unknown
+49,3,NWSL,2018,7471,b53b8ffb-6a8d-42ee-9d93-98c13e460024,North Carolina Courage,18,4,High Pass,46.043457,118.0,46.0,unknown
+49,3,NWSL,2018,7471,d4571cf8-3eb1-4acf-9144-2c5c544c5ec8,Orlando Pride,21,14,High Pass,39.623226,113.0,39.0,unknown
+49,3,NWSL,2018,7471,a18b2695-016b-45eb-b372-822b8371f7bb,North Carolina Courage,31,38,High Pass,45.221676,106.0,43.0,unknown
+49,3,NWSL,2018,7471,347ac118-1c30-4b23-a681-5819e2ba2086,Orlando Pride,41,8,High Pass,37.85499,112.0,37.0,unknown
+49,3,NWSL,2018,7471,d1e369c3-c4f6-4433-ac4c-4390fa8c8904,Orlando Pride,44,19,High Pass,33.54102,114.0,34.0,unknown
+49,3,NWSL,2018,7471,9734129c-183b-49c3-bc13-b8c009f133df,Orlando Pride,46,25,High Pass,57.271286,108.0,56.0,unknown
+49,3,NWSL,2018,7471,0de21350-1716-4e18-9eab-bba83e05b8fb,Orlando Pride,56,57,High Pass,37.0,120.0,37.0,unknown
+49,3,NWSL,2018,7471,1a75486a-1aa4-4554-aa69-80e8b1017d92,Orlando Pride,58,34,High Pass,53.600372,112.0,54.0,unknown
+49,3,NWSL,2018,7471,65e2cb3e-a0b6-4d5e-b630-65c571701f23,Orlando Pride,59,8,High Pass,51.0392,118.0,51.0,unknown
+49,3,NWSL,2018,7471,945ed79f-52b6-487f-a5ff-ba127b7fe8bc,Orlando Pride,81,26,High Pass,39.812057,112.0,40.0,unknown
+49,3,NWSL,2018,7472,cf04ab84-a84d-41d4-ab4f-a54da8a2bc10,Seattle Reign,28,10,High Pass,30.149628,117.0,31.0,unknown
+49,3,NWSL,2018,7472,a0181111-7286-4669-9ce0-10f055a5a06b,Seattle Reign,38,38,High Pass,46.0,120.0,47.0,unknown
+49,3,NWSL,2018,7472,b1e9f81b-46be-4840-95c1-5b3738796f1c,Seattle Reign,51,41,High Pass,57.0,120.0,58.0,unknown
+49,3,NWSL,2018,7472,6e412e4a-c1e1-4bd5-b9fc-9e181d9f0769,Seattle Reign,60,1,High Pass,36.221542,116.0,37.0,unknown
+49,3,NWSL,2018,7472,6115b09d-25ac-460b-8040-e5e6f880fda3,Seattle Reign,75,3,High Pass,55.946404,97.0,51.0,short
+49,3,NWSL,2018,7473,9f6f7d53-fbe4-44c3-a075-3229cda9117a,NJ/NY Gotham FC,47,2,High Pass,77.23341,114.0,78.0,short
+49,3,NWSL,2018,7473,f151e503-3800-4fca-a794-16a36ea20793,Utah Royals,51,32,High Pass,36.0,120.0,37.0,unknown
+49,3,NWSL,2018,7473,bee1d85a-e86a-4079-8824-7a929dc4ce3c,Utah Royals,84,55,High Pass,37.107952,111.0,36.0,unknown
+49,3,NWSL,2018,7473,933acdf9-44d6-4bae-be3c-37e950f9a89b,Utah Royals,90,3,High Pass,75.50497,105.0,74.0,short
+49,3,NWSL,2018,7474,df67ad01-4666-4f23-9540-0993d2e779f0,Chicago Red Stars,8,2,High Pass,38.470768,114.0,39.0,unknown
+49,3,NWSL,2018,7474,b9c85b69-7573-4035-8ed0-697f195f61ee,Chicago Red Stars,33,17,High Pass,46.872166,111.0,46.0,unknown
+49,3,NWSL,2018,7474,f8e51060-0ea6-4f2e-8416-3a91d91556b5,Washington Spirit,38,5,High Pass,48.507732,108.0,48.0,unknown
+49,3,NWSL,2018,7474,3acbf3a4-ac21-4b05-9684-200270c970cd,Washington Spirit,46,18,High Pass,51.009804,119.0,51.0,unknown
+49,3,NWSL,2018,7474,654d38d2-709c-4811-8597-27b247a5735f,Washington Spirit,45,50,High Pass,45.221676,106.0,44.0,unknown
+49,3,NWSL,2018,7474,ea38e411-a28b-4c1a-b0de-281e05e657ef,Washington Spirit,46,28,High Pass,45.39824,114.0,45.0,unknown
+49,3,NWSL,2018,7474,d99d5de4-71fe-4a42-a86d-87890963dcbe,Washington Spirit,55,27,High Pass,53.450912,104.0,52.0,unknown
+49,3,NWSL,2018,7474,d98bc334-0c0f-4bed-84b7-1da3509b42a3,Washington Spirit,67,18,High Pass,50.219517,109.0,49.0,unknown
+49,3,NWSL,2018,7474,e29b9123-d9db-449d-8af1-0cdd7a77e67e,Chicago Red Stars,71,28,High Pass,37.0,120.0,37.0,unknown
+49,3,NWSL,2018,7474,adf71495-8c9e-42f9-bf60-6de3be7fe872,Chicago Red Stars,72,0,High Pass,36.221542,116.0,36.0,unknown
+49,3,NWSL,2018,7474,c375ae28-bf82-49a9-8393-fcac63330ee3,Washington Spirit,80,51,High Pass,31.320919,111.0,30.0,unknown
+49,3,NWSL,2018,7474,fa868492-44d2-4604-ae91-c25bce73b1be,Washington Spirit,88,29,High Pass,22.472204,99.0,9.0,short
+49,3,NWSL,2018,7474,22389171-4ff4-496f-95c0-0a2ddc04f728,Washington Spirit,90,11,High Pass,45.705578,112.0,46.0,unknown
+49,3,NWSL,2018,7475,95bd2b3c-30ed-44ce-89dc-adefbddba313,Chicago Red Stars,6,11,High Pass,34.539833,107.0,32.0,unknown
+49,3,NWSL,2018,7475,c754426d-54bd-4a9b-8bf1-f9b5f1817ff8,Chicago Red Stars,16,3,High Pass,45.607018,108.0,44.0,unknown
+49,3,NWSL,2018,7475,5ead51e7-c2e6-42f6-aa7e-00c2c55d4789,North Carolina Courage,45,53,High Pass,48.507732,108.0,48.0,unknown
+49,3,NWSL,2018,7475,082437bf-1d5f-4dc2-aee3-e61afc52f44b,North Carolina Courage,58,9,High Pass,48.08326,106.0,46.0,unknown
+49,3,NWSL,2018,7476,9c846105-03d5-4a27-b219-efd9e46f9f19,Chicago Red Stars,3,57,High Pass,46.389652,114.0,46.0,unknown
+49,3,NWSL,2018,7476,60b2d0e3-68bc-4f72-af91-168fe9636b23,Chicago Red Stars,4,30,High Pass,48.052055,110.0,48.0,unknown
+49,3,NWSL,2018,7476,696b7fcd-d210-4011-b3de-fab4b8405069,Chicago Red Stars,11,18,High Pass,45.276924,115.0,45.0,unknown
+49,3,NWSL,2018,7476,efc964e1-72bb-4608-8488-7ec10a3bcbf9,Chicago Red Stars,16,14,High Pass,38.209946,116.0,39.0,unknown
+49,3,NWSL,2018,7476,1965fe63-7824-43df-9a6a-9f909be46a0d,Chicago Red Stars,17,36,High Pass,48.04165,118.0,48.0,unknown
+49,3,NWSL,2018,7476,a03e93d3-449a-471d-a659-81b5ad6b224c,NJ/NY Gotham FC,45,25,High Pass,45.01111,119.0,45.0,unknown
+49,3,NWSL,2018,7476,cc3c24a3-905b-4734-90b8-bba30755e860,NJ/NY Gotham FC,60,30,High Pass,32.06244,118.0,32.0,unknown
+49,3,NWSL,2018,7476,98dbf350-1479-4428-bf12-522bd2fd9e56,NJ/NY Gotham FC,85,2,High Pass,45.705578,112.0,46.0,unknown
+49,3,NWSL,2018,7477,932b22bf-4fa8-4665-a170-c64f1e696311,Portland Thorns,5,48,High Pass,37.48333,114.0,37.0,unknown
+49,3,NWSL,2018,7477,a507728b-1519-4af1-b46b-1275c7c04d6e,Portland Thorns,21,59,High Pass,41.773197,112.0,42.0,unknown
+49,3,NWSL,2018,7477,f570ffd9-1b1c-489c-8faf-acbbbb97054a,Utah Royals,26,55,High Pass,43.56604,113.0,43.0,unknown
+49,3,NWSL,2018,7477,de594ed8-422e-479b-8a7e-2a126696fa41,Utah Royals,42,47,High Pass,41.01219,119.0,42.0,unknown
+49,3,NWSL,2018,7477,e1870672-2472-459c-9775-84d6a8bc4aec,Portland Thorns,51,40,High Pass,38.832977,112.0,39.0,unknown
+49,3,NWSL,2018,7477,894920a1-350b-4193-9fae-245931738056,Utah Royals,65,21,High Pass,44.28318,115.0,44.0,unknown
+49,3,NWSL,2018,7477,bf9fcb41-fadb-40c6-8074-ea33dc7d6d3c,Utah Royals,72,44,High Pass,38.327538,115.0,39.0,unknown
+49,3,NWSL,2018,7478,0fa9b994-b06a-4676-a3a8-60781630393d,Houston Dash,11,52,High Pass,37.65634,113.0,37.0,unknown
+49,3,NWSL,2018,7478,53d6262a-7e8c-4511-aff0-66a669c3475d,Seattle Reign,20,54,High Pass,40.112343,117.0,41.0,unknown
+49,3,NWSL,2018,7478,4e6a6759-5c47-482e-8010-f925d0ffd32b,Seattle Reign,24,24,High Pass,50.08992,117.0,51.0,unknown
+49,3,NWSL,2018,7478,02e5b82b-b85a-4fe3-bc2e-9f164ad5b8a9,Seattle Reign,33,24,High Pass,79.22752,114.0,80.0,short
+49,3,NWSL,2018,7478,19e56753-8685-4fd8-a3bd-3356a0e98cf6,Seattle Reign,70,24,High Pass,37.054016,118.0,38.0,unknown
+49,3,NWSL,2018,7478,90318845-e375-4368-b95e-f1a830a0b956,Houston Dash,88,12,High Pass,59.03389,109.0,58.0,unknown
+49,3,NWSL,2018,7479,1fafe7c4-cbe9-4f07-924e-9bcaa93568a7,Washington Spirit,24,58,High Pass,48.373547,114.0,49.0,unknown
+49,3,NWSL,2018,7479,7fca5129-eb3a-4c09-b677-82c05d7ef978,Orlando Pride,27,42,High Pass,40.1995,116.0,40.0,unknown
+49,3,NWSL,2018,7479,52582527-9d09-418b-944c-09493a4a117f,Orlando Pride,34,15,High Pass,43.416588,114.0,43.0,unknown
+49,3,NWSL,2018,7479,4d524648-8de8-4916-af51-78eb274fc25b,Orlando Pride,34,53,High Pass,73.00685,119.0,74.0,short
+49,3,NWSL,2018,7479,671c2591-b51d-4685-bcdb-49bbcbfc2bfd,Orlando Pride,59,36,High Pass,40.024994,111.0,40.0,unknown
+49,3,NWSL,2018,7479,ac914f39-e68d-48d1-a3d1-aaf1ff49c3df,Orlando Pride,79,39,High Pass,36.40055,110.0,36.0,unknown
+49,3,NWSL,2018,7479,3217eb34-88ec-43e9-a44b-a7db666d5202,Orlando Pride,82,9,High Pass,46.840153,107.0,46.0,unknown
+49,3,NWSL,2018,7479,751b6789-0d31-452f-a3c7-d3f864ada73f,Washington Spirit,88,27,High Pass,46.32494,109.0,45.0,unknown
+49,3,NWSL,2018,7479,6461801a-cc6c-4738-897f-53bad5828854,Washington Spirit,93,51,High Pass,36.138622,111.0,36.0,unknown
+49,3,NWSL,2018,7480,fd2e775a-294f-4e76-9dc4-5955e290f69e,Seattle Reign,5,51,High Pass,55.081757,117.0,56.0,unknown
+49,3,NWSL,2018,7480,fa14dbb0-6665-46bb-a143-aae6803187b2,Utah Royals,22,7,Low Pass,42.154476,104.0,40.0,unknown
+49,3,NWSL,2018,7480,9c3f1c8e-3ab3-4e43-9eee-6180007b9e1f,Utah Royals,41,15,High Pass,18.35756,104.0,10.0,short
+49,3,NWSL,2018,7480,c8ba00cd-a1a3-457b-ab8e-799f7de1b51f,Seattle Reign,53,13,High Pass,54.230988,115.0,54.0,unknown
+49,3,NWSL,2018,7480,a99aa7d9-d4b0-45d6-a9e7-f844b56fcfb5,Utah Royals,58,9,High Pass,50.219517,109.0,50.0,unknown
+49,3,NWSL,2018,7480,ace3202d-62d7-48a5-9a4e-e01e6a3b2cb3,Seattle Reign,69,52,High Pass,49.819675,111.0,50.0,unknown
+49,3,NWSL,2018,7482,f6a91cdf-bd1e-47be-8270-2941e61f4f00,North Carolina Courage,1,28,High Pass,41.976185,111.0,41.0,unknown
+49,3,NWSL,2018,7482,6436d4ee-b169-407a-8708-529ddfa147d9,North Carolina Courage,35,2,Low Pass,30.594116,114.0,31.0,unknown
+49,3,NWSL,2018,7482,32a4ac88-a9fe-4967-89d5-97f2eb4f6953,Washington Spirit,47,36,High Pass,41.4367,114.0,41.0,unknown
+49,3,NWSL,2018,7482,9fdde684-12f0-41a5-bc00-c0a4c862ae40,North Carolina Courage,55,12,High Pass,44.64303,108.0,43.0,unknown
+49,3,NWSL,2018,7482,bfc6cb2e-5cbd-4ca6-ab14-66562f833139,North Carolina Courage,56,37,High Pass,38.327538,115.0,39.0,unknown
+49,3,NWSL,2018,7482,cfec7085-49fa-49af-b283-bdf7488f38d4,Washington Spirit,82,58,Low Pass,31.016125,109.0,29.0,unknown
+49,3,NWSL,2018,7483,cafafb87-04fa-4848-8213-fe4756b8494b,Utah Royals,6,1,High Pass,42.190044,116.0,42.0,unknown
+49,3,NWSL,2018,7483,17b43363-a1c6-43c7-9794-521bffa2d16e,Orlando Pride,28,4,High Pass,47.518417,113.0,48.0,unknown
+49,3,NWSL,2018,7483,0757a8dd-d285-4823-8fbc-01eac3a6fbe0,Orlando Pride,43,56,High Pass,47.518417,113.0,48.0,unknown
+49,3,NWSL,2018,7483,8cae9e7b-6b1d-4a5d-876e-d8c721196fb7,Orlando Pride,65,4,High Pass,44.911022,111.0,44.0,unknown
+49,3,NWSL,2018,7483,cd6f1757-76a9-4c70-a549-7b1ac8b77228,Orlando Pride,77,50,High Pass,39.319206,115.0,40.0,unknown
+49,3,NWSL,2018,7484,ce618cbc-a570-430f-82f5-843a35c75b69,North Carolina Courage,4,58,High Pass,43.737854,112.0,43.0,unknown
+49,3,NWSL,2018,7484,c78fb7ee-77f2-41ae-9db0-0eca46c92b43,North Carolina Courage,14,4,High Pass,31.016125,119.0,32.0,unknown
+49,3,NWSL,2018,7484,4b9c7e34-5659-43b4-8a6d-1c1bb8fec408,North Carolina Courage,14,22,High Pass,40.311287,115.0,41.0,unknown
+49,3,NWSL,2018,7484,19cc3d0d-9244-4d78-bde9-50e0bb02c7d9,NJ/NY Gotham FC,25,8,High Pass,49.24429,109.0,49.0,unknown
+49,3,NWSL,2018,7484,d315f9d5-49d0-47a7-a3ef-325a2c428860,North Carolina Courage,37,20,High Pass,50.447994,108.0,49.0,unknown
+49,3,NWSL,2018,7484,c0e52fd2-1118-4331-9b13-a78086ceeb6c,North Carolina Courage,39,56,High Pass,44.14748,110.0,43.0,unknown
+49,3,NWSL,2018,7484,3fdefd69-56f8-4580-beb1-e136907f5a10,North Carolina Courage,43,24,High Pass,57.271286,108.0,56.0,unknown
+49,3,NWSL,2018,7484,591f38c3-f1e7-4b5c-9726-cde1e3aa9550,North Carolina Courage,48,38,High Pass,42.296574,115.0,43.0,unknown
+49,3,NWSL,2018,7484,80eaa486-c7bb-4fbb-964f-90dbd96b761d,North Carolina Courage,49,5,High Pass,40.311287,115.0,40.0,unknown
+49,3,NWSL,2018,7485,a0ccac10-fbe2-4ab4-aa87-8ef5d220fd4b,Seattle Reign,33,53,High Pass,36.67424,113.0,36.0,unknown
+49,3,NWSL,2018,7485,c73d318f-7553-4bc2-b67a-4f48ce955a46,Chicago Red Stars,60,28,High Pass,47.296936,109.0,47.0,unknown
+49,3,NWSL,2018,7485,f910e3d3-e486-40a2-81b0-3a6fdf0ca829,Chicago Red Stars,67,9,High Pass,42.755116,112.0,43.0,unknown
+49,3,NWSL,2018,7485,025980c4-8a93-4eef-a1bf-495370ba2fa4,Seattle Reign,78,32,High Pass,30.083218,112.0,29.0,unknown
+49,3,NWSL,2018,7485,b1107081-a637-4dac-90b3-e7d69f61ca9f,Seattle Reign,93,53,High Pass,51.41984,108.0,50.0,unknown
+49,3,NWSL,2018,7486,4621773d-83f2-4a16-b101-0a441deb925f,Houston Dash,24,19,Low Pass,35.014282,119.0,36.0,unknown
+49,3,NWSL,2018,7486,9d306124-e697-4ab5-8bd9-4fa764e8104d,Houston Dash,43,26,High Pass,49.819675,111.0,50.0,unknown
+49,3,NWSL,2018,7486,61804c1c-a735-4c2f-a9e9-2d54e318f521,Houston Dash,46,23,High Pass,44.14748,110.0,43.0,unknown
+49,3,NWSL,2018,7486,5b6f39e6-d43d-48be-a385-715315509d47,Houston Dash,55,23,Low Pass,42.201897,95.0,34.0,short
+49,3,NWSL,2018,7486,22fa6553-20da-44eb-81b0-2e33d396b62f,Portland Thorns,67,2,High Pass,35.014282,119.0,36.0,unknown
+49,3,NWSL,2018,7486,15df1562-13e1-43c7-9f4c-d75b99ebb2a4,Portland Thorns,68,45,High Pass,30.149628,117.0,31.0,unknown
+49,3,NWSL,2018,7487,d38cf412-c0cc-4150-9494-afed7e7b4cc2,North Carolina Courage,4,59,High Pass,44.72136,112.0,44.0,unknown
+49,3,NWSL,2018,7487,2df3ea8d-573e-4b5a-88c3-b5284b372d65,North Carolina Courage,13,9,High Pass,58.0517,109.0,58.0,unknown
+49,3,NWSL,2018,7487,ffe06470-4766-4e22-ab19-e6c608e9e068,North Carolina Courage,20,32,High Pass,45.88028,107.0,45.0,unknown
+49,3,NWSL,2018,7487,b5524e15-924b-416f-8f0c-bb23256d3e91,North Carolina Courage,22,6,High Pass,41.59327,113.0,41.0,unknown
+49,3,NWSL,2018,7487,8abb4df4-6c80-4170-a16d-b848b51c8a6e,Utah Royals,30,9,High Pass,40.60788,113.0,41.0,unknown
+49,3,NWSL,2018,7487,70159eab-da78-4590-93c9-9c27a27e8356,North Carolina Courage,41,51,High Pass,38.327538,115.0,38.0,unknown
+49,3,NWSL,2018,7487,ce2cc63c-8d93-439b-af6b-22676f38b9ca,North Carolina Courage,52,29,High Pass,45.122055,110.0,45.0,unknown
+49,3,NWSL,2018,7487,1dde0b85-b6c6-4f89-972f-69970fb00f99,Utah Royals,54,24,High Pass,34.713108,113.0,35.0,unknown
+49,3,NWSL,2018,7487,d2d5e2c0-aad0-4ec3-91a7-d3cd15ae4c86,Utah Royals,60,7,High Pass,40.16217,107.0,38.0,unknown
+49,3,NWSL,2018,7487,2e1f83f5-f2f4-40d4-9e57-b84481f8396a,Utah Royals,73,37,High Pass,38.63936,113.0,38.0,unknown
+49,3,NWSL,2018,7487,5d7cbccc-515f-43ff-b9cb-e39ea98d7181,Utah Royals,80,56,High Pass,35.735138,109.0,34.0,unknown
+49,3,NWSL,2018,7487,9f01a8e4-f8e6-4970-a1a1-49146d8c45e4,North Carolina Courage,87,52,High Pass,32.984844,112.0,32.0,unknown
+49,3,NWSL,2018,7487,7978bed0-568b-4a9a-b5b5-019368495362,North Carolina Courage,88,51,High Pass,45.891174,111.0,45.0,unknown
+49,3,NWSL,2018,7490,adf95d16-d0ba-4d66-bc62-6cc2c85e843f,Portland Thorns,9,2,High Pass,38.327538,115.0,39.0,unknown
+49,3,NWSL,2018,7490,c99c0549-ad7f-43b2-8e74-8a1ca6977e5a,Portland Thorns,24,42,High Pass,38.209946,116.0,38.0,unknown
+49,3,NWSL,2018,7490,70f8e095-5f91-414d-b2a4-5b9d47da50b1,Portland Thorns,45,57,High Pass,39.812057,112.0,40.0,unknown
+49,3,NWSL,2018,7490,d39597e2-5e4b-4e16-a705-539bdb098002,Portland Thorns,71,11,High Pass,47.07441,110.0,47.0,unknown
+49,3,NWSL,2018,7490,e5b3db4f-0f01-4b76-8232-04526b85f06b,NJ/NY Gotham FC,92,27,High Pass,51.0,120.0,52.0,unknown
+49,3,NWSL,2018,7490,adb0b4fa-21e9-4944-9fd1-ce4a0d184677,NJ/NY Gotham FC,92,51,High Pass,32.75668,113.0,32.0,unknown
+49,3,NWSL,2018,7490,40a90eb7-d93e-445a-bde0-b3d432925248,NJ/NY Gotham FC,93,53,High Pass,36.0,120.0,36.0,unknown
+49,3,NWSL,2018,7490,6c1c5425-ef66-4166-881f-8f73a69bd7db,NJ/NY Gotham FC,94,5,High Pass,35.69314,113.0,36.0,unknown
+49,3,NWSL,2018,7492,5bb0ee89-4129-45a5-893c-af742bea26e9,Orlando Pride,11,1,High Pass,41.01219,119.0,41.0,unknown
+49,3,NWSL,2018,7492,505a0baf-26ca-40b4-9d92-cfe9abbefedd,Orlando Pride,23,43,Low Pass,47.67599,112.0,48.0,unknown
+49,3,NWSL,2018,7492,317afaf7-7c5a-43ad-a6dd-97523f31d85d,Orlando Pride,62,40,Low Pass,34.36568,115.0,34.0,unknown
+49,3,NWSL,2018,7492,4b153677-2e0f-4c80-a767-24baabf7545a,Orlando Pride,66,36,Low Pass,32.38827,115.0,33.0,unknown
+49,3,NWSL,2018,7492,b5c1a76b-4f3b-4c98-9ecf-189e6b8f1261,NJ/NY Gotham FC,68,50,High Pass,38.27532,107.0,36.0,unknown
+49,3,NWSL,2018,7492,4758a6a3-5f4c-4b30-8d25-146ecabfe774,Orlando Pride,69,51,High Pass,39.20459,116.0,40.0,unknown
+49,3,NWSL,2018,7492,9d6821b7-0c7b-49f1-aad8-2f5850269915,Orlando Pride,70,11,High Pass,45.276924,115.0,46.0,unknown
+49,3,NWSL,2018,7492,91ca4215-f011-435b-ba8b-1a776a16d85d,Orlando Pride,78,41,High Pass,38.209946,116.0,39.0,unknown
+49,3,NWSL,2018,7492,f164de49-f16d-49d5-810d-00583d40ac12,Orlando Pride,82,25,High Pass,33.24154,116.0,34.0,unknown
+49,3,NWSL,2018,7492,fe9e7205-e843-402b-9242-68a9248e44cb,Orlando Pride,84,9,High Pass,39.115215,117.0,39.0,unknown
+49,3,NWSL,2018,7492,94360a21-bdd5-4ef1-bbba-c366819921b2,Orlando Pride,94,39,Low Pass,33.13608,117.0,33.0,unknown
+49,3,NWSL,2018,7492,a382a398-076f-4cc7-bdc0-d10d7728ef19,Orlando Pride,95,8,High Pass,39.051247,118.0,39.0,unknown
+49,3,NWSL,2018,7492,b70f120f-0b43-46fd-98d9-173e59d02f73,Orlando Pride,96,51,Low Pass,34.132095,117.0,34.0,unknown
+49,3,NWSL,2018,7493,3e8ffd03-4ba3-4de1-a888-96e3456f3ddf,Seattle Reign,6,32,High Pass,33.0,120.0,34.0,unknown
+49,3,NWSL,2018,7493,120ff0b4-5b21-42d0-bcee-84d3996abc07,Seattle Reign,22,20,High Pass,55.0,120.0,56.0,unknown
+49,3,NWSL,2018,7493,e432245c-2450-40b5-b126-069751835556,Seattle Reign,24,6,High Pass,30.265491,116.0,30.0,unknown
+49,3,NWSL,2018,7493,54ac77f2-c359-4cc3-a820-41607cd826fd,Seattle Reign,25,24,High Pass,36.221542,116.0,37.0,unknown
+49,3,NWSL,2018,7493,2fb7f8fc-c96d-4aba-a2fa-056e0132dc40,Washington Spirit,42,43,High Pass,38.209946,116.0,39.0,unknown
+49,3,NWSL,2018,7493,7d61e0e1-7425-41f8-9009-2d60f868da55,Washington Spirit,48,22,High Pass,45.099888,117.0,45.0,unknown
+49,3,NWSL,2018,7493,108f92cd-a5b3-4efd-9c0d-5c23a8e3d2af,Seattle Reign,64,35,High Pass,44.911022,111.0,45.0,unknown
+49,3,NWSL,2018,7493,ee893e51-4c1f-4273-89e9-e852dbec7fa8,Seattle Reign,69,48,High Pass,40.012497,119.0,41.0,unknown
+49,3,NWSL,2018,7493,cf33356a-2dfe-43bc-a9a2-dce4b57a1cac,Washington Spirit,86,40,High Pass,32.24903,116.0,32.0,unknown
+49,3,NWSL,2018,7494,5e695e0d-5309-4689-be08-012c4c6a99cb,Houston Dash,0,42,High Pass,47.296936,109.0,46.0,unknown
+49,3,NWSL,2018,7494,8e7c8209-622e-449c-abbb-1cc180264e8c,Houston Dash,2,40,High Pass,41.01219,119.0,42.0,unknown
+49,3,NWSL,2018,7494,095b8423-876b-4f2b-b2ae-cbda36a1ac55,Utah Royals,54,15,High Pass,34.0,120.0,35.0,unknown
+49,3,NWSL,2018,7494,314efd21-957e-422d-8d63-c2857b13b46a,Houston Dash,63,44,High Pass,44.553337,113.0,44.0,unknown
+49,3,NWSL,2018,7494,14bd7b3e-c7d6-4a2e-9ea8-4c589f79d365,Houston Dash,81,21,High Pass,47.801674,107.0,46.0,unknown
+49,3,NWSL,2018,7496,197e3594-089b-4923-a1da-477aa1e45b85,Washington Spirit,11,37,High Pass,32.24903,116.0,33.0,unknown
+49,3,NWSL,2018,7496,ba375808-fa85-4c2c-8315-87445bbb25a9,Utah Royals,54,49,High Pass,37.215588,116.0,37.0,unknown
+49,3,NWSL,2018,7496,d790c772-fe2e-4790-98ba-09229aa07eaf,Utah Royals,56,37,High Pass,44.28318,115.0,45.0,unknown
+49,3,NWSL,2018,7496,02c8c8a4-4ee8-4496-bd22-52b001fe6270,Utah Royals,80,25,High Pass,43.737854,112.0,44.0,unknown
+49,3,NWSL,2018,7496,9b0bfd6b-36d5-4032-9b01-9675d180c4b5,Utah Royals,81,40,High Pass,41.976185,111.0,41.0,unknown
+49,3,NWSL,2018,7497,7a018f68-3988-48f4-b6a7-be9590a57380,Chicago Red Stars,9,45,High Pass,42.0119,119.0,43.0,unknown
+49,3,NWSL,2018,7497,61d80355-424c-47c0-bca7-bcf74cbc2876,North Carolina Courage,13,14,High Pass,47.010635,119.0,48.0,unknown
+49,3,NWSL,2018,7497,bc30bf82-2b71-4e9a-b421-0ab2b57d98e5,North Carolina Courage,18,20,High Pass,49.0306,110.0,48.0,unknown
+49,3,NWSL,2018,7497,f9fabe04-dff0-4e73-a81f-9441fbbd33b2,North Carolina Courage,50,23,High Pass,50.635956,112.0,50.0,unknown
+49,3,NWSL,2018,7497,51804b12-1126-4655-9b3f-904aa79590a5,Chicago Red Stars,55,16,High Pass,42.107006,117.0,43.0,unknown
+49,3,NWSL,2018,7497,4d22e821-842c-4734-b680-b04c3478ed66,Chicago Red Stars,63,9,High Pass,40.60788,113.0,40.0,unknown
+49,3,NWSL,2018,7500,30cbabac-b3bd-4cfa-acad-2074d93e8c13,Orlando Pride,0,44,High Pass,35.35534,115.0,36.0,unknown
+49,3,NWSL,2018,7500,5db29fab-2e84-4fd4-aac1-5f1a26e46aa1,Orlando Pride,1,4,High Pass,42.107006,117.0,43.0,unknown
+49,3,NWSL,2018,7500,c8f11d33-09d1-4120-9de1-2b5ee9746866,Orlando Pride,2,20,High Pass,39.115215,117.0,40.0,unknown
+49,3,NWSL,2018,7500,958f3e02-aba6-4499-bfae-1d7de512e3b2,Orlando Pride,6,21,High Pass,34.928497,112.0,35.0,unknown
+49,3,NWSL,2018,7500,6504df70-6306-486a-876d-981149f2a467,Portland Thorns,25,33,High Pass,41.59327,113.0,41.0,unknown
+49,3,NWSL,2018,7500,b8fdb130-661a-486c-840a-29fd29d32ae1,Portland Thorns,37,30,High Pass,43.68066,108.0,43.0,unknown
+49,3,NWSL,2018,7500,ba3b5df5-7b27-4b91-ae58-58c9e2c9eaf7,Portland Thorns,39,30,High Pass,83.48653,93.0,80.0,short
+49,3,NWSL,2018,7500,e72b6762-1664-443d-8834-2ecb9dc178b0,Orlando Pride,54,2,High Pass,45.01111,119.0,46.0,unknown
+49,3,NWSL,2018,7500,8192ff97-ef90-4f1c-af04-20491dcc3754,Orlando Pride,62,1,High Pass,34.36568,115.0,34.0,unknown
+49,3,NWSL,2018,7500,056c42cc-6be1-4051-8775-c39842fa11d7,Portland Thorns,68,28,High Pass,31.575306,114.0,32.0,unknown
+49,3,NWSL,2018,7500,92dddd10-2650-49ec-8820-b2312ba30b67,Portland Thorns,69,36,High Pass,37.64306,109.0,37.0,unknown
+49,3,NWSL,2018,7500,30b3aab2-dd74-435f-abc3-6ef502aa876e,Portland Thorns,70,45,High Pass,42.201897,110.0,41.0,unknown
+49,3,NWSL,2018,7500,8c194e76-402e-4e8b-93f9-8bc4750d699f,Portland Thorns,78,35,High Pass,39.812057,112.0,39.0,unknown
+49,3,NWSL,2018,7500,293366eb-45d3-4a95-ad3e-c63e9ec6f8d8,Orlando Pride,89,12,High Pass,37.0,120.0,37.0,unknown
+49,3,NWSL,2018,7519,42e0168b-569d-4f0e-bcb7-8ffc4b6fe2d5,North Carolina Courage,7,50,High Pass,45.276924,115.0,47.0,unknown
+49,3,NWSL,2018,7519,2f19361a-5a0a-4541-9258-b2bb78581496,North Carolina Courage,25,35,High Pass,45.099888,117.0,46.0,unknown
+49,3,NWSL,2018,7519,2915821c-26ee-47fa-9177-21dac385b258,North Carolina Courage,28,55,High Pass,40.4475,113.0,40.0,unknown
+49,3,NWSL,2018,7519,3494deb2-f310-4387-b993-624e29bdd8f4,North Carolina Courage,60,37,High Pass,45.39824,114.0,46.0,unknown
+49,3,NWSL,2018,7519,f8b32502-b3cd-49e9-a753-abbe3ac01a7d,North Carolina Courage,63,35,High Pass,49.0306,110.0,48.0,unknown
+49,3,NWSL,2018,7519,5967ba32-0f49-498d-ac59-25b08a3ffb18,Portland Thorns,69,39,High Pass,36.124783,117.0,37.0,unknown
+49,3,NWSL,2018,7520,13580638-391f-4f19-95b7-1216d0d86282,Chicago Red Stars,1,26,High Pass,42.755116,112.0,42.0,unknown
+49,3,NWSL,2018,7520,9f14531b-a285-4eb9-880b-5148f47a96c6,Chicago Red Stars,15,54,High Pass,42.190044,116.0,43.0,unknown
+49,3,NWSL,2018,7520,75641ab5-d7a0-4e8d-bfcb-25915dc2ab32,Washington Spirit,65,16,High Pass,65.795135,93.0,61.0,short
+49,3,NWSL,2018,7520,a9c19cca-4f95-4e70-9298-1a44d852c3d4,Chicago Red Stars,72,26,High Pass,42.579338,113.0,43.0,unknown
+49,3,NWSL,2018,7520,654035cc-6595-40cd-891f-c13a7c4cd338,Washington Spirit,87,29,High Pass,43.011627,107.0,42.0,unknown
+49,3,NWSL,2018,7521,10a3eaf5-1992-4b9c-ac5f-8b0c5dc7ba13,NJ/NY Gotham FC,3,41,High Pass,25.079872,117.0,28.0,unknown
+49,3,NWSL,2018,7521,0fccd71c-b7ea-4ccc-a4da-04fe6e86a961,Utah Royals,10,51,High Pass,36.05551,118.0,37.0,unknown
+49,3,NWSL,2018,7521,f4ca9aa8-b9bf-4aa8-86e8-9fc99e447c40,NJ/NY Gotham FC,24,6,High Pass,38.052597,117.0,40.0,unknown
+49,3,NWSL,2018,7521,585f8b88-a6e1-4abe-812e-cb1d10ae4210,Utah Royals,39,29,High Pass,38.209946,116.0,39.0,unknown
+49,3,NWSL,2018,7521,267c9805-6047-4d17-b7c0-c87201a48851,Utah Royals,40,15,High Pass,43.174065,110.0,43.0,unknown
+49,3,NWSL,2018,7521,2efcf892-049d-493a-b010-53d7ee206da3,NJ/NY Gotham FC,42,18,High Pass,45.099888,116.0,45.0,unknown
+49,3,NWSL,2018,7521,1ce3e55a-73b0-4b0a-ac14-c9828cf6bbcf,NJ/NY Gotham FC,58,48,High Pass,48.83646,110.0,50.0,unknown
+49,3,NWSL,2018,7521,0e638d63-46a7-43c2-a3fa-0b7e4cf14413,NJ/NY Gotham FC,63,22,High Pass,42.296574,114.0,44.0,unknown
+49,3,NWSL,2018,7521,7a632fb0-adfd-43c5-b54b-3c1c7f81bd1a,NJ/NY Gotham FC,64,6,High Pass,43.737854,110.0,44.0,unknown
+49,3,NWSL,2018,7521,775e664d-0959-40ae-81fc-f2e61550c41c,Utah Royals,68,56,High Pass,37.215588,115.0,37.0,unknown
+49,3,NWSL,2018,7521,e00e1f6e-4dc3-4c89-aa80-81e6ca1a7156,NJ/NY Gotham FC,83,34,High Pass,46.572525,107.0,47.0,unknown
+49,3,NWSL,2018,7522,a7422af4-2d93-4faa-aaac-4b3d75476ddb,Houston Dash,5,36,High Pass,79.9062,108.0,80.0,short
+49,3,NWSL,2018,7522,7fff24c3-f705-411f-9d8a-68f188ab0a67,Houston Dash,30,43,High Pass,37.336308,115.0,37.0,unknown
+49,3,NWSL,2018,7522,fe5c0655-144d-4172-ab21-a2422d2798d6,North Carolina Courage,80,44,High Pass,42.059483,107.0,41.0,unknown
+49,3,NWSL,2018,7522,f67a97ef-1d7f-4b67-874a-6a64be993ea3,Houston Dash,86,30,High Pass,32.75668,113.0,32.0,unknown
+49,3,NWSL,2018,7523,d0a63169-086e-4fd5-89a8-b7807629c3fa,Seattle Reign,18,28,High Pass,32.24903,116.0,33.0,unknown
+49,3,NWSL,2018,7523,9585023a-1e6a-4d7e-aaa9-cfa6e5550423,Orlando Pride,50,15,High Pass,47.169907,115.0,47.0,unknown
+49,3,NWSL,2018,7523,660abfa4-b4bd-4e30-afba-9815178d83f1,Seattle Reign,51,20,High Pass,42.107006,116.0,43.0,unknown
+49,3,NWSL,2018,7524,b59bad4a-6c12-4ee9-8050-46623b98603f,Houston Dash,33,36,High Pass,40.60788,113.0,40.0,unknown
+49,3,NWSL,2018,7524,ed5e0e15-0ce6-44b9-a326-411d2037a6bb,Houston Dash,39,8,High Pass,45.705578,112.0,45.0,unknown
+49,3,NWSL,2018,7524,5559ccef-c5c2-4159-a518-cb725d3a3e5f,Orlando Pride,45,57,High Pass,47.67599,112.0,48.0,unknown
+49,3,NWSL,2018,7524,a3a0db77-8851-4002-820a-d5e1cc306034,Orlando Pride,47,0,High Pass,33.13608,117.0,34.0,unknown
+49,3,NWSL,2018,7524,c8157943-1a4d-4ef9-a3c6-9cb497c8d0fe,Orlando Pride,51,10,Low Pass,38.63936,113.0,39.0,unknown
+49,3,NWSL,2018,7524,86e5edf9-8817-4cc0-890f-3518941758ba,Orlando Pride,53,33,High Pass,35.014282,119.0,35.0,unknown
+49,3,NWSL,2018,7524,c5bf6479-6c22-4016-904a-0ac73fa704fd,Orlando Pride,53,56,High Pass,31.06445,118.0,31.0,unknown
+49,3,NWSL,2018,7524,70631acf-aaa0-4679-a38a-e7c1205c9cad,Houston Dash,66,21,High Pass,41.4367,114.0,42.0,unknown
+49,3,NWSL,2018,7524,075287d6-5c14-4d46-b378-6e4bd46ab4e2,Orlando Pride,73,53,High Pass,43.289722,115.0,44.0,unknown
+49,3,NWSL,2018,7524,af73e6fc-32fc-48e8-a900-e8d4c3782c44,Orlando Pride,75,47,High Pass,42.190044,116.0,43.0,unknown
+49,3,NWSL,2018,7524,9678cbc0-ccc2-4ab1-8f00-1b1a086d7fd0,Orlando Pride,88,33,High Pass,37.0,120.0,37.0,unknown
+49,3,NWSL,2018,7524,29da5c7e-0c5a-4f9b-94b1-eff70928b1fa,Orlando Pride,88,52,High Pass,31.144823,117.0,31.0,unknown

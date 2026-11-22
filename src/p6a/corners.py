@@ -39,6 +39,8 @@ DEAD_BALL_OUTCOMES = {"Out", "Pass Offside", "Unknown", "Injury Clearance"}
 
 TECHNIQUE_MAP = {"Inswinging": "in_swinging", "Outswinging": "out_swinging", "Straight": "straight"}
 
+LOOKAHEAD_EVENTS = 400
+
 OUTCOME_RULES = [f"{w}s" for w in sorted((PRIMARY_WINDOW_S, *SENSITIVITY_WINDOWS_S))] + ["poss"]
 
 
@@ -103,66 +105,93 @@ def end_zone(pass_length, end_xy) -> str:
 
 
 # ---------------------------------------------------------------- per-match work
-def _first_contact(after: pd.DataFrame, attacking_team: str, pass_outcome, flip: bool) -> dict:
+# The per-corner logic works on plain NumPy arrays of one match: filtering a
+# pandas DataFrame once per corner was ~10x slower on the full corpus.
+
+def _col(ev: pd.DataFrame, name: str) -> np.ndarray:
+    """Column as an object array (None for missing); all None if the column is absent."""
+    if name not in ev:
+        return np.full(len(ev), None, dtype=object)
+    return ev[name].astype(object).where(ev[name].notna(), None).to_numpy()
+
+
+def _first_contact(a: dict, pos: np.ndarray, attacking_team: int, pass_outcome, flip: bool, t0: float) -> dict:
     empty = {"fc_type": None, "fc_team": None, "fc_won": None, "fc_x": np.nan, "fc_y": np.nan, "fc_delay_s": np.nan}
     if not _missing(pass_outcome) and pass_outcome in DEAD_BALL_OUTCOMES:
         return {**empty, "fc_type": "out_of_play"}
-    for ev in after.itertuples(index=False):
-        if ev.type not in ON_BALL_TYPES:
+    for j in pos:
+        etype = a["type"][j]
+        if etype not in ON_BALL_TYPES:
             continue
-        if ev.type == "Ball Receipt*" and not _missing(getattr(ev, "ball_receipt_outcome", None)):
+        if etype == "Ball Receipt*" and a["ball_receipt_outcome"][j] is not None:
             continue                              # failed receipt: someone else touched it
-        if ev.type == "Duel" and getattr(ev, "duel_type", None) == "Aerial Lost":
+        if etype == "Duel" and a["duel_type"][j] == "Aerial Lost":
             continue                              # the loser of an aerial duel did not win contact
-        attacking = ev.team == attacking_team
-        loc = coords.normalise_event_location(ev.location, attacking, flip)
+        attacking = a["team_id"][j] == attacking_team
+        loc = coords.normalise_event_location(a["location"][j], attacking, flip)
         return {
-            "fc_type": ev.type,
+            "fc_type": etype,
             "fc_team": "attacking" if attacking else "defending",
             "fc_won": attacking,
             "fc_x": loc[0] if loc else np.nan,
             "fc_y": loc[1] if loc else np.nan,
-            "fc_delay_s": ev.t_s - after.t0_s.iloc[0],
+            "fc_delay_s": a["t_s"][j] - t0,
         }
     return empty
 
 
-def _outcomes(chain: pd.DataFrame, attacking_team: str, suffix: str) -> dict:
-    by_att = chain[chain["team"] == attacking_team]
-    shots = by_att[by_att["type"] == "Shot"]
-    goal = (shots.get("shot_outcome", pd.Series(dtype=object)) == "Goal").any() or (by_att["type"] == "Own Goal For").any()
+def _outcomes(a: dict, chain: np.ndarray, attacking_team: int, suffix: str) -> dict:
+    att = chain[a["team_id"][chain] == attacking_team]
+    types = a["type"][att]
+    shots = att[types == "Shot"]
+    goal = bool((a["shot_outcome"][shots] == "Goal").any() or (types == "Own Goal For").any())
+    xg = a["xg"][shots]
     return {
         f"n_shots_{suffix}": len(shots),
         f"shot_{suffix}": len(shots) > 0,
-        f"xg_{suffix}": float(shots["shot_statsbomb_xg"].fillna(0).sum()) if len(shots) else 0.0,
-        f"goal_{suffix}": bool(goal),
+        f"xg_{suffix}": float(np.nansum(xg)) if len(shots) else 0.0,
+        f"goal_{suffix}": goal,
     }
 
 
-def _window_chain(after: pd.DataFrame, attacking_team: str, seconds: float) -> pd.DataFrame:
+def _window_chain(a: dict, pos: np.ndarray, attacking_team: int, seconds: float, t0: float) -> np.ndarray:
     """Events within ``seconds`` of the kick, stopped when the defending team gains possession."""
-    within = after[after["t_s"] - after["t0_s"] <= seconds]
-    lost = within["possession_team"] != attacking_team
-    if lost.any():
-        within = within.loc[: lost.idxmax()].iloc[:-1]   # stop before the first defending possession
-    return within
+    within = pos[a["t_s"][pos] - t0 <= seconds]
+    lost = np.flatnonzero(a["possession_team_id"][within] != attacking_team)
+    return within[: lost[0]] if len(lost) else within    # stop before the first defending possession
 
 
-def corners_for_match(ev: pd.DataFrame, match_row: pd.Series) -> list[dict]:
+def corners_for_match(ev: pd.DataFrame, match_row: dict) -> list[dict]:
     ev = ev.sort_values("index").reset_index(drop=True)
-    ev["t_s"] = ev["timestamp"].map(timestamp_to_seconds)
+    a = {name: _col(ev, name) for name in
+         ["type", "location", "ball_receipt_outcome", "duel_type", "shot_outcome"]}
+    # Teams are compared by id: StatsBomb sometimes spells one team two ways
+    # (e.g. "Aston Villa" and "Aston Villa W", both id 2647).
+    a["team_id"] = ev["team_id"].to_numpy()
+    a["possession_team_id"] = ev["possession_team_id"].to_numpy()
+    a["t_s"] = ev["timestamp"].map(timestamp_to_seconds).to_numpy(dtype=float)
+    a["period"] = ev["period"].to_numpy()
+    a["possession"] = ev["possession"].to_numpy()
+    a["xg"] = pd.to_numeric(ev["shot_statsbomb_xg"], errors="coerce").to_numpy(dtype=float) \
+        if "shot_statsbomb_xg" in ev else np.full(len(ev), np.nan)
+
     is_corner = (ev["type"] == "Pass") & (ev.get("pass_type") == "Corner")
     rows = []
-    for i in ev.index[is_corner]:
-        c = ev.loc[i]
-        team = c["team"]
+    for i in np.flatnonzero(is_corner.to_numpy()):
+        c = ev.iloc[i]
+        team_id = int(c["team_id"])
+        t0 = a["t_s"][i]
         flip = coords.corner_needs_flip(c["location"])
         start = coords.flip_y(c["location"], flip)
         end = coords.flip_y(c.get("pass_end_location"), flip)
-        home = team == match_row["home_team"]
+        home = team_id == int(match_row["home_team_id"])
+        if not home and team_id != int(match_row["away_team_id"]):
+            raise ValueError(f"match {c['match_id']}: corner team id {team_id} is neither home nor away")
 
-        after = ev[(ev.index > i) & (ev["period"] == c["period"])].copy()
-        after["t0_s"] = c["t_s"]
+        # Positions of the next events in the same period. 400 events (minutes of play) is far
+        # more than any 15 s window or corner possession needs.
+        pos = np.arange(i + 1, min(i + 1 + LOOKAHEAD_EVENTS, len(ev)))
+        pos = pos[a["period"][pos] == a["period"][i]]
 
         row = {
             "competition_id": match_row["competition_id"],
@@ -176,9 +205,12 @@ def corners_for_match(ev: pd.DataFrame, match_row: pd.Series) -> list[dict]:
             "period": c["period"],
             "minute": c["minute"],
             "second": c["second"],
-            "kick_time_s": c["t_s"],
-            "team": team,
+            "kick_time_s": t0,
+            # canonical names from the match list, so a team has one name per season
+            "team": match_row["home_team"] if home else match_row["away_team"],
+            "team_id": team_id,
             "opponent": match_row["away_team"] if home else match_row["home_team"],
+            "opponent_id": int(match_row["away_team_id"] if home else match_row["home_team_id"]),
             "is_home": home,
             "player": c.get("player"),
             "flipped": flip,
@@ -193,22 +225,22 @@ def corners_for_match(ev: pd.DataFrame, match_row: pd.Series) -> list[dict]:
         }
         row["delivery_category"] = delivery_category(row["pass_length"], end, row["technique_raw"], row["pass_height"])
         row["end_zone"] = end_zone(row["pass_length"], end)
-        row.update(_first_contact(after, team, row["pass_outcome"], flip))
+        row.update(_first_contact(a, pos, team_id, row["pass_outcome"], flip, t0))
 
         for rule in OUTCOME_RULES:
             if rule == "poss":
-                chain = after[after["possession"] == c["possession"]]
+                chain = pos[a["possession"][pos] == c["possession"]]
             else:
-                chain = _window_chain(after, team, float(rule[:-1]))
-            row.update(_outcomes(chain, team, rule))
+                chain = _window_chain(a, pos, team_id, float(rule[:-1]), t0)
+            row.update(_outcomes(a, chain, team_id, rule))
         rows.append(row)
     return rows
 
 
 # Columns the corner builder reads (keeps memory low on full league seasons).
 EVENT_COLUMNS = [
-    "id", "index", "period", "timestamp", "minute", "second", "type", "team",
-    "player", "possession", "possession_team", "location", "pass_type",
+    "id", "index", "period", "timestamp", "minute", "second", "type", "team", "team_id",
+    "player", "possession", "possession_team", "possession_team_id", "location", "pass_type",
     "pass_end_location", "pass_length", "pass_height", "pass_body_part",
     "pass_technique", "pass_outcome", "pass_recipient", "ball_receipt_outcome",
     "duel_type", "shot_outcome", "shot_statsbomb_xg",

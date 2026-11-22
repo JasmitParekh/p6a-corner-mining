@@ -51,13 +51,24 @@ python scripts/download_all.py --scope used
 The full corpus is about **2.4 GB** on disk (1.9 GB events, 0.4 GB 360 frames) and took about
 25 minutes to download. Both scripts can be stopped and started again: matches already on disk are skipped.
 
+Then build the corner table and the audit (Step 3), about 5 minutes together:
+
+```bash
+python scripts/build_corner_table.py     # -> data/processed/corners_full.parquet (38,799 corners)
+python scripts/build_audit.py            # -> outputs/audit/*.csv and outputs/audit/AUDIT.md
+```
+
+`outputs/audit/AUDIT.md` is the one-page summary of the data (what EC1 reports).
+
 Known gaps in the StatsBomb data (recorded in the manifest, not errors in our code):
 
 * **African Cup of Nations 2023** is labelled as a 360 competition, but StatsBomb has a 360 file for
   only 1 of its 52 matches (`frames_missing` = 51).
 * **UEFA Women's Euro 2022, match 3845506**: the 360 file is corrupted at the source (a block of
   null bytes inside the JSON). It is marked `.corrupt` and skipped (`frames_corrupt` = 1).
-* Even in matches with a 360 file, not every corner has a frame (Euro 2024: 288 of 508 corners).
+* Even in matches with a 360 file, not every corner has a frame: 2,468 of 4,477 corners (55%) in the 360 competitions.
+* **Swing label (in/out/straight) not recorded** in 11 older competition-seasons, e.g. FIFA World Cup 2018 and FA WSL 2018/19.
+* **Team names vary between files** (e.g. "Aston Villa" / "Aston Villa W"); the pipeline matches teams by id.
 `download_all.py` finishes by writing `data/raw/manifest.csv`, which lists every competition-season,
 its group (`full_league`, `single_club` or `tournament`, worked out from the match list),
 whether it has 360 data, and how many files are on disk.
@@ -77,6 +88,7 @@ src/p6a/           shared code
   coords.py        THE coordinate flip, shared by the event pipeline and the 360 work
   download.py      download and load StatsBomb open data
   catalog.py       competition-season groups (full league / single club / tournament)
+  audit.py         EC1 data completeness audit tables
   corners.py       corner table: delivery category, end zone, first contact, outcomes
 tests/             pytest
 ```

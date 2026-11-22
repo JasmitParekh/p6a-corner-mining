@@ -36,6 +36,7 @@ def main() -> None:
         fr = download.load_frames(cid, sid) if has_360 else None
         m = download.matches(cid, sid)
         t = build_corner_table(ev, m, fr)
+        t["competition"], t["season"] = row["competition_name"], row["season_name"]
         tables.append(t)
         print(f"{label}: {m.shape[0]} matches, {len(t)} corners, "
               f"{int(t['has_360'].sum())} with 360 ({time.time() - t0:.0f}s)")

@@ -32,3 +32,9 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# exception: the corner tables are small (a few MB) and shared through git,
+# so teammates do not need the 2.4 GB raw download to start working
+!data/processed/corners_full.parquet
+!data/processed/corners_v1.parquet
+!data/processed/corners_v2.parquet

@@ -1,0 +1,81 @@
+competition_id,season_id,competition,season,group,cat_driven_ground,cat_in_swinging,cat_out_swinging,cat_short,cat_straight,cat_unknown,zone_far_post,zone_goalmouth,zone_near_post,zone_penalty_spot,zone_short_outside,zone_top_of_box
+2,27,Premier League,2015/2016,full_league,121,1622,1407,554,403,0,491,558,1306,792,680,280
+2,44,Premier League,2003/2004,single_club,9,189,116,46,46,0,63,64,122,78,65,14
+7,27,Ligue 1,2015/2016,full_league,83,1772,1259,360,114,0,398,561,1224,763,482,160
+7,108,Ligue 1,2021/2022,single_club,2,87,57,71,6,0,15,27,68,31,76,6
+7,235,Ligue 1,2022/2023,single_club,2,113,89,77,7,0,22,37,88,46,85,10
+9,27,1. Bundesliga,2015/2016,single_club,4,114,168,54,15,0,33,41,117,80,66,18
+9,281,1. Bundesliga,2023/2024,single_club,9,169,83,73,14,0,42,65,94,56,81,10
+11,1,La Liga,2017/2018,single_club,5,105,134,94,13,0,40,38,96,50,105,22
+11,2,La Liga,2016/2017,single_club,3,102,114,78,28,0,29,27,85,76,87,21
+11,4,La Liga,2018/2019,single_club,8,102,82,118,21,0,21,43,86,45,123,13
+11,21,La Liga,2009/2010,single_club,7,139,118,68,25,0,35,45,103,64,83,27
+11,22,La Liga,2010/2011,single_club,6,112,91,107,30,0,21,29,91,63,123,19
+11,23,La Liga,2011/2012,single_club,7,115,120,100,28,0,41,49,81,54,123,22
+11,24,La Liga,2012/2013,single_club,3,92,84,82,23,0,25,28,73,52,88,18
+11,25,La Liga,2013/2014,single_club,3,80,125,109,38,0,33,35,85,61,128,13
+11,26,La Liga,2014/2015,single_club,10,107,128,107,21,0,25,37,117,55,112,27
+11,27,La Liga,2015/2016,full_league,104,1344,1554,647,192,0,392,451,1293,743,747,215
+11,37,La Liga,2004/2005,tournament,5,27,29,22,2,0,10,5,24,8,29,9
+11,38,La Liga,2005/2006,single_club,4,52,50,31,11,0,20,20,45,18,33,12
+11,39,La Liga,2006/2007,single_club,3,59,82,42,33,0,17,32,60,41,47,22
+11,40,La Liga,2007/2008,single_club,9,93,77,48,32,0,23,26,82,55,62,11
+11,41,La Liga,2008/2009,single_club,16,101,85,65,27,0,22,32,105,47,76,12
+11,42,La Liga,2019/2020,single_club,5,121,62,85,10,0,32,43,66,38,93,11
+11,90,La Liga,2020/2021,single_club,3,92,74,143,17,0,22,45,60,42,152,8
+11,278,La Liga,1973/1974,tournament,0,2,3,2,2,0,1,2,2,0,3,1
+12,27,Serie A,2015/2016,full_league,73,1340,1562,797,167,0,362,426,1181,810,947,213
+12,86,Serie A,1986/1987,tournament,1,13,1,3,3,0,3,2,5,5,3,3
+16,1,Champions League,2017/2018,tournament,0,5,3,5,1,0,1,4,1,2,6,0
+16,2,Champions League,2016/2017,tournament,0,0,0,0,0,2,0,1,0,1,0,0
+16,4,Champions League,2018/2019,tournament,2,2,11,1,1,0,1,2,9,3,1,1
+16,21,Champions League,2009/2010,tournament,0,0,0,4,0,4,1,1,0,2,4,0
+16,22,Champions League,2010/2011,tournament,0,0,0,5,0,1,0,1,0,0,5,0
+16,23,Champions League,2011/2012,tournament,0,0,0,4,0,17,5,3,6,2,4,1
+16,24,Champions League,2012/2013,tournament,0,0,0,0,0,14,1,5,6,2,0,0
+16,25,Champions League,2013/2014,tournament,0,0,0,2,0,16,1,3,7,3,2,2
+16,26,Champions League,2014/2015,tournament,1,0,0,4,0,9,1,0,5,4,4,0
+16,27,Champions League,2015/2016,tournament,0,0,0,1,0,12,2,3,5,2,1,0
+16,37,Champions League,2004/2005,tournament,0,3,10,1,0,0,3,0,8,0,3,0
+16,39,Champions League,2006/2007,tournament,0,0,5,1,4,0,1,1,4,1,2,1
+16,41,Champions League,2008/2009,tournament,1,3,4,3,0,0,3,0,2,1,4,1
+16,44,Champions League,2003/2004,tournament,0,4,3,1,0,0,0,1,2,4,1,0
+16,71,Champions League,1971/1972,tournament,0,4,0,6,2,0,1,1,3,1,6,0
+16,76,Champions League,1999/2000,tournament,0,2,4,0,0,0,1,0,3,2,0,0
+16,276,Champions League,1970/1971,tournament,0,4,2,2,3,0,2,1,3,2,2,1
+16,277,Champions League,1972/1973,tournament,0,3,0,2,3,0,1,1,1,2,3,0
+35,75,UEFA Europa League,1988/1989,tournament,0,7,11,14,3,0,0,2,7,8,15,3
+37,4,FA Women's Super League,2018/2019,full_league,32,100,62,170,50,561,166,245,158,161,180,65
+37,42,FA Women's Super League,2019/2020,tournament,58,402,132,133,114,0,158,177,208,92,165,39
+37,90,FA Women's Super League,2020/2021,full_league,46,612,285,164,137,0,182,239,331,208,207,77
+37,281,FA Women's Super League,2023/2024,full_league,37,661,148,198,263,0,155,342,321,238,219,32
+43,3,FIFA World Cup,2018,tournament,16,0,0,112,0,451,69,125,142,114,112,17
+43,51,FIFA World Cup,1974,tournament,1,26,9,12,12,0,3,13,11,8,16,9
+43,54,FIFA World Cup,1986,tournament,1,16,13,4,1,0,6,5,14,2,6,2
+43,55,FIFA World Cup,1990,tournament,0,10,0,5,0,0,3,0,7,0,5,0
+43,106,FIFA World Cup,2022,tournament,11,234,206,98,20,0,54,80,187,118,114,16
+43,269,FIFA World Cup,1958,tournament,1,1,8,5,19,0,4,5,3,6,8,8
+43,270,FIFA World Cup,1962,tournament,0,0,5,2,2,0,0,0,2,1,3,3
+43,272,FIFA World Cup,1970,tournament,3,6,4,25,24,0,4,5,10,3,33,7
+44,107,Major League Soccer,2023,tournament,2,36,8,10,1,0,6,11,16,10,12,2
+49,3,NWSL,2018,tournament,15,0,0,31,0,272,81,70,57,58,31,21
+49,107,NWSL,2023,full_league,42,660,169,162,327,0,252,323,304,223,196,62
+53,106,UEFA Women's Euro,2022,tournament,6,209,43,23,46,0,57,70,83,69,26,22
+53,315,UEFA Women's Euro,2025,tournament,11,160,54,34,46,0,47,80,74,46,44,14
+55,43,UEFA Euro,2020,tournament,10,192,173,73,13,0,61,58,123,111,92,16
+55,282,UEFA Euro,2024,tournament,7,221,161,103,16,0,53,93,144,78,121,19
+72,30,Women's World Cup,2019,tournament,15,231,103,52,74,0,71,107,116,87,72,22
+72,107,Women's World Cup,2023,tournament,20,324,86,68,104,0,79,184,135,93,83,28
+81,48,Liga Profesional,1997/1998,tournament,0,3,5,2,1,0,2,3,0,4,2,0
+81,275,Liga Profesional,1981,tournament,0,4,0,1,3,0,1,1,2,3,1,0
+87,84,Copa del Rey,1983/1984,tournament,0,8,3,1,1,0,1,2,7,1,2,0
+87,268,Copa del Rey,1982/1983,tournament,0,5,2,0,0,0,2,1,3,0,1,0
+87,279,Copa del Rey,1977/1978,tournament,0,3,0,0,0,0,0,1,2,0,0,0
+116,68,North American League,1977,tournament,0,1,6,4,6,0,2,2,2,3,6,2
+131,281,Serie A Women,2023/2024,full_league,28,623,296,156,170,0,202,320,301,227,185,38
+135,281,Frauen Bundesliga,2023/2024,full_league,16,677,211,108,229,0,155,369,326,220,133,38
+182,281,Liga F,2023/2024,full_league,61,1063,419,302,305,1,300,519,493,383,356,100
+223,282,Copa America,2024,tournament,3,133,82,45,8,0,43,46,69,48,55,10
+1238,108,Indian Super league,2021/2022,full_league,33,577,318,152,37,0,183,201,360,160,186,27
+1267,107,African Cup of Nations,2023,tournament,11,211,164,58,16,0,62,80,144,75,81,18
+1470,274,FIFA U20 World Cup,1979,tournament,0,3,0,6,1,0,1,0,1,0,7,1

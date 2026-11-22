@@ -17,15 +17,16 @@ All coordinates are StatsBomb yards (120 × 80), **already normalised**: the cor
 | Column | Type | Meaning |
 |---|---|---|
 | `competition_id`, `season_id` | int | StatsBomb ids. Group by these for "within a competition-season". |
-| `competition`, `season` | str | Readable names, e.g. "Premier League", "2015/2016". |
+| `competition`, `season` | str | Readable names, e.g. "Premier League", "2015/2016" (from the competitions list, no country prefix). |
+| `group` | str | `full_league`, `single_club` or `tournament` (full-corpus table only; see `p6a.catalog`). |
 | `match_id` | int | Match. **Use this as the cluster for bootstraps and GEE.** |
 | `match_date` | str | YYYY-MM-DD. |
 | `corner_id` | str | Event UUID of the corner pass. Joins to the 360 frames (`frames.id`). |
 | `possession` | int | StatsBomb possession number within the match. |
 | `period`, `minute`, `second` | int | Clock at the kick. |
 | `kick_time_s` | float | Seconds since the start of the period. |
-| `team` | str | Corner-taking (attacking) team. |
-| `opponent` | str | Defending team. |
+| `team`, `team_id` | str, int | Corner-taking (attacking) team. The name is the one in the match list, so each team has one name per season. |
+| `opponent`, `opponent_id` | str, int | Defending team. |
 | `is_home` | bool | True if `team` is the home team. |
 | `player` | str | Corner taker. |
 
@@ -81,7 +82,11 @@ Jayashree's visible-area columns (share of the box visible, passes cut-off) will
 
 ## Rules, as coded
 
+**Teams are matched by id, not name.** StatsBomb sometimes spells one team two ways in different files (in FA WSL 2020/21 Aston Villa's corners are "Aston Villa" in the events but "Aston Villa W" in the match list, both id 2647; six competition-seasons are affected). Group by `team_id` if you can; `team` is already made consistent.
+
 **Side flip.** `p6a.coords`: defending-team events are first rotated into the attacking team's frame (x → 120 − x, y → 80 − y); then, for corners from the y > 40 flag, y → 80 − y. The 360 player positions and the visible-area polygon get the same side flip (`coords.flip_y`, `coords.flip_polygon`). The 360 positions are already in the attacking team's frame (checked: the defending keeper sits at x ≈ 118).
+
+**Technique label coverage.** In 11 older competition-seasons (FA WSL 2018/19, FIFA World Cup 2018, NWSL 2018 and the Champions League finals 2009–2017) the provider does not record the swing label, so aerial corners there are `unknown`. Use `use_delivery_mix_tests` in `outputs/audit/02_competition_seasons.csv` before testing delivery mix.
 
 **Delivery category**, in this order:
 1. `short` if `pass_length` < 15 yards.
