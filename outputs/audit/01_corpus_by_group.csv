@@ -1,0 +1,5 @@
+group,competition_seasons,matches,corners,corners_with_360,corners_per_match
+full_league,12,2641,26143,0,9.9
+single_club,20,643,6244,766,9.71
+tournament,48,677,6412,1702,9.47
+total,80,3961,38799,2468,9.8

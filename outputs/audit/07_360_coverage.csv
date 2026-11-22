@@ -1,0 +1,14 @@
+competition_id,season_id,competition,season,group,n_matches,frames_files,frames_missing,frames_corrupt,corners,corners_with_360,share_corners_with_360,players_per_frame_median,players_per_frame_min
+9.0,281.0,1. Bundesliga,2023/2024,single_club,34,34,0,0,348,245,0.704,20.0,13.0
+11.0,90.0,La Liga,2020/2021,single_club,35,35,0,0,329,250,0.76,18.0,14.0
+7.0,108.0,Ligue 1,2021/2022,single_club,26,26,0,0,223,126,0.565,19.0,10.0
+7.0,235.0,Ligue 1,2022/2023,single_club,32,32,0,0,288,145,0.503,19.0,17.0
+1267.0,107.0,African Cup of Nations,2023,tournament,52,1,51,0,460,0,0.0,,
+43.0,106.0,FIFA World Cup,2022,tournament,64,64,0,0,569,300,0.527,19.0,10.0
+44.0,107.0,Major League Soccer,2023,tournament,6,6,0,0,57,25,0.439,18.0,15.0
+55.0,43.0,UEFA Euro,2020,tournament,51,51,0,0,461,258,0.56,19.0,10.0
+55.0,282.0,UEFA Euro,2024,tournament,51,51,0,0,508,288,0.567,20.0,8.0
+53.0,106.0,UEFA Women's Euro,2022,tournament,31,30,0,1,327,230,0.703,19.0,7.0
+53.0,315.0,UEFA Women's Euro,2025,tournament,31,31,0,0,305,195,0.639,19.0,5.0
+72.0,107.0,Women's World Cup,2023,tournament,64,64,0,0,602,406,0.674,19.0,11.0
+,,ALL,ALL,all,477,425,51,1,4477,2468,0.551,,

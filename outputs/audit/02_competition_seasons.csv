@@ -1,0 +1,81 @@
+competition_id,season_id,competition,season,group,gender,has_360,n_matches,n_teams,matches_per_team_median,focal_team,frames_files,frames_missing,frames_corrupt,corners,corners_with_360,corners_per_team_min,corners_per_team_median,corners_per_team_max,corners_per_match,share_corners_with_360,aerial_labelled_share,technique_recorded,use_between_team_tests,use_delivery_mix_tests,use_360_clustering,use_team_setup_profile
+37,4,FA Women's Super League,2018/2019,full_league,female,False,107,11,19.0,,0,0,0,975,0,30,81.0,163,9.11,,0.263,False,True,False,False,False
+37,90,FA Women's Super League,2020/2021,full_league,female,False,131,12,22.0,,0,0,0,1244,0,52,96.0,171,9.5,,1.0,True,True,True,False,False
+37,281,FA Women's Super League,2023/2024,full_league,female,False,132,12,22.0,,0,0,0,1307,0,59,99.0,193,9.9,,1.0,True,True,True,False,False
+135,281,Frauen Bundesliga,2023/2024,full_league,female,False,132,12,22.0,,0,0,0,1241,0,45,111.0,142,9.4,,1.0,True,True,True,False,False
+1238,108,Indian Super league,2021/2022,full_league,male,False,115,11,20.0,,0,0,0,1117,0,73,104.0,141,9.71,,1.0,True,True,True,False,False
+11,27,La Liga,2015/2016,full_league,male,False,380,20,38.0,,0,0,0,3841,0,146,188.0,257,10.11,,1.0,True,True,True,False,False
+182,281,Liga F,2023/2024,full_league,female,False,240,16,30.0,,0,0,0,2151,0,80,123.0,285,8.96,,0.999,True,True,True,False,False
+7,27,Ligue 1,2015/2016,full_league,male,False,377,20,38.0,,0,0,0,3588,0,130,178.0,223,9.52,,1.0,True,True,True,False,False
+49,107,NWSL,2023,full_league,female,False,137,12,22.5,,0,0,0,1360,0,92,104.5,164,9.93,,1.0,True,True,True,False,False
+2,27,Premier League,2015/2016,full_league,male,False,380,20,38.0,,0,0,0,4107,0,153,218.5,266,10.81,,1.0,True,True,True,False,False
+12,27,Serie A,2015/2016,full_league,male,False,380,20,38.0,,0,0,0,3939,0,156,193.5,243,10.37,,1.0,True,True,True,False,False
+131,281,Serie A Women,2023/2024,full_league,female,False,130,10,26.0,,0,0,0,1273,0,82,107.0,195,9.79,,1.0,True,True,True,False,False
+9,27,1. Bundesliga,2015/2016,single_club,male,False,34,18,2.0,Bayer Leverkusen,0,0,0,355,0,1,8.0,216,10.44,,1.0,True,False,False,False,False
+9,281,1. Bundesliga,2023/2024,single_club,male,True,34,18,2.0,Bayer Leverkusen,34,0,0,348,245,1,6.0,236,10.24,0.704,1.0,True,False,False,True,True
+11,38,La Liga,2005/2006,single_club,male,False,17,17,1.0,Barcelona,0,0,0,148,0,0,3.0,97,8.71,,1.0,True,False,False,False,False
+11,39,La Liga,2006/2007,single_club,male,False,26,20,1.0,Barcelona,0,0,0,219,0,0,4.0,136,8.42,,1.0,True,False,False,False,False
+11,40,La Liga,2007/2008,single_club,male,False,27,20,1.0,Barcelona,0,0,0,259,0,0,5.0,173,9.59,,1.0,True,False,False,False,False
+11,41,La Liga,2008/2009,single_club,male,False,31,19,2.0,Barcelona,0,0,0,294,0,1,5.0,202,9.48,,1.0,True,False,False,False,False
+11,21,La Liga,2009/2010,single_club,male,False,35,20,2.0,Barcelona,0,0,0,357,0,2,7.5,228,10.2,,1.0,True,False,False,False,False
+11,22,La Liga,2010/2011,single_club,male,False,33,20,2.0,Barcelona,0,0,0,346,0,1,7.0,221,10.48,,1.0,True,False,False,False,False
+11,23,La Liga,2011/2012,single_club,male,False,37,20,2.0,Barcelona,0,0,0,370,0,1,6.0,257,10.0,,1.0,True,False,False,False,False
+11,24,La Liga,2012/2013,single_club,male,False,32,20,2.0,Barcelona,0,0,0,284,0,1,5.0,179,8.88,,1.0,True,False,False,False,False
+11,25,La Liga,2013/2014,single_club,male,False,31,20,2.0,Barcelona,0,0,0,355,0,1,5.0,233,11.45,,1.0,True,False,False,False,False
+11,26,La Liga,2014/2015,single_club,male,False,38,20,2.0,Barcelona,0,0,0,373,0,3,7.0,237,9.82,,1.0,True,False,False,False,False
+11,2,La Liga,2016/2017,single_club,male,False,34,20,2.0,Barcelona,0,0,0,325,0,1,6.0,210,9.56,,1.0,True,False,False,False,False
+11,1,La Liga,2017/2018,single_club,male,False,36,20,2.0,Barcelona,0,0,0,351,0,2,8.0,201,9.75,,1.0,True,False,False,False,False
+11,4,La Liga,2018/2019,single_club,male,False,34,20,2.0,Barcelona,0,0,0,331,0,2,6.5,195,9.74,,1.0,True,False,False,False,False
+11,42,La Liga,2019/2020,single_club,male,False,33,20,2.0,Barcelona,0,0,0,283,0,0,6.5,161,8.58,,1.0,True,False,False,False,False
+11,90,La Liga,2020/2021,single_club,male,True,35,19,2.0,Barcelona,35,0,0,329,250,3,6.0,202,9.4,0.76,1.0,True,False,False,True,True
+7,108,Ligue 1,2021/2022,single_club,male,True,26,18,2.0,Paris Saint-Germain,26,0,0,223,126,0,6.5,130,8.58,0.565,1.0,True,False,False,True,True
+7,235,Ligue 1,2022/2023,single_club,male,True,32,20,2.0,Paris Saint-Germain,32,0,0,288,145,1,6.0,170,9.0,0.503,1.0,True,False,False,True,True
+2,44,Premier League,2003/2004,single_club,male,False,38,20,2.0,Arsenal,0,0,0,406,0,6,11.0,202,10.68,,1.0,True,False,False,False,False
+1267,107,African Cup of Nations,2023,tournament,male,True,52,24,4.0,,1,51,0,460,0,6,20.0,37,8.85,0.0,1.0,True,False,False,False,False
+16,276,Champions League,1970/1971,tournament,male,False,1,2,1.0,,0,0,0,11,0,4,5.5,7,11.0,,1.0,True,False,False,False,False
+16,71,Champions League,1971/1972,tournament,male,False,1,2,1.0,,0,0,0,12,0,3,6.0,9,12.0,,1.0,True,False,False,False,False
+16,277,Champions League,1972/1973,tournament,male,False,1,2,1.0,,0,0,0,8,0,4,4.0,4,8.0,,1.0,True,False,False,False,False
+16,76,Champions League,1999/2000,tournament,male,False,1,2,1.0,,0,0,0,6,0,2,3.0,4,6.0,,1.0,True,False,False,False,False
+16,44,Champions League,2003/2004,tournament,male,False,1,2,1.0,,0,0,0,8,0,2,4.0,6,8.0,,1.0,True,False,False,False,False
+16,37,Champions League,2004/2005,tournament,male,False,1,2,1.0,,0,0,0,14,0,4,7.0,10,14.0,,1.0,True,False,False,False,False
+16,39,Champions League,2006/2007,tournament,male,False,1,2,1.0,,0,0,0,10,0,4,5.0,6,10.0,,1.0,True,False,False,False,False
+16,41,Champions League,2008/2009,tournament,male,False,1,2,1.0,,0,0,0,11,0,4,5.5,7,11.0,,1.0,True,False,False,False,False
+16,21,Champions League,2009/2010,tournament,male,False,1,2,1.0,,0,0,0,8,0,2,4.0,6,8.0,,0.0,False,False,False,False,False
+16,22,Champions League,2010/2011,tournament,male,False,1,2,1.0,,0,0,0,6,0,0,3.0,6,6.0,,0.0,False,False,False,False,False
+16,23,Champions League,2011/2012,tournament,male,False,1,2,1.0,,0,0,0,21,0,1,10.5,20,21.0,,0.0,False,False,False,False,False
+16,24,Champions League,2012/2013,tournament,male,False,1,2,1.0,,0,0,0,14,0,6,7.0,8,14.0,,0.0,False,False,False,False,False
+16,25,Champions League,2013/2014,tournament,male,False,1,2,1.0,,0,0,0,18,0,9,9.0,9,18.0,,0.0,False,False,False,False,False
+16,26,Champions League,2014/2015,tournament,male,False,1,2,1.0,,0,0,0,14,0,6,7.0,8,14.0,,0.0,False,False,False,False,False
+16,27,Champions League,2015/2016,tournament,male,False,1,2,1.0,,0,0,0,13,0,6,6.5,7,13.0,,0.0,False,False,False,False,False
+16,2,Champions League,2016/2017,tournament,male,False,1,2,1.0,,0,0,0,2,0,1,1.0,1,2.0,,0.0,False,False,False,False,False
+16,1,Champions League,2017/2018,tournament,male,False,1,2,1.0,,0,0,0,14,0,5,7.0,9,14.0,,1.0,True,False,False,False,False
+16,4,Champions League,2018/2019,tournament,male,False,1,2,1.0,,0,0,0,17,0,8,8.5,9,17.0,,1.0,True,False,False,False,False
+223,282,Copa America,2024,tournament,male,False,32,16,3.5,,0,0,0,271,0,4,18.0,32,8.47,,1.0,True,False,False,False,False
+87,279,Copa del Rey,1977/1978,tournament,male,False,1,2,1.0,,0,0,0,3,0,1,1.5,2,3.0,,1.0,True,False,False,False,False
+87,268,Copa del Rey,1982/1983,tournament,male,False,1,2,1.0,,0,0,0,7,0,1,3.5,6,7.0,,1.0,True,False,False,False,False
+87,84,Copa del Rey,1983/1984,tournament,male,False,1,2,1.0,,0,0,0,13,0,4,6.5,9,13.0,,1.0,True,False,False,False,False
+37,42,FA Women's Super League,2019/2020,tournament,female,False,87,12,14.0,,0,0,0,839,0,34,66.5,114,9.64,,1.0,True,False,False,False,False
+1470,274,FIFA U20 World Cup,1979,tournament,male,False,1,2,1.0,,0,0,0,10,0,2,5.0,8,10.0,,1.0,True,False,False,False,False
+43,269,FIFA World Cup,1958,tournament,male,False,2,3,1.0,,0,0,0,34,0,5,8.0,21,17.0,,1.0,True,False,False,False,False
+43,270,FIFA World Cup,1962,tournament,male,False,1,2,1.0,,0,0,0,9,0,2,4.5,7,9.0,,1.0,True,False,False,False,False
+43,272,FIFA World Cup,1970,tournament,male,False,6,7,1.0,,0,0,0,62,0,2,6.0,34,10.33,,1.0,True,False,False,False,False
+43,51,FIFA World Cup,1974,tournament,male,False,6,6,1.5,,0,0,0,60,0,1,4.5,29,10.0,,1.0,True,False,False,False,False
+43,54,FIFA World Cup,1986,tournament,male,False,3,4,1.0,,0,0,0,35,0,5,6.0,18,11.67,,1.0,True,False,False,False,False
+43,55,FIFA World Cup,1990,tournament,male,False,1,2,1.0,,0,0,0,15,0,4,7.5,11,15.0,,1.0,True,False,False,False,False
+43,3,FIFA World Cup,2018,tournament,male,False,64,32,3.5,,0,0,0,579,0,4,17.0,41,9.05,,0.0,False,False,False,False,False
+43,106,FIFA World Cup,2022,tournament,male,True,64,32,3.5,,64,0,0,569,300,1,18.0,38,8.89,0.527,1.0,True,False,False,True,False
+11,278,La Liga,1973/1974,tournament,male,False,1,2,1.0,,0,0,0,9,0,4,4.5,5,9.0,,1.0,True,False,False,False,False
+11,37,La Liga,2004/2005,tournament,male,False,7,7,1.0,,0,0,0,85,0,2,4.0,59,12.14,,1.0,True,False,False,False,False
+81,275,Liga Profesional,1981,tournament,male,False,1,2,1.0,,0,0,0,8,0,3,4.0,5,8.0,,1.0,True,False,False,False,False
+81,48,Liga Profesional,1997/1998,tournament,male,False,1,2,1.0,,0,0,0,11,0,5,5.5,6,11.0,,1.0,True,False,False,False,False
+44,107,Major League Soccer,2023,tournament,male,True,6,7,1.0,,6,0,0,57,25,3,5.0,22,9.5,0.439,1.0,True,False,False,True,False
+49,3,NWSL,2018,tournament,female,False,36,9,7.0,,0,0,0,318,0,17,30.0,74,8.83,,0.0,False,False,False,False,False
+116,68,North American League,1977,tournament,male,False,1,2,1.0,,0,0,0,17,0,6,8.5,11,17.0,,1.0,True,False,False,False,False
+12,86,Serie A,1986/1987,tournament,male,False,1,2,1.0,,0,0,0,21,0,8,10.5,13,21.0,,1.0,True,False,False,False,False
+55,43,UEFA Euro,2020,tournament,male,True,51,24,4.0,,51,0,0,461,258,1,17.5,47,9.04,0.56,1.0,True,False,False,True,False
+55,282,UEFA Euro,2024,tournament,male,True,51,24,4.0,,51,0,0,508,288,5,19.0,47,9.96,0.567,1.0,True,False,False,True,False
+35,75,UEFA Europa League,1988/1989,tournament,male,False,3,4,1.0,,0,0,0,35,0,0,7.5,20,11.67,,1.0,True,False,False,False,False
+53,106,UEFA Women's Euro,2022,tournament,female,True,31,16,3.5,,30,0,1,327,230,1,17.0,42,10.55,0.703,1.0,True,False,False,True,False
+53,315,UEFA Women's Euro,2025,tournament,female,True,31,16,3.5,,31,0,0,305,195,7,16.0,49,9.84,0.639,1.0,True,False,False,True,False
+72,30,Women's World Cup,2019,tournament,female,False,52,24,4.0,,0,0,0,475,0,1,18.0,45,9.13,,1.0,True,False,False,False,False
+72,107,Women's World Cup,2023,tournament,female,True,64,32,3.5,,64,0,0,602,406,3,14.0,63,9.41,0.674,1.0,True,False,False,True,False
