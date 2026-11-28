@@ -4,8 +4,8 @@ One row per corner kick. Built by `p6a.corners.build_corner_table`.
 
 | Version | File | Status |
 |---|---|---|
-| v0 (sample) | `data/processed/corners_sample.parquet` | Euro 2024 + Premier League 2015/16. Use this until Nov 25. |
-| v1 | `data/processed/corners_v1.parquet` | Full corpus, handed over **Nov 25**. Same columns. |
+| v0 (sample) | `data/processed/corners_sample.parquet` | Euro 2024 + Premier League 2015/16 (superseded). |
+| v1 | `data/processed/corners_v1.parquet` | Full corpus, 38,799 corners, with 360 frame features. **Current.** |
 | v2 | `data/processed/corners_v2.parquet` | After the 100-corner manual check, frozen **Nov 29**. No column changes after this. |
 
 **The column names below are the contract.** Write your code against these names and it will run on v1 and v2 unchanged. If you need a new column, ask Jasmit before Nov 25.
@@ -73,12 +73,16 @@ Suffix `_10s` is the **primary rule**; `_5s`, `_15s` and `_poss` are the sensiti
 
 ## 360
 
+From the freeze frame of the corner kick (missing or 0 when there is none).
+
 | Column | Type | Meaning |
 |---|---|---|
 | `has_360` | bool | A 360 freeze frame exists for this corner. |
-| `n_360_players` | int | Players in that frame (0 if none). |
-
-Jayashree's visible-area columns (share of the box visible, passes cut-off) will be added in v1.
+| `n_360_players` | int | Players in the frame. |
+| `n_360_attackers`, `n_360_defenders` | int | Players of the corner-taking side (taker included) and of the defending side. |
+| `attackers_in_box`, `defenders_in_box` | int | Of those, how many stand in the penalty area (102 ≤ x ≤ 120, 18 ≤ y ≤ 62). |
+| `defending_keeper_visible` | bool | The defending goalkeeper is in the frame. |
+| `visible_box_share` | float | Share (0–1) of the penalty area inside the frame's visible-area polygon. The usability cut-off is applied in the 360 analysis, not here. |
 
 ## Rules, as coded
 
