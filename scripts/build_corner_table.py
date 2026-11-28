@@ -1,7 +1,7 @@
 """Build the corner table for every competition-season on disk.
 
-    python scripts/build_corner_table.py                    # -> data/processed/corners_full.parquet
-    python scripts/build_corner_table.py --out corners_v1   # name the version
+    python scripts/build_corner_table.py                    # -> data/processed/corners_v1.parquet
+    python scripts/build_corner_table.py --out corners_v2   # name the version
 
 Needs scripts/download_all.py first. Columns: docs/corner_table_schema.md.
 """
@@ -20,7 +20,7 @@ from p6a.corners import EVENT_COLUMNS, build_corner_table
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--out", default="corners_full", help="file name in data/processed (no extension)")
+    parser.add_argument("--out", default="corners_v1", help="file name in data/processed (no extension)")
     args = parser.parse_args()
 
     t_start = time.time()

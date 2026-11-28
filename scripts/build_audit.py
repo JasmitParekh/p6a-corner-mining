@@ -1,7 +1,7 @@
 """Step 3: data completeness audit tables (EC1).
 
-    python scripts/build_audit.py                       # reads data/processed/corners_full.parquet
-    python scripts/build_audit.py --corners corners_v1
+    python scripts/build_audit.py                       # reads data/processed/corners_v1.parquet
+    python scripts/build_audit.py --corners corners_v2
 
 Writes to outputs/audit/:
 
@@ -42,7 +42,7 @@ def md_table(df: pd.DataFrame) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--corners", default="corners_full", help="corner table in data/processed (no extension)")
+    parser.add_argument("--corners", default="corners_v1", help="corner table in data/processed (no extension)")
     args = parser.parse_args()
 
     corners = pd.read_parquet(PROCESSED_DIR / f"{args.corners}.parquet")

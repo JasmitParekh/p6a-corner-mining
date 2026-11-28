@@ -34,3 +34,28 @@ def test_delivery_categories():
     assert delivery_category(40, [110, 40], None, "High Pass") == "unknown"
     # a labelled aerial ball that is overhit keeps its swing label
     assert delivery_category(40, [100, 70], "Inswinging", "High Pass") == "in_swinging"
+
+
+def test_visible_box_share():
+    from p6a.corners import visible_box_share
+    whole_pitch = [0, 0, 120, 0, 120, 80, 0, 80]
+    assert abs(visible_box_share(whole_pitch) - 1.0) < 1e-9
+    half_box = [102, 18, 120, 18, 120, 40, 102, 40]       # y from 18 to 40 = half the box
+    assert abs(visible_box_share(half_box) - 0.5) < 1e-9
+    assert visible_box_share(None) != visible_box_share(None)  # NaN
+
+
+def test_frame_features_counts():
+    import pandas as pd
+    from p6a.corners import frame_features
+    fr = pd.DataFrame({
+        "id": ["c1"] * 4,
+        "teammate": [True, True, False, False],
+        "keeper": [False, False, False, True],
+        "actor": [True, False, False, False],
+        "location": [[120, 0], [110, 40], [112, 38], [119, 40]],
+        "visible_area": [[0, 0, 120, 0, 120, 80, 0, 80]] * 4,
+    })
+    f = frame_features(fr).loc["c1"]
+    assert (f.n_360_attackers, f.n_360_defenders, f.attackers_in_box, f.defenders_in_box) == (2, 2, 1, 2)
+    assert bool(f.defending_keeper_visible) and f.visible_box_share == 1.0

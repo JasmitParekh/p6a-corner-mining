@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corner check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a referee's match-report desk: calm, exact, nothing decorative.
+   IDEA: the corner's chalked half-pitch beside the official event log.
+   PICTURE: the half-pitch with zones, kick, landing spot, first touch and shots.
+   COLOUR and TYPE: pitch green and chalk white, one red for "wrong"; Barlow Condensed titles, Barlow text.
+   LAYOUT: progress strip of 100 cells, then pitch + checklist side by side, event log below. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f4f6f2,#0e1511);--panel:light-dark(#ffffff,#16201a);--ink:light-dark(#14201a,#e7efe9);
+  --mute:light-dark(#5b6b61,#93a69a);--line:light-dark(#dbe3dc,#26342b);
+  --grass:light-dark(#2f7d46,#245f36);--grass2:light-dark(#2a7140,#1f5530);--chalk:#f6fbf7;
+  --ok:light-dark(#1f7a3d,#4cc47a);--bad:light-dark(#c4302b,#ff6b5e);--unsure:light-dark(#a86b00,#f1b84b);--att:light-dark(#1c5fd6,#7fb0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,4vw,40px)}h2{font-size:24px}
+.wrap{max-width:1240px;margin:0 auto;padding:20px max(4vw,14px) 48px}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between}
+.sub{color:var(--mute);font-size:15px}
+.stat{font-family:"Barlow Condensed",sans-serif;font-size:22px;white-space:nowrap}
+.stat b{font-size:30px}
+#save{font-size:14px;color:var(--mute)}
+.strip{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:3px;margin:16px 0 18px}
+.strip button{height:26px;border:1px solid var(--line);background:var(--panel);color:var(--mute);font:500 11px Barlow,sans-serif;border-radius:4px;cursor:pointer;padding:0}
+.strip button.done{background:color-mix(in srgb,var(--ok) 22%,var(--panel));color:var(--ink)}
+.strip button.flag{background:color-mix(in srgb,var(--bad) 30%,var(--panel));color:var(--ink)}
+.strip button.cur{outline:2px solid var(--ink);outline-offset:1px}
+@media(max-width:600px){.strip{grid-template-columns:repeat(10,minmax(0,1fr))}.strip button{height:32px}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+.top{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+.meta{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:22px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.pitch{background:var(--grass);border-radius:8px;padding:8px}
+.pitch svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.field{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.field:last-of-type{border-bottom:0}
+.fname{font-weight:600}.fval{font-family:"Barlow Condensed",sans-serif;font-size:21px}
+.fhint{grid-column:1/-1;color:var(--mute);font-size:13.5px}
+.btns{display:flex;gap:6px;align-items:center;grid-row:1/3;grid-column:2}
+.btns button{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 18px Barlow,sans-serif;cursor:pointer}
+.btns button:focus-visible,.nav button:focus-visible,textarea:focus-visible,.strip button:focus-visible{outline:2px solid var(--att);outline-offset:2px}
+.btns button.on[data-v=ok]{background:var(--ok);color:#fff;border-color:var(--ok)}
+.btns button.on[data-v=wrong]{background:var(--bad);color:#fff;border-color:var(--bad)}
+.btns button.on[data-v=unsure]{background:var(--unsure);color:#fff;border-color:var(--unsure)}
+textarea{width:100%;min-height:64px;margin-top:10px;font:16px/1.4 Barlow,sans-serif;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.nav{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.nav button{min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer}
+.nav .primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.log{margin-top:22px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.def td{background:color-mix(in srgb,var(--ink) 4%,transparent)}
+tr.cut td{border-bottom:2px dashed var(--bad)}
+.side{font-weight:600;white-space:nowrap}.side.ATT{color:var(--att)}
+.pill{display:inline-block;font-size:12px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.det{color:var(--mute);font-size:13.5px}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600}
+details li{margin:4px 0}
+.note{font-size:13px;color:var(--mute);margin-top:6px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.card{transition:opacity .15s}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Corner check: 100 corners against the raw events</h1>
+      <div class="sub">For each field, compare the table's value with the StatsBomb event log below and mark it right, wrong or unsure.</div>
+    </div>
+    <div>
+      <div class="stat"><b id="nDone">0</b> / 100 checked · <span id="nWrong">0</span> with a wrong field</div>
+      <div id="save">Connecting…</div>
+    </div>
+  </header>
+
+  <nav class="strip" id="strip" aria-label="Corners"></nav>
+
+  <section class="card" id="card" aria-live="polite"><p class="sub">Loading the corners…</p></section>
+
+  <details>
+    <summary>The rules each field should follow</summary>
+    <ul>
+      <li><b>Coordinates.</b> Every corner is redrawn as if taken from the top-right flag (y = 0), attacking to the right; the near post is the top post (y = 36). Raw locations in the log are StatsBomb's own: each event from its own team's point of view, so a defender's location is mirrored.</li>
+      <li><b>Delivery category.</b> Short if the pass is under 15 yd, or has no swing label and ends outside the box. Otherwise the provider's label (in-swinging, out-swinging, straight). No label and a ground pass into the box: driven ground. Anything else: unknown.</li>
+      <li><b>End zone.</b> From the pass end location (x clipped to 120): under 15 yd or outside the box → short_outside; 102–108 → top_of_box; from 108: y &lt; 36 near_post, y &gt; 44 far_post, else goalmouth (x ≥ 114) or penalty_spot.</li>
+      <li><b>First contact.</b> The first on-ball event after the corner: skip pressures and fouls, a failed ball receipt, and the losing side of an aerial duel. Out of play if the corner went out or offside.</li>
+      <li><b>Shots, xG, goal (10 s).</b> Shots by the attacking team within 10 s of the kick, stopping as soon as the defending team has possession (the "Possession" column turns DEF). The dashed red line marks 10 s. A goal includes an opponent own goal.</li>
+    </ul>
+  </details>
+  <p class="note">Your marks save automatically to this page's database, so Claude can read them back. If saving is not available here, they are kept in this browser; use "Copy results" to send them.</p>
+</div>
+
+<script>
+{
+const FIELDS=[
+  {k:"delivery_category",name:"Delivery category",val:c=>c.table.delivery_category,
+   hint:c=>`length ${fmt(c.table.pass_length,1)} yd · height ${c.table.pass_height??"–"} · technique ${c.table.technique_raw??"none"} · outcome ${c.table.pass_outcome??"complete"}`},
+  {k:"end_zone",name:"End zone",val:c=>c.table.end_zone,
+   hint:c=>`raw end ${pt(c.raw_end)} → normalised ${pt(c.table.end)}${c.flipped?" (flipped from the y = 80 flag)":""}`},
+  {k:"first_contact",name:"First contact",val:c=>c.table.fc_type?(c.table.fc_type==="out_of_play"?"out of play":`${c.table.fc_type} · ${c.table.fc_team}`):"none found",
+   hint:c=>c.table.fc_type&&c.table.fc_type!=="out_of_play"?`at ${pt([c.table.fc_x,c.table.fc_y])}, ${fmt(c.table.fc_delay_s,2)} s after the kick`:"no on-ball event recorded"},
+  {k:"shots_10s",name:"Shots within 10 s",val:c=>String(c.table.n_shots_10s),hint:c=>`full possession: ${c.table.n_shots_poss}`},
+  {k:"xg_10s",name:"xG within 10 s",val:c=>fmt(c.table.xg_10s,3),hint:()=>"sum of the attacking team's shot xG in the 10 s chain"},
+  {k:"goal_10s",name:"Goal within 10 s",val:c=>c.table.goal_10s?"yes":"no",hint:c=>`full possession: ${c.table.goal_poss?"yes":"no"}`},
+];
+const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const fmt=(v,d)=>v==null||Number.isNaN(v)?"–":Number(v).toFixed(d);
+const pt=p=>!p||p[0]==null?"–":`(${fmt(p[0],1)}, ${fmt(p[1],1)})`;
+
+let corners=[],cur=0,checks={},db=null,dbOk=false;
+const LS="p6a-corner-check-v1";
+const $=id=>document.getElementById(id);
+
+function loadLocal(){try{return JSON.parse(localStorage.getItem(LS)||"{}")}catch(e){return {}}}
+function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(checks))}catch(e){}}
+function setStatus(t){$("save").textContent=t}
+
+function isDone(c){const r=checks[c.n];return r&&FIELDS.every(f=>r.fields&&r.fields[f.k])}
+function isFlag(c){const r=checks[c.n];return r&&r.fields&&Object.values(r.fields).some(v=>v==="wrong")}
+
+function renderStrip(){
+  $("strip").innerHTML=corners.map((c,i)=>`<button type="button" data-i="${i}" class="${isFlag(c)?"flag":isDone(c)?"done":""} ${i===cur?"cur":""}" aria-label="Corner ${c.n}">${c.n}</button>`).join("");
+  $("nDone").textContent=corners.filter(isDone).length;
+  $("nWrong").textContent=corners.filter(isFlag).length;
+}
+
+function pitchSVG(c){
+  const t=c.table,z=[["near_post",108,18,12,18],["far_post",108,44,12,18],["goalmouth",114,36,6,8],["penalty_spot",108,36,6,8],["top_of_box",102,18,6,44]];
+  const lab={near_post:"near post",far_post:"far post",goalmouth:"GM",penalty_spot:"PS",top_of_box:"top of box"};
+  const zones=z.map(([k,x,y,w,h])=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${k===t.end_zone?"rgba(255,235,120,.42)":"rgba(255,255,255,.07)"}" stroke="rgba(255,255,255,.35)" stroke-width=".15"/>
+    <text x="${x+w/2}" y="${y+(k==="top_of_box"?h/2:h/2)}" font-size="${k==="goalmouth"||k==="penalty_spot"?1.6:2}" fill="rgba(255,255,255,.75)" text-anchor="middle" dominant-baseline="middle" transform="${k==="top_of_box"?`rotate(-90 ${x+w/2} ${y+h/2})`:""}">${lab[k]}</text>`).join("");
+  const has=p=>p&&p[0]!=null&&!Number.isNaN(p[0]);
+  const end=has(t.end)?`<line x1="${t.start[0]}" y1="${t.start[1]}" x2="${Math.min(t.end[0],121)}" y2="${t.end[1]}" stroke="#fff" stroke-width=".35" stroke-dasharray="1 .8"/><circle cx="${Math.min(t.end[0],121)}" cy="${t.end[1]}" r="1.3" fill="#ffd84d" stroke="#14201a" stroke-width=".3"/>`:"";
+  const fc=t.fc_x!=null&&!Number.isNaN(t.fc_x)?`<circle cx="${t.fc_x}" cy="${t.fc_y}" r="2" fill="none" stroke="${t.fc_team==="attacking"?"#7fb0ff":"#ff8a80"}" stroke-width=".55"/>`:"";
+  const shots=c.shots.map(s=>`<g stroke="${s.outcome==="Goal"?"#ffd84d":"#fff"}" stroke-width=".5"><line x1="${s.x-1}" y1="${s.y-1}" x2="${s.x+1}" y2="${s.y+1}"/><line x1="${s.x-1}" y1="${s.y+1}" x2="${s.x+1}" y2="${s.y-1}"/></g>`).join("");
+  return `<svg viewBox="84 -3 40 70" role="img" aria-label="Half-pitch drawing of corner ${c.n}">
+    <rect x="84" y="-3" width="40" height="70" fill="var(--grass2)"/>
+    ${[0,1,2,3,4,5,6].map(i=>`<rect x="84" y="${-3+i*10}" width="40" height="5" fill="rgba(255,255,255,.025)"/>`).join("")}
+    ${zones}
+    <g fill="none" stroke="#f6fbf7" stroke-width=".3">
+      <rect x="78" y="0" width="42" height="80"/><rect x="102" y="18" width="18" height="44"/><rect x="114" y="30" width="6" height="20"/>
+      <rect x="120" y="36" width="2" height="8" stroke-width=".4"/><path d="M102 32.7 A10 10 0 0 0 102 47.3"/>
+      <path d="M118.9 0 A1.1 1.1 0 0 0 120 1.1"/><path d="M120 78.9 A1.1 1.1 0 0 0 118.9 80"/>
+    </g>
+    <circle cx="108" cy="40" r=".35" fill="#f6fbf7"/>
+    <circle cx="${t.start[0]}" cy="${t.start[1]}" r="1.1" fill="#fff"/>
+    ${end}${fc}${shots}
+  </svg>`;
+}
+
+function renderCard(){
+  const c=corners[cur];if(!c)return;
+  const r=checks[c.n]||{fields:{},note:""};
+  let cutDone=false;
+  const rows=c.events.map((e,i)=>{
+    let cls=e.side==="DEF"?"def":"";
+    const nxt=c.events[i+1];
+    if(!cutDone&&e.dt<=10&&(!nxt||nxt.dt>10)){cls+=" cut";cutDone=true}
+    return `<tr class="${cls}"><td class="num">${fmt(e.dt,2)}</td><td><span class="side ${e.side}">${e.side}</span></td><td>${esc(e.type)}</td><td>${esc(e.player??"")}<div class="det">${esc(e.team)}</div></td><td class="num">${esc(pt(e.loc))}</td><td><span class="pill">${e.poss_side} #${e.possession}</span></td><td class="det">${esc(e.detail)}</td></tr>`}).join("");
+  $("card").innerHTML=`
+    <div class="top"><h2>Corner ${c.n}: ${esc(c.team)} v ${esc(c.opponent)}</h2>
+      <div class="meta">${esc(c.competition)} ${esc(c.season)} · ${esc(c.date)} · period ${c.period}, ${c.minute}:${String(c.second).padStart(2,"0")} · ${c.is_home?"home":"away"} · sample stratum: ${esc(c.stratum)}</div></div>
+    <div class="grid">
+      <div><div class="pitch">${pitchSVG(c)}</div>
+        <div class="legend"><span><i style="background:#fff;border:1px solid var(--mute)"></i>kick</span><span><i style="background:#ffd84d"></i>pass end (zone highlighted)</span><span><i style="border:2px solid #7fb0ff"></i>first contact, attacker</span><span><i style="border:2px solid #ff8a80"></i>first contact, defender</span><span>× shot (gold = goal)</span><span>GM goalmouth · PS penalty spot</span></div></div>
+      <div>${FIELDS.map(f=>`<div class="field"><div><div class="fname">${f.name}</div><div class="fval">${esc(f.val(c))}</div></div>
+          <div class="btns" role="group" aria-label="${f.name}">${[["ok","✓","Right"],["wrong","✗","Wrong"],["unsure","?","Unsure"]].map(([v,s,l])=>`<button type="button" data-f="${f.k}" data-v="${v}" class="${r.fields[f.k]===v?"on":""}" aria-pressed="${r.fields[f.k]===v}" title="${l}" aria-label="${l}">${s}</button>`).join("")}</div>
+          <div class="fhint">${esc(f.hint(c))}</div></div>`).join("")}
+        <label for="noteBox" class="sub">Note (what is wrong, or why unsure)</label>
+        <textarea id="noteBox" placeholder="e.g. first contact is the keeper's punch, not the clearance">${esc(r.note||"")}</textarea>
+        <div class="nav"><button type="button" id="prev">← Previous</button><button type="button" class="primary" id="next">Next unchecked →</button><button type="button" id="copy">Copy results</button></div>
+      </div>
+    </div>
+    <div class="log"><h2 style="font-size:20px;margin-bottom:6px">Event log, kick to +25 s</h2>
+      <div class="scroll"><table class="stack"><thead><tr><th>+s</th><th>Side</th><th>Event</th><th>Player</th><th>Raw location</th><th>Possession</th><th>Details</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
+  renderStrip();
+}
+
+let noteTimer=null,writing=Promise.resolve();
+async function persist(n){
+  saveLocal();
+  if(!db||!dbOk){setStatus("Saved in this browser only");return}
+  const body={n,corner_id:corners.find(c=>c.n===n).corner_id,fields:checks[n].fields,note:checks[n].note||"",updated:new Date().toISOString()};
+  writing=writing.then(()=>db.collection("checks").doc("c"+String(n).padStart(3,"0")).set(body))
+    .then(()=>setStatus("Saved"))
+    .catch(e=>{setStatus(e&&e.code==="invalid_argument"?"Saving not allowed for this viewer; kept in this browser":"Could not save just now; kept in this browser");});
+}
+function mark(f,v){
+  const n=corners[cur].n;checks[n]=checks[n]||{fields:{},note:""};
+  checks[n].fields={...checks[n].fields,[f]:checks[n].fields[f]===v?undefined:v};
+  Object.keys(checks[n].fields).forEach(k=>checks[n].fields[k]===undefined&&delete checks[n].fields[k]);
+  renderCard();persist(n);
+}
+function go(i){cur=Math.max(0,Math.min(corners.length-1,i));renderCard();try{history.replaceState(null,"","#c"+corners[cur].n)}catch(e){}}
+function nextUnchecked(){for(let k=1;k<=corners.length;k++){const i=(cur+k)%corners.length;if(!isDone(corners[i]))return go(i)}go(cur+1)}
+
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.f)mark(b.dataset.f,b.dataset.v);
+  else if(b.dataset.i)go(+b.dataset.i);
+  else if(b.id==="prev")go(cur-1);
+  else if(b.id==="next")nextUnchecked();
+  else if(b.id==="copy"){navigator.clipboard.writeText(JSON.stringify(checks)).then(()=>{b.textContent="Copied"},()=>{b.textContent="Copy failed"})}
+});
+document.addEventListener("input",e=>{
+  if(e.target.id!=="noteBox")return;
+  const n=corners[cur].n;checks[n]=checks[n]||{fields:{},note:""};checks[n].note=e.target.value;
+  clearTimeout(noteTimer);noteTimer=setTimeout(()=>persist(n),700);
+});
+document.addEventListener("keydown",e=>{
+  if(e.target.tagName==="TEXTAREA")return;
+  if(e.key==="ArrowRight")go(cur+1);else if(e.key==="ArrowLeft")go(cur-1);
+});
+
+fetch("check_data.json").then(r=>r.json()).then(d=>{
+  corners=d;checks=loadLocal();
+  const h=(location.hash.match(/^#c(\d+)$/)||[])[1];
+  cur=h?Math.max(0,corners.findIndex(c=>c.n===+h)):0;
+  renderCard();
+}).catch(()=>{$("card").innerHTML='<p class="sub">The corner data could not be loaded.</p>'});
+
+const waitForClaude=()=>new Promise(res=>{let t=0;const tick=()=>{if(window.claude&&window.claude.use)return res(window.claude.use("db"));if((t+=200)>6000)return res(null);setTimeout(tick,200)};tick()});
+waitForClaude().then(d=>{
+  db=d;
+  if(!db){setStatus("Saving to this browser only");return}
+  const timer=setTimeout(()=>setStatus("Waiting for saved marks…"),10000);
+  db.collection("checks").onSnapshot(snap=>{
+    clearTimeout(timer);dbOk=true;
+    snap.docs.forEach(s=>{const v=s.data();if(v&&v.n){checks[v.n]={fields:{...(v.fields||{})},note:v.note||""}}});
+    saveLocal();
+    if(!snap.metadata.fromCache)setStatus(snap.empty?"Ready: marks save automatically":"Marks loaded: saving automatically");
+    if(corners.length){const ta=document.activeElement&&document.activeElement.id==="noteBox";if(!ta)renderCard();else renderStrip()}
+  },err=>{clearTimeout(timer);dbOk=false;setStatus("Saving to this browser only")});
+}).catch(()=>setStatus("Saving to this browser only"));
+}
+</script>
+</body>
+</html>

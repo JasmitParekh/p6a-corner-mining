@@ -237,6 +237,63 @@ def corners_for_match(ev: pd.DataFrame, match_row: dict) -> list[dict]:
     return rows
 
 
+# ---------------------------------------------------------------- 360 freeze frames
+FRAME_COUNT_COLUMNS = ["n_360_players", "n_360_attackers", "n_360_defenders",
+                       "attackers_in_box", "defenders_in_box"]
+_BOX = None
+
+
+def _box_polygon():
+    global _BOX
+    if _BOX is None:
+        from shapely.geometry import box
+        _BOX = box(BOX_X_MIN, BOX_Y_MIN, GOAL_LINE_X, BOX_Y_MAX)
+    return _BOX
+
+
+def visible_box_share(visible_area) -> float:
+    """Share (0-1) of the penalty area inside a 360 visible-area polygon.
+
+    The box is symmetric about y = 40, so the side flip does not change this.
+    """
+    if visible_area is None or len(visible_area) < 6:
+        return np.nan
+    from shapely.geometry import Polygon
+    poly = Polygon(coords.polygon_points(visible_area))
+    if not poly.is_valid:
+        poly = poly.buffer(0)
+    box_poly = _box_polygon()
+    return float(poly.intersection(box_poly).area / box_poly.area)
+
+
+def frame_features(frames: pd.DataFrame) -> pd.DataFrame:
+    """Per 360 frame (indexed by event id): player counts, box counts and box visibility.
+
+    ``teammate`` in StatsBomb 360 is relative to the event's team, i.e. the
+    corner-taking side; the corner taker (actor) counts as an attacker.
+    """
+    f = frames
+    x = f["location"].map(lambda v: v[0] if v is not None else np.nan)
+    y = f["location"].map(lambda v: v[1] if v is not None else np.nan)
+    in_box = (x >= BOX_X_MIN) & (x <= GOAL_LINE_X) & (y >= BOX_Y_MIN) & (y <= BOX_Y_MAX)
+    att = f["teammate"].astype(bool)
+    keeper = f["keeper"].fillna(False).astype(bool)
+    d = pd.DataFrame({"id": f["id"], "att": att, "def": ~att, "att_box": att & in_box,
+                      "def_box": ~att & in_box, "def_keeper": ~att & keeper})
+    g = d.groupby("id")
+    out = pd.DataFrame({
+        "n_360_players": g.size(),
+        "n_360_attackers": g["att"].sum(),
+        "n_360_defenders": g["def"].sum(),
+        "attackers_in_box": g["att_box"].sum(),
+        "defenders_in_box": g["def_box"].sum(),
+        "defending_keeper_visible": g["def_keeper"].any(),
+    })
+    first_area = f.groupby("id")["visible_area"].first()
+    out["visible_box_share"] = first_area.map(visible_box_share).round(4)
+    return out
+
+
 # Columns the corner builder reads (keeps memory low on full league seasons).
 EVENT_COLUMNS = [
     "id", "index", "period", "timestamp", "minute", "second", "type", "team", "team_id",
@@ -267,11 +324,15 @@ def build_corner_table(events_by_match, matches: pd.DataFrame, frames: pd.DataFr
     table["fc_won"] = table["fc_won"].astype("boolean")   # missing when nobody touched the ball
 
     if frames is not None and len(frames):
-        n = frames.groupby("id").size().rename("n_360_players")
-        table = table.merge(n, left_on="corner_id", right_index=True, how="left")
+        corner_frames = frames[frames["id"].isin(set(table["corner_id"]))]   # only corners, not every event
+        table = table.merge(frame_features(corner_frames), left_on="corner_id", right_index=True, how="left")
         table["has_360"] = table["n_360_players"].notna()
-        table["n_360_players"] = table["n_360_players"].fillna(0).astype(int)
+        for col in FRAME_COUNT_COLUMNS:
+            table[col] = table[col].fillna(0).astype(int)
     else:
         table["has_360"] = False
-        table["n_360_players"] = 0
+        for col in FRAME_COUNT_COLUMNS:
+            table[col] = 0
+        table["visible_box_share"] = np.nan
+        table["defending_keeper_visible"] = pd.NA
     return table
