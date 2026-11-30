@@ -54,7 +54,7 @@ The full corpus is about **2.4 GB** on disk (1.9 GB events, 0.4 GB 360 frames) a
 Then build the corner table and the audit (Step 3), about 5 minutes together:
 
 ```bash
-python scripts/build_corner_table.py     # -> data/processed/corners_v1.parquet (38,799 corners)
+python scripts/build_corner_table.py     # -> data/processed/corners_v2.parquet (38,799 corners, frozen)
 python scripts/build_audit.py            # -> outputs/audit/*.csv and outputs/audit/AUDIT.md
 ```
 
@@ -65,7 +65,11 @@ Manual check of 100 corners (EC1):
 ```bash
 python scripts/draw_check_sample.py      # -> outputs/manual_check/check_sample.csv (stratified, fixed seed)
 python scripts/make_check_viewer.py      # -> outputs/manual_check/viewer/ (page + data for checking)
+python scripts/independent_check.py      # independent re-implementation, compared with the table
+python scripts/summarise_check.py        # -> outputs/manual_check/RESULTS.md
 ```
+
+Result: 1 of 600 checked values wrong (corner 27, a foul recorded as "out of play"), fixed in v2.
 
 Known gaps in the StatsBomb data (recorded in the manifest, not errors in our code):
 

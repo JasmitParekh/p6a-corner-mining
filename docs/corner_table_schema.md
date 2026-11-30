@@ -5,8 +5,8 @@ One row per corner kick. Built by `p6a.corners.build_corner_table`.
 | Version | File | Status |
 |---|---|---|
 | v0 (sample) | `data/processed/corners_sample.parquet` | Euro 2024 + Premier League 2015/16 (superseded). |
-| v1 | `data/processed/corners_v1.parquet` | Full corpus, 38,799 corners, with 360 frame features. **Current.** |
-| v2 | `data/processed/corners_v2.parquet` | After the 100-corner manual check, frozen **Nov 29**. No column changes after this. |
+| v1 | `data/processed/corners_v1.parquet` | Full corpus, 38,799 corners, with 360 frame features (superseded). |
+| v2 | `data/processed/corners_v2.parquet` | After the 100-corner manual check: adds `stoppage`. **Frozen Nov 30, git tag `v2`. All results use this.** |
 
 **The column names below are the contract.** Write your code against these names and it will run on v1 and v2 unchanged. If you need a new column, ask Jasmit before Nov 25.
 
@@ -52,7 +52,8 @@ The first on-ball event after the corner pass (same for every outcome rule).
 
 | Column | Type | Meaning |
 |---|---|---|
-| `fc_type` | str | Event type of the first contact (Ball Receipt*, Clearance, Goal Keeper, ...), or `out_of_play` if the pass went out / offside, or missing if none was found. |
+| `fc_type` | str | Event type of the first contact (Ball Receipt*, Clearance, Goal Keeper, ...); `out_of_play` if the pass went out or was offside; `stoppage` if play was stopped or restarted before anyone touched the ball; missing if none was found. |
+| `stoppage_detail` | str | For `stoppage`: what stopped play and by which side, e.g. `Foul Committed|attacking`, `restart Free Kick|defending`. |
 | `fc_team` | str | `attacking` or `defending`. |
 | `fc_won` | nullable bool | True if the attacking team got first contact. Missing for `out_of_play`. |
 | `fc_x`, `fc_y` | float | Location of the first contact in the normalised frame. |
@@ -105,7 +106,7 @@ From the freeze frame of the corner kick (missing or 0 when there is none).
 
 **Time-window chains (5 s, 10 s, 15 s).** Events in the same period after the kick, within the window, stopping at the first event where the defending team has possession (`possession_team` changes to the opponent). **Full possession:** all events with the corner's possession number.
 
-**First contact** skips non-ball events (pressure, fouls, ...), failed ball receipts, and the losing side of an aerial duel.
+**First contact** skips non-ball events (pressure, substitutions, ...), failed ball receipts, and the losing side of an aerial duel. If play stops before any touch (a foul without advantage, offside, end of half) or the next event restarts play (free kick, throw-in, goal kick), it is `stoppage`. The pass outcome *Unknown* is not treated as out of play: 93% of such corners end in a foul (found in the manual check, corner 27).
 
 ## Sample numbers (v0, for checking your code)
 

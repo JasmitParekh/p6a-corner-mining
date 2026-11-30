@@ -1,0 +1,7 @@
+field,checked,first_pass_ok,first_pass_wrong,first_pass_unsure,errors_after_review
+delivery_category,100,99,0,1,0
+end_zone,100,100,0,0,0
+first_contact,100,98,1,1,1
+shots_10s,100,100,0,0,0
+xg_10s,100,100,0,0,0
+goal_10s,100,100,0,0,0
