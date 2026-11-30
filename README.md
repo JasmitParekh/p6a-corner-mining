@@ -54,7 +54,7 @@ The full corpus is about **2.4 GB** on disk (1.9 GB events, 0.4 GB 360 frames) a
 Then build the corner table and the audit (Step 3), about 5 minutes together:
 
 ```bash
-python scripts/build_corner_table.py     # -> data/processed/corners_v2.parquet (38,799 corners, frozen)
+python scripts/build_corner_table.py     # -> data/processed/corners_v2.parquet (38,799 corners, frozen; commit 9be9c0c)
 python scripts/build_audit.py            # -> outputs/audit/*.csv and outputs/audit/AUDIT.md
 ```
 
@@ -84,6 +84,15 @@ Known gaps in the StatsBomb data (recorded in the manifest, not errors in our co
 its group (`full_league`, `single_club` or `tournament`, worked out from the match list),
 whether it has 360 data, and how many files are on disk.
 
+## Statistics (EC2)
+
+```bash
+python scripts/run_stats.py              # team tests, intervals, signatures -> outputs/stats/SUMMARY.md
+python scripts/run_calibration.py        # 500 null seasons + power, about 15 minutes
+python scripts/run_sensitivity.py        # 5 s / 10 s / 15 s / full-possession comparison
+python scripts/run_shrinkage_eval.py     # empirical-Bayes extension, out-of-sample check
+```
+
 ## Layout
 
 ```
@@ -100,6 +109,7 @@ src/p6a/           shared code
   download.py      download and load StatsBomb open data
   catalog.py       competition-season groups (full league / single club / tournament)
   audit.py         EC1 data completeness audit tables
+  stats.py         EC2 intervals, GEE and permutation tests, BH, split-half signatures, shrinkage
   corners.py       corner table: delivery category, end zone, first contact, outcomes
 tests/             pytest
 ```

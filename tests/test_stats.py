@@ -1,0 +1,37 @@
+import numpy as np
+import pandas as pd
+
+from p6a import stats
+
+
+def test_bh_matches_hand_calculation_and_skips_nan():
+    p = np.array([0.01, 0.04, 0.03, 0.20, np.nan])
+    q, rej = stats.benjamini_hochberg(p, q=0.10)
+    # m = 4 valid tests: sorted 0.01, 0.03, 0.04, 0.20 -> 0.04, 0.0533, 0.0533, 0.20
+    assert np.allclose(q[:4], [0.04, 0.0533333, 0.0533333, 0.20])
+    assert np.isnan(q[4]) and not rej[4]
+    assert rej.tolist() == [True, True, True, False, False]
+
+
+def test_wilson_known_value():
+    lo, hi = stats.wilson(1, 100)
+    assert abs(lo - 0.0018) < 1e-3 and abs(hi - 0.0545) < 1e-3
+
+
+def test_bootstrap_and_permutation_find_a_planted_effect():
+    rng = np.random.default_rng(1)
+    rows = []
+    for m in range(200):
+        home, away = rng.choice(6, 2, replace=False)
+        for team, opp, is_home in ((home, away, True), (away, home, False)):
+            for _ in range(5):
+                p = 0.6 if team == 0 else 0.3
+                rows.append({"match_id": m, "team": f"T{team}", "team_id": team, "opponent": f"T{opp}",
+                             "is_home": is_home, "y": float(rng.random() < p)})
+    d = pd.DataFrame(rows)
+    boot = stats.match_bootstrap(d, n_boot=500, seed=0).set_index("team")
+    assert boot.loc["T0", "boot_lo"] > 0                      # planted team clearly above the league
+    perm = stats.permutation_test(d, n_perm=300, seed=0).set_index("team")
+    assert perm.loc["T0", "p_perm"] < 0.01
+    gee = stats.gee_team_effects(d, stats.METRIC_BY_NAME["shot_10s"]).set_index("team")
+    assert gee.loc["T0", "p_gee"] < 0.001 and gee.loc["T0", "beta"] > 0
