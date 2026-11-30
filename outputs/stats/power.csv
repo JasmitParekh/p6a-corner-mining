@@ -1,0 +1,25 @@
+case,metric,team,team_corners,odds_ratio,n_sims,power_bh,power_p05
+Premier League 2015/2016,shot_10s,Everton,218,1.25,200,0.105,0.3
+Premier League 2015/2016,shot_10s,Everton,218,1.5,200,0.46,0.775
+Premier League 2015/2016,shot_10s,Everton,218,2.0,200,0.995,1.0
+Premier League 2015/2016,first_contact_won,Crystal Palace,205,1.25,200,0.08,0.28
+Premier League 2015/2016,first_contact_won,Crystal Palace,205,1.5,200,0.46,0.73
+Premier League 2015/2016,first_contact_won,Crystal Palace,205,2.0,200,0.925,1.0
+La Liga 2015/2016,shot_10s,Valencia,185,1.25,200,0.075,0.255
+La Liga 2015/2016,shot_10s,Valencia,185,1.5,200,0.365,0.66
+La Liga 2015/2016,shot_10s,Valencia,185,2.0,200,0.92,0.985
+La Liga 2015/2016,first_contact_won,RC Deportivo La Coruña,177,1.25,200,0.1,0.265
+La Liga 2015/2016,first_contact_won,RC Deportivo La Coruña,177,1.5,200,0.35,0.645
+La Liga 2015/2016,first_contact_won,RC Deportivo La Coruña,177,2.0,200,0.92,0.985
+FA Women's Super League 2023/2024,shot_10s,Leicester City WFC,98,1.25,200,0.045,0.16
+FA Women's Super League 2023/2024,shot_10s,Leicester City WFC,98,1.5,200,0.17,0.385
+FA Women's Super League 2023/2024,shot_10s,Leicester City WFC,98,2.0,200,0.61,0.76
+FA Women's Super League 2023/2024,first_contact_won,Leicester City WFC,96,1.25,200,0.04,0.13
+FA Women's Super League 2023/2024,first_contact_won,Leicester City WFC,96,1.5,200,0.16,0.37
+FA Women's Super League 2023/2024,first_contact_won,Leicester City WFC,96,2.0,200,0.62,0.805
+NWSL 2023,shot_10s,North Carolina Courage,99,1.25,200,0.07,0.21
+NWSL 2023,shot_10s,North Carolina Courage,99,1.5,200,0.185,0.365
+NWSL 2023,shot_10s,North Carolina Courage,99,2.0,200,0.645,0.845
+NWSL 2023,first_contact_won,North Carolina Courage,96,1.25,200,0.06,0.175
+NWSL 2023,first_contact_won,North Carolina Courage,96,1.5,200,0.21,0.455
+NWSL 2023,first_contact_won,North Carolina Courage,96,2.0,200,0.655,0.85
