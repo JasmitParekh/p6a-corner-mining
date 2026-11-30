@@ -1,6 +1,6 @@
 # Data completeness audit (EC1)
 
-Generated 2026-11-28 by `scripts/build_audit.py` from `data/processed/corners_v1.parquet`.
+Generated 2026-11-30 by `scripts/build_audit.py` from `data/processed/corners_v2.parquet`.
 
 **80 competition-seasons, 3,961 matches, 38,799 corners, 2,468 with a 360 frame.**
 

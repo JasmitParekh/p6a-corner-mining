@@ -59,3 +59,50 @@ def test_frame_features_counts():
     f = frame_features(fr).loc["c1"]
     assert (f.n_360_attackers, f.n_360_defenders, f.attackers_in_box, f.defenders_in_box) == (2, 2, 1, 2)
     assert bool(f.defending_keeper_visible) and f.visible_box_share == 1.0
+
+
+def _match(events):
+    import pandas as pd
+    rows = []
+    for k, (t, team, etype, extra) in enumerate(events):
+        r = {"id": f"e{k}", "index": k, "period": 1, "timestamp": f"00:10:{t:06.3f}", "minute": 10,
+             "second": int(t), "type": etype, "team": "A" if team == 1 else "B", "team_id": team,
+             "possession": 5, "possession_team_id": 1, "location": [110.0, 40.0], "match_id": 1}
+        r.update(extra)
+        rows.append(r)
+    return pd.DataFrame(rows)
+
+
+CORNER = {"pass_type": "Corner", "location": [120.0, 0.1], "pass_end_location": [114.0, 38.0],
+          "pass_length": 38.0, "pass_height": "High Pass", "pass_technique": "Inswinging"}
+MATCH_ROW = {"competition_id": 1, "season_id": 1, "home_team": "A", "away_team": "B",
+             "home_team_id": 1, "away_team_id": 2}
+
+
+def test_foul_before_touch_is_stoppage_even_with_unknown_outcome():
+    from p6a.corners import corners_for_match
+    ev = _match([(0, 1, "Pass", {**CORNER, "pass_outcome": "Unknown"}),
+                 (2, 1, "Ball Receipt*", {"ball_receipt_outcome": "Incomplete"}),
+                 (2, 1, "Foul Committed", {}), (2, 2, "Foul Won", {}),
+                 (30, 2, "Pass", {"pass_type": "Free Kick"})])
+    row = corners_for_match(ev, MATCH_ROW)[0]
+    assert row["fc_type"] == "stoppage" and row["stoppage_detail"] == "Foul Committed|attacking"
+    assert row["fc_won"] is None
+
+
+def test_foul_with_advantage_does_not_stop_play():
+    from p6a.corners import corners_for_match
+    ev = _match([(0, 1, "Pass", CORNER),
+                 (1.5, 1, "Foul Committed", {"foul_committed_advantage": True}),
+                 (1.5, 2, "Foul Won", {"foul_won_advantage": True}),
+                 (1.8, 2, "Clearance", {})])
+    row = corners_for_match(ev, MATCH_ROW)[0]
+    assert (row["fc_type"], row["fc_team"]) == ("Clearance", "defending")
+
+
+def test_restart_pass_is_stoppage_not_first_contact():
+    from p6a.corners import corners_for_match
+    ev = _match([(0, 1, "Pass", {**CORNER, "pass_outcome": "Incomplete"}),
+                 (25, 2, "Pass", {"pass_type": "Free Kick"})])
+    row = corners_for_match(ev, MATCH_ROW)[0]
+    assert row["fc_type"] == "stoppage" and row["stoppage_detail"] == "restart Free Kick|defending"

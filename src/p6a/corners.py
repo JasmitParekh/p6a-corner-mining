@@ -35,7 +35,17 @@ ON_BALL_TYPES = {
     "Own Goal Against", "Own Goal For",
 }
 # Corner-pass outcomes after which nobody touches the ball in play.
-DEAD_BALL_OUTCOMES = {"Out", "Pass Offside", "Unknown", "Injury Clearance"}
+# Corner-pass outcomes after which the ball is dead. "Unknown" is NOT one of them:
+# in the manual check (corner 27) and on the full data, 93% of "Unknown" corners
+# are followed by a foul, not by the ball going out; those become "stoppage" below.
+DEAD_BALL_OUTCOMES = {"Out", "Pass Offside", "Injury Clearance"}
+# Play stops before anyone touches the ball.
+# A foul where the referee plays advantage does not stop play and is skipped.
+# ("Injury Stoppage" and "Bad Behaviour" are not here: StatsBomb logs them while play
+# can still be running, e.g. a keeper catching the ball two seconds later.)
+STOPPAGE_TYPES = {"Foul Committed", "Foul Won", "Offside", "Half End", "Referee Ball-Drop"}
+# A pass of one of these types restarts play, so the ball was dead before it.
+RESTART_PASS_TYPES = {"Free Kick", "Throw-in", "Goal Kick", "Corner", "Kick Off"}
 
 TECHNIQUE_MAP = {"Inswinging": "in_swinging", "Outswinging": "out_swinging", "Straight": "straight"}
 
@@ -116,11 +126,22 @@ def _col(ev: pd.DataFrame, name: str) -> np.ndarray:
 
 
 def _first_contact(a: dict, pos: np.ndarray, attacking_team: int, pass_outcome, flip: bool, t0: float) -> dict:
-    empty = {"fc_type": None, "fc_team": None, "fc_won": None, "fc_x": np.nan, "fc_y": np.nan, "fc_delay_s": np.nan}
+    empty = {"fc_type": None, "fc_team": None, "fc_won": None, "fc_x": np.nan, "fc_y": np.nan,
+             "fc_delay_s": np.nan, "stoppage_detail": None}
     if not _missing(pass_outcome) and pass_outcome in DEAD_BALL_OUTCOMES:
         return {**empty, "fc_type": "out_of_play"}
     for j in pos:
         etype = a["type"][j]
+        side = "attacking" if a["team_id"][j] == attacking_team else "defending"
+        if etype in ("Foul Committed", "Foul Won") and a["advantage"][j]:
+            continue                              # advantage played: the game goes on
+        if etype in STOPPAGE_TYPES:
+            # e.g. "Foul Committed|attacking": an attacker fouled before anyone touched the ball
+            return {**empty, "fc_type": "stoppage", "stoppage_detail": f"{etype}|{side}",
+                    "fc_delay_s": a["t_s"][j] - t0}
+        if etype == "Pass" and a["pass_type"][j] in RESTART_PASS_TYPES:
+            return {**empty, "fc_type": "stoppage", "stoppage_detail": f"restart {a['pass_type'][j]}|{side}",
+                    "fc_delay_s": a["t_s"][j] - t0}
         if etype not in ON_BALL_TYPES:
             continue
         if etype == "Ball Receipt*" and a["ball_receipt_outcome"][j] is not None:
@@ -164,12 +185,17 @@ def _window_chain(a: dict, pos: np.ndarray, attacking_team: int, seconds: float,
 def corners_for_match(ev: pd.DataFrame, match_row: dict) -> list[dict]:
     ev = ev.sort_values("index").reset_index(drop=True)
     a = {name: _col(ev, name) for name in
-         ["type", "location", "ball_receipt_outcome", "duel_type", "shot_outcome"]}
+         ["type", "location", "ball_receipt_outcome", "duel_type", "shot_outcome", "pass_type"]}
     # Teams are compared by id: StatsBomb sometimes spells one team two ways
     # (e.g. "Aston Villa" and "Aston Villa W", both id 2647).
     a["team_id"] = ev["team_id"].to_numpy()
     a["possession_team_id"] = ev["possession_team_id"].to_numpy()
     a["t_s"] = ev["timestamp"].map(timestamp_to_seconds).to_numpy(dtype=float)
+    adv = np.zeros(len(ev), dtype=bool)
+    for col in ("foul_committed_advantage", "foul_won_advantage"):
+        if col in ev:
+            adv |= ev[col].astype(object).map(lambda v: v is True or v == "True").to_numpy(dtype=bool)
+    a["advantage"] = adv
     a["period"] = ev["period"].to_numpy()
     a["possession"] = ev["possession"].to_numpy()
     a["xg"] = pd.to_numeric(ev["shot_statsbomb_xg"], errors="coerce").to_numpy(dtype=float) \
@@ -301,6 +327,7 @@ EVENT_COLUMNS = [
     "pass_end_location", "pass_length", "pass_height", "pass_body_part",
     "pass_technique", "pass_outcome", "pass_recipient", "ball_receipt_outcome",
     "duel_type", "shot_outcome", "shot_statsbomb_xg",
+    "foul_committed_advantage", "foul_won_advantage",
 ]
 
 

@@ -1,0 +1,101 @@
+check_no,corner_id,delivery_category_pipeline,delivery_category_independent,delivery_category_agree,end_zone_pipeline,end_zone_independent,end_zone_agree,first_contact_pipeline,first_contact_independent,first_contact_agree,shots_10s_pipeline,shots_10s_independent,shots_10s_agree,xg_10s_pipeline,xg_10s_independent,xg_10s_agree,goal_10s_pipeline,goal_10s_independent,goal_10s_agree
+1,523f7ed6-150d-47f1-90cb-2ddd449e80d7,in_swinging,in_swinging,True,penalty_spot,penalty_spot,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,2,2,True,0.743,0.743,True,True,True,True
+2,fe4f83a7-afd8-4fb3-a951-91e9e0bfd16a,out_swinging,out_swinging,True,goalmouth,goalmouth,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.407,0.407,True,True,True,True
+3,430aa5ea-7fa4-4ee3-8afd-53e51a6f45b6,out_swinging,out_swinging,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,2,2,True,0.698,0.698,True,True,True,True
+4,6bfbfdd8-c0d0-4312-88ea-dd593ea2b3e0,out_swinging,out_swinging,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.066,0.066,True,True,True,True
+5,efa92c2e-6e90-456d-bfc2-5901200f8a60,in_swinging,in_swinging,True,penalty_spot,penalty_spot,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.086,0.086,True,True,True,True
+6,bd181b72-5817-4311-8ce5-fb6ed58d9b76,unknown,unknown,True,near_post,near_post,True,Block|defending,Block|defending,True,1,1,True,0.473,0.473,True,True,True,True
+7,88a132d7-941a-4501-9a1d-f40fcb09032d,unknown,unknown,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,1,1,True,0.146,0.146,True,True,True,True
+8,0967a073-9104-4b53-9fe3-55d9ccaf475f,in_swinging,in_swinging,True,goalmouth,goalmouth,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.21,0.21,True,True,True,True
+9,988202a4-4361-4369-9958-97253518eab9,in_swinging,in_swinging,True,goalmouth,goalmouth,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,2,2,True,0.243,0.243,True,False,False,True
+10,f5b4fc8f-5e7d-43d7-b71b-7d1a9123d102,in_swinging,in_swinging,True,penalty_spot,penalty_spot,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+11,8dc0bac1-c6d6-44a1-8ae9-3bd4ab655c24,in_swinging,in_swinging,True,goalmouth,goalmouth,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+12,00d7c19a-30d6-4207-be12-b02bf1a3473f,in_swinging,in_swinging,True,short_outside,short_outside,True,out_of_play,out_of_play,True,0,0,True,0.0,0.0,True,False,False,True
+13,8816161a-9a71-48e9-8fb7-bfc3a4be47cb,in_swinging,in_swinging,True,goalmouth,goalmouth,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+14,492acb54-d87c-4b05-83c9-d7e781d54c8e,in_swinging,in_swinging,True,goalmouth,goalmouth,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+15,4fceadcf-5c40-4d8e-991c-8bc364d05b28,in_swinging,in_swinging,True,goalmouth,goalmouth,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+16,bd2498f4-8b69-4fcd-a931-81d0ed8216e9,in_swinging,in_swinging,True,goalmouth,goalmouth,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+17,257e8e23-9ce3-4610-b738-2a5cd1f5c1cf,in_swinging,in_swinging,True,far_post,far_post,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+18,5370b858-6d3b-4a3b-be98-3e2ee10e3204,in_swinging,in_swinging,True,penalty_spot,penalty_spot,True,Block|defending,Block|defending,True,0,0,True,0.0,0.0,True,False,False,True
+19,aa739504-1ddc-4218-a654-2773cd0cc69c,in_swinging,in_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+20,e336c956-29ff-4d1f-aa5c-28f9b78d5847,in_swinging,in_swinging,True,penalty_spot,penalty_spot,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+21,651704a7-ea65-4609-a492-aa4564e2f70f,in_swinging,in_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+22,9359fa31-f8bc-4531-a0e8-55585a45a0d3,in_swinging,in_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+23,46c23117-2c75-4db1-afda-f2f1bc9f6208,in_swinging,in_swinging,True,penalty_spot,penalty_spot,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.116,0.116,True,False,False,True
+24,c23ffe04-3611-4c6a-8ac1-06ab9c9f4c52,in_swinging,in_swinging,True,goalmouth,goalmouth,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+25,3f1e2890-ec84-4771-aa27-01b06c715e9a,in_swinging,in_swinging,True,near_post,near_post,True,Interception|defending,Interception|defending,True,0,0,True,0.0,0.0,True,False,False,True
+26,27bad6aa-4bef-445c-ac38-b320f7be50fd,in_swinging,in_swinging,True,far_post,far_post,True,Clearance|defending,Clearance|defending,True,1,1,True,0.057,0.057,True,False,False,True
+27,d52dbce7-9536-4e69-a0e1-b9f7c5f781bb,in_swinging,in_swinging,True,goalmouth,goalmouth,True,stoppage,stoppage,True,0,0,True,0.0,0.0,True,False,False,True
+28,5cfc708f-662d-4fda-aa37-c62a8f4416d1,in_swinging,in_swinging,True,far_post,far_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+29,e8af27e4-9127-4a7a-a833-a18654568aa6,in_swinging,in_swinging,True,far_post,far_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.084,0.084,True,False,False,True
+30,1a590f0a-81b2-42ae-9699-dd8afcc859a9,in_swinging,in_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+31,5c8218cf-7e1b-4f9e-a35a-16e48ef31446,in_swinging,in_swinging,True,goalmouth,goalmouth,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+32,198742d4-c1c6-4620-8640-6987dc489271,in_swinging,in_swinging,True,goalmouth,goalmouth,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+33,63886273-a6a7-4a47-b38f-3edeb160fc03,in_swinging,in_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,1,1,True,0.045,0.045,True,False,False,True
+34,e32d7d75-5f1e-4942-92b1-a7833eebb04b,in_swinging,in_swinging,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.133,0.133,True,False,False,True
+35,20a50eb4-08e0-4447-afcd-6bf8670bf8a8,out_swinging,out_swinging,True,far_post,far_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+36,71efeab6-e55f-4dcb-9e65-584e5bec53eb,out_swinging,out_swinging,True,penalty_spot,penalty_spot,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.081,0.081,True,False,False,True
+37,f56de2e8-602f-46ea-ac3c-d6c594c3143e,out_swinging,out_swinging,True,penalty_spot,penalty_spot,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+38,d2f00d09-c62b-47ab-8494-a5835e4d6fc0,out_swinging,out_swinging,True,penalty_spot,penalty_spot,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+39,1a06fce1-2df3-48e5-99e1-a4c6a94033ea,out_swinging,out_swinging,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+40,7b064500-dcf7-4644-8525-54fac64a953c,out_swinging,out_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+41,03ade821-099b-47a1-a772-b30bee37ee21,out_swinging,out_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+42,164a22fd-c944-495a-b0e1-1c686a780ed9,out_swinging,out_swinging,True,far_post,far_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.034,0.034,True,False,False,True
+43,c87e126b-f946-4f42-807a-0bf4204d1150,out_swinging,out_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+44,a1906c2d-e20d-4e37-9954-a1431a88b9d4,out_swinging,out_swinging,True,goalmouth,goalmouth,True,out_of_play,out_of_play,True,0,0,True,0.0,0.0,True,False,False,True
+45,88fe1a6a-93fa-4ca7-938b-a736280dade6,out_swinging,out_swinging,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.018,0.018,True,False,False,True
+46,aaa2ab01-42d5-44f0-aeea-33932e04857b,out_swinging,out_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+47,0976eef7-5314-4368-aa24-309f4b6c5589,out_swinging,out_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+48,a065860d-29f4-4fab-8f27-09a18cf88ba1,out_swinging,out_swinging,True,penalty_spot,penalty_spot,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+49,f71ac8d9-5b5a-4a7f-98f2-2c21f4baa660,out_swinging,out_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,1,1,True,0.024,0.024,True,False,False,True
+50,d7fd9743-08ef-40b4-8040-cb2e1a768c04,out_swinging,out_swinging,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.017,0.017,True,False,False,True
+51,6632ffbb-b1f5-422f-a435-6b973f235081,out_swinging,out_swinging,True,goalmouth,goalmouth,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+52,d998ef81-7440-4a5c-9a22-679ed3bfe958,out_swinging,out_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+53,d57d0010-3725-4e9b-b1df-c23ffee8848f,out_swinging,out_swinging,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+54,336f0532-2597-4441-8378-c53e3aa87ace,out_swinging,out_swinging,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+55,25a62602-6c6b-4c93-bf93-a781fc0e7e27,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+56,9ef5bdc3-5538-4890-b14f-8b0676d4b296,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+57,67197dda-9909-4ff7-893d-5b37726fe6c2,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.021,0.021,True,False,False,True
+58,296f0f3e-bc3c-4eeb-8819-1a315bb37ee0,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+59,1a23076a-5b27-4a34-a3bd-ff660613a534,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+60,57d7db5c-ea40-465a-8af6-106b79d6d216,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+61,6901c89b-c04a-4a3b-a85d-b66b88035042,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+62,3c1b270f-3e54-4bc3-9b04-b19716e4cb54,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+63,cd4e427b-47cc-4b8e-855b-a4f32a61b0b5,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.018,0.018,True,False,False,True
+64,f387b3ff-0654-451f-ac1a-1a8466094cb2,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+65,a197f7a5-475b-4615-ab0d-4f844fb4d393,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.01,0.01,True,False,False,True
+66,c5d66b05-f9d9-4499-bb65-3bf0925d7706,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+67,7c07f043-dd86-4267-8f51-f8f6a71dedda,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+68,e57904e6-e8e1-4490-9d8f-5680b4457fd5,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.105,0.105,True,False,False,True
+69,c4e51f44-02d8-46b1-bc54-c76313e40d19,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+70,575da9c8-7386-4d8c-81ac-59b6fb8a50f3,short,short,True,short_outside,short_outside,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+71,777d0280-573a-466d-b17b-ed492cb78ca9,straight,straight,True,goalmouth,goalmouth,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+72,41c176d5-e285-4e90-9753-0b1452966d1b,straight,straight,True,top_of_box,top_of_box,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,2,2,True,0.111,0.111,True,False,False,True
+73,ac3aa459-3410-4496-842e-7f023f014e45,straight,straight,True,goalmouth,goalmouth,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+74,696b590b-555d-4192-9966-e94ec71bce8e,straight,straight,True,penalty_spot,penalty_spot,True,Clearance|defending,Clearance|defending,True,2,2,True,0.106,0.106,True,False,False,True
+75,5bf6e6ad-0bd4-493e-9e0f-d2dcb0438ebc,straight,straight,True,top_of_box,top_of_box,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+76,44a652a4-ac3a-46b5-bd70-73e01218e24b,straight,straight,True,top_of_box,top_of_box,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.268,0.268,True,False,False,True
+77,c410b4f8-47b0-4bda-a6e7-4118d4c7f5ab,straight,straight,True,short_outside,short_outside,True,Ball Recovery|defending,Ball Recovery|defending,True,0,0,True,0.0,0.0,True,False,False,True
+78,29b29032-6f41-4542-900d-6e563fc8e2cf,straight,straight,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+79,906d8c5d-0524-4401-9f47-bae11b1dfc96,straight,straight,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.041,0.041,True,False,False,True
+80,f08e8aad-dd1c-4c9e-893a-e2c8dd30ba44,straight,straight,True,penalty_spot,penalty_spot,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+81,abbf7d3d-483c-49a7-aa73-a8858e0bb87c,straight,straight,True,goalmouth,goalmouth,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+82,dd014368-0350-4221-af05-ffc0d892276b,straight,straight,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+83,01e6eb61-9919-45ce-ab19-3068c5818c7b,driven_ground,driven_ground,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.063,0.063,True,False,False,True
+84,e4a20c7f-5f48-4730-855c-23b438f73b8a,driven_ground,driven_ground,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+85,886e630c-7eea-4ece-8602-90962d9e6712,driven_ground,driven_ground,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+86,1d4ccfe6-353c-4eda-8eb3-1c3135d76bea,driven_ground,driven_ground,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+87,95efa570-d21a-45c9-b631-a84ad30b52e1,driven_ground,driven_ground,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+88,814af69b-403d-4bc5-925c-b44ab7bbe04d,driven_ground,driven_ground,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+89,326338f4-1d54-4239-8bbe-0c16eda56a02,driven_ground,driven_ground,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+90,2ae0a6bd-fd7b-404e-afae-dd45043b48df,driven_ground,driven_ground,True,top_of_box,top_of_box,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.061,0.061,True,True,True,True
+91,5a101baf-3196-444e-991e-c62bc6b20919,driven_ground,driven_ground,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+92,fd85e625-c2f9-4381-8778-5502ad8fb474,driven_ground,driven_ground,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+93,585f8b88-a6e1-4abe-812e-cb1d10ae4210,unknown,unknown,True,goalmouth,goalmouth,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+94,93675e82-6124-4a67-8561-c96be105918e,unknown,unknown,True,goalmouth,goalmouth,True,Goal Keeper|defending,Goal Keeper|defending,True,0,0,True,0.0,0.0,True,False,False,True
+95,7fd6e562-962b-489e-b6ba-2cb88e10cfc7,unknown,unknown,True,near_post,near_post,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,1,1,True,0.082,0.082,True,False,False,True
+96,314efd21-957e-422d-8d63-c2857b13b46a,unknown,unknown,True,penalty_spot,penalty_spot,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+97,26bcd716-6b17-49c9-b959-dedd2faffb2f,unknown,unknown,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+98,29f77bda-914a-4aae-9ca5-2586a127da4a,unknown,unknown,True,goalmouth,goalmouth,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
+99,b1c76b2d-8096-4f06-babe-b49da90082ce,unknown,unknown,True,penalty_spot,penalty_spot,True,Ball Receipt*|attacking,Ball Receipt*|attacking,True,0,0,True,0.0,0.0,True,False,False,True
+100,0abb89a0-b636-4bc2-a8ff-5039a51bc194,unknown,unknown,True,near_post,near_post,True,Clearance|defending,Clearance|defending,True,0,0,True,0.0,0.0,True,False,False,True
