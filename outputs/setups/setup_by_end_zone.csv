@@ -1,0 +1,5 @@
+setup,far_post,goalmouth,near_post,penalty_spot,short_outside,top_of_box
+crowded_goalmouth,0.099,0.359,0.341,0.13,0.056,0.015
+penalty_spot_pack,0.089,0.187,0.32,0.235,0.138,0.032
+spread_to_far_side,0.136,0.226,0.313,0.164,0.117,0.043
+starting_deep,0.117,0.104,0.254,0.2,0.249,0.076

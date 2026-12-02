@@ -93,6 +93,15 @@ python scripts/run_sensitivity.py        # 5 s / 10 s / 15 s / full-possession c
 python scripts/run_shrinkage_eval.py     # empirical-Bayes extension, out-of-sample check
 ```
 
+## 360 setups (EC3)
+
+```bash
+python scripts/run_setups.py             # zone counts, K-Means (k by stability), focal clubs, optimal transport
+```
+
+Results: `outputs/setups/SETUPS.md`. Uses corners whose 360 frame shows at least 80% of the penalty area
+(below that, players go missing from the frame: 12.6 counted in the box vs 15.3 above it).
+
 ## Layout
 
 ```
@@ -110,6 +119,7 @@ src/p6a/           shared code
   catalog.py       competition-season groups (full league / single club / tournament)
   audit.py         EC1 data completeness audit tables
   stats.py         EC2 intervals, GEE and permutation tests, BH, split-half signatures, shrinkage
+  setups.py        EC3 360 zone-count features and clustering helpers
   corners.py       corner table: delivery category, end zone, first contact, outcomes
 tests/             pytest
 ```

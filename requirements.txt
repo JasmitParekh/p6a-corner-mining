@@ -11,5 +11,6 @@ scipy>=1.11
 shapely>=2.0          # 360 visible-area polygons (Jayashree)
 matplotlib>=3.8
 mplsoccer>=1.2        # pitch plots
+pot>=0.9             # optimal transport (setup comparison extension)
 pytest>=8
 -e .
