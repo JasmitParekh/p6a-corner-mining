@@ -1,0 +1,5 @@
+setup,driven_ground,in_swinging,out_swinging,short,straight
+crowded_goalmouth,0.009,0.836,0.053,0.037,0.065
+penalty_spot_pack,0.017,0.414,0.409,0.105,0.055
+spread_to_far_side,0.022,0.623,0.172,0.089,0.094
+starting_deep,0.011,0.258,0.414,0.217,0.1

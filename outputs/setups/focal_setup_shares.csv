@@ -1,0 +1,33 @@
+team,season,role,setup,n_focal,share_focal,share_rest
+Bayer Leverkusen,2023/2024,attacking,crowded_goalmouth,146,0.199,0.144
+Bayer Leverkusen,2023/2024,attacking,penalty_spot_pack,146,0.308,0.314
+Bayer Leverkusen,2023/2024,attacking,spread_to_far_side,146,0.363,0.335
+Bayer Leverkusen,2023/2024,attacking,starting_deep,146,0.13,0.207
+Bayer Leverkusen,2023/2024,defending,crowded_goalmouth,95,0.021,0.144
+Bayer Leverkusen,2023/2024,defending,penalty_spot_pack,95,0.411,0.314
+Bayer Leverkusen,2023/2024,defending,spread_to_far_side,95,0.337,0.335
+Bayer Leverkusen,2023/2024,defending,starting_deep,95,0.232,0.207
+Barcelona,2020/2021,attacking,crowded_goalmouth,141,0.021,0.156
+Barcelona,2020/2021,attacking,penalty_spot_pack,141,0.454,0.309
+Barcelona,2020/2021,attacking,spread_to_far_side,141,0.27,0.347
+Barcelona,2020/2021,attacking,starting_deep,141,0.255,0.188
+Barcelona,2020/2021,defending,crowded_goalmouth,100,0.04,0.156
+Barcelona,2020/2021,defending,penalty_spot_pack,100,0.31,0.309
+Barcelona,2020/2021,defending,spread_to_far_side,100,0.23,0.347
+Barcelona,2020/2021,defending,starting_deep,100,0.42,0.188
+Paris Saint-Germain,2021/2022,attacking,spread_to_far_side,65,0.4,0.335
+Paris Saint-Germain,2021/2022,attacking,penalty_spot_pack,65,0.338,0.304
+Paris Saint-Germain,2021/2022,attacking,starting_deep,65,0.231,0.202
+Paris Saint-Germain,2021/2022,attacking,crowded_goalmouth,65,0.031,0.158
+Paris Saint-Germain,2021/2022,defending,crowded_goalmouth,57,0.018,0.158
+Paris Saint-Germain,2021/2022,defending,penalty_spot_pack,57,0.456,0.304
+Paris Saint-Germain,2021/2022,defending,spread_to_far_side,57,0.263,0.335
+Paris Saint-Germain,2021/2022,defending,starting_deep,57,0.263,0.202
+Paris Saint-Germain,2022/2023,attacking,crowded_goalmouth,79,0.013,0.158
+Paris Saint-Germain,2022/2023,attacking,penalty_spot_pack,79,0.494,0.304
+Paris Saint-Germain,2022/2023,attacking,spread_to_far_side,79,0.241,0.335
+Paris Saint-Germain,2022/2023,attacking,starting_deep,79,0.253,0.202
+Paris Saint-Germain,2022/2023,defending,spread_to_far_side,62,0.516,0.335
+Paris Saint-Germain,2022/2023,defending,penalty_spot_pack,62,0.387,0.304
+Paris Saint-Germain,2022/2023,defending,starting_deep,62,0.081,0.202
+Paris Saint-Germain,2022/2023,defending,crowded_goalmouth,62,0.016,0.158
