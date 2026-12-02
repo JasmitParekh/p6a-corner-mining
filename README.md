@@ -102,6 +102,17 @@ python scripts/run_setups.py             # zone counts, K-Means (k by stability)
 Results: `outputs/setups/SETUPS.md`. Uses corners whose 360 frame shows at least 80% of the penalty area
 (below that, players go missing from the frame: 12.6 counted in the box vs 15.3 above it).
 
+## Dossiers and app (EC4)
+
+```bash
+python scripts/make_dossier.py --examples        # Manchester City 15/16, Barcelona 20/21, Chelsea FCW 20/21
+python scripts/make_dossier.py --team "Arsenal" --competition "Premier League" --season 2015/2016
+streamlit run app/streamlit_app.py               # interactive dossier for any team, plus all signatures
+```
+
+Each dossier (`outputs/dossiers/<team>/dossier.md` and `.pdf`) covers delivery mix, where the ball ends,
+outcomes with intervals and shrunk estimates, signatures, and 360 setups where available.
+
 ## Layout
 
 ```
@@ -120,6 +131,8 @@ src/p6a/           shared code
   audit.py         EC1 data completeness audit tables
   stats.py         EC2 intervals, GEE and permutation tests, BH, split-half signatures, shrinkage
   setups.py        EC3 360 zone-count features and clustering helpers
+  dossier.py       EC4 team dossier: tables, figures, Markdown (used by the script and the app)
+app/               Streamlit app
   corners.py       corner table: delivery category, end zone, first contact, outcomes
 tests/             pytest
 ```
