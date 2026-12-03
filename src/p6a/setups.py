@@ -125,3 +125,126 @@ def describe_clusters(feats: pd.DataFrame, labels: np.ndarray) -> pd.DataFrame:
     prof["first_contact_won"] = d.groupby("cluster")["fc_won"].apply(lambda s: s.dropna().astype(float).mean())
     prof["share_short"] = d.groupby("cluster")["delivery_category"].apply(lambda s: (s == "short").mean())
     return prof.reset_index()
+
+
+# ---------------------------------------------------------------- player points (shared by every representation)
+def setup_points(corners: pd.DataFrame) -> pd.DataFrame:
+    """Normalised (x, y) of every outfield player in the usable 360 frames (taker and keepers left out).
+
+    One row per player: corner_id, x, y, attacker (bool). Zone counts, the smoothed
+    density grid and the optimal-transport distances are all computed from this table.
+    """
+    use = corners[corners["has_360"] & (corners["visible_box_share"] >= VISIBILITY_CUTOFF)]
+    rows = []
+    for (cid, sid), part in use.groupby(["competition_id", "season_id"]):
+        frames = download.load_frames(cid, sid)
+        frames = frames[frames["id"].isin(set(part["corner_id"]))]
+        flip = part.set_index("corner_id")["flipped"]
+        for loc, mate, actor, keeper, corner_id in zip(frames["location"], frames["teammate"], frames["actor"],
+                                                        frames["keeper"], frames["id"]):
+            if actor or keeper or loc is None:
+                continue
+            x, y = coords.flip_y(loc, bool(flip[corner_id]))[:2]
+            rows.append((corner_id, x, y, bool(mate)))
+    return pd.DataFrame(rows, columns=["corner_id", "x", "y", "attacker"])
+
+
+# ---------------------------------------------------------------- smoothed 2D density grid (proposal Section 3.3)
+GRID_CELL = 2.0                                   # yards
+GRID_X = np.arange(90.0, 120.0 + GRID_CELL, GRID_CELL)   # 90..120: the box and the area in front of it
+GRID_Y = np.arange(0.0, 62.0 + GRID_CELL, GRID_CELL)     # near touchline (short options) to the far box edge
+GRID_SIGMA = 2.0                                  # Gaussian smoothing, yards
+
+
+def density_grid(points: pd.DataFrame, corner_ids) -> np.ndarray:
+    """Smoothed attacker and defender densities on a 2-yard grid, one row per corner.
+
+    Each player adds a Gaussian (sigma = 2 yd) integrated over the grid cells, so a
+    row sums to about the number of players on the grid. Columns: attacker cells,
+    then defender cells.
+    """
+    from scipy.stats import norm
+    cx, cy = GRID_X, GRID_Y
+    nx, ny = len(cx) - 1, len(cy) - 1
+    idx = {c: i for i, c in enumerate(corner_ids)}
+    out = np.zeros((len(corner_ids), 2, nx, ny))
+    p = points[points["corner_id"].isin(idx)]
+    px = norm.cdf((cx[None, :] - p["x"].to_numpy()[:, None]) / GRID_SIGMA)
+    py = norm.cdf((cy[None, :] - p["y"].to_numpy()[:, None]) / GRID_SIGMA)
+    wx, wy = np.diff(px, axis=1), np.diff(py, axis=1)              # mass of each player in each cell
+    rows = p["corner_id"].map(idx).to_numpy()
+    ch = (~p["attacker"].to_numpy()).astype(int)
+    for k in range(len(p)):
+        out[rows[k], ch[k]] += np.outer(wx[k], wy[k])
+    return out.reshape(len(corner_ids), -1)
+
+
+def zone_counts_from_points(points: pd.DataFrame, corner_ids) -> np.ndarray:
+    """The 16 zone-count features from the shared point table (same as setup_features)."""
+    idx = {c: i for i, c in enumerate(corner_ids)}
+    X = np.zeros((len(corner_ids), len(FEATURES)))
+    col = {f: j for j, f in enumerate(FEATURES)}
+    for cid, x, y, att in points.itertuples(index=False):
+        if cid not in idx:
+            continue
+        z = zone_of(x, y)
+        if z is not None:
+            X[idx[cid], col[f"{'att' if att else 'def'}_{z}"]] += 1
+    return X
+
+
+# ---------------------------------------------------------------- corner-to-corner optimal transport
+def frame_ot_distances(points: pd.DataFrame, corner_ids, max_dist: float = 40.0) -> np.ndarray:
+    """Pairwise distance between freeze frames: W1(attackers) + W1(defenders), in yards.
+
+    Each side's players are an unordered point set with equal weights (sizes may
+    differ). Players are clipped to 40 yd from the goal so a far-away straggler
+    cannot dominate. Uses POT's exact solver; about 2.5 million pairs for 2,273 corners.
+    """
+    import ot
+    pts = {}
+    p = points.copy()
+    p["x"] = p["x"].clip(lower=120 - max_dist)
+    for (cid, att), g in p.groupby(["corner_id", "attacker"]):
+        pts[(cid, att)] = g[["x", "y"]].to_numpy()
+    n = len(corner_ids)
+    D = np.zeros((n, n))
+    empty = np.array([[110.0, 40.0]])                               # a frame with no player of one side
+    sets = [(pts.get((c, True), empty), pts.get((c, False), empty)) for c in corner_ids]
+    for i in range(n):
+        ai, di = sets[i]
+        wa_i, wd_i = np.full(len(ai), 1 / len(ai)), np.full(len(di), 1 / len(di))
+        for j in range(i + 1, n):
+            aj, dj = sets[j]
+            d = ot.emd2(wa_i, np.full(len(aj), 1 / len(aj)), ot.dist(ai, aj, metric="euclidean"))
+            d += ot.emd2(wd_i, np.full(len(dj), 1 / len(dj)), ot.dist(di, dj, metric="euclidean"))
+            D[i, j] = D[j, i] = d
+    return D
+
+
+def k_medoids(D: np.ndarray, k: int, n_init: int = 20, max_iter: int = 100, seed: int = 0) -> np.ndarray:
+    """k-medoids (alternating) on a precomputed distance matrix; best of n_init k-means++ starts."""
+    rng = np.random.default_rng(seed)
+    n = len(D)
+    best, best_cost = None, np.inf
+    for _ in range(n_init):
+        med = [rng.integers(n)]
+        for _ in range(k - 1):                                    # k-means++ style seeding
+            d2 = D[:, med].min(1) ** 2
+            med.append(rng.choice(n, p=d2 / d2.sum()))
+        med = np.array(med)
+        for _ in range(max_iter):
+            lab = D[:, med].argmin(1)
+            new = med.copy()
+            for c in range(k):
+                members = np.flatnonzero(lab == c)
+                if len(members):
+                    new[c] = members[D[np.ix_(members, members)].sum(1).argmin()]
+            if np.array_equal(new, med):
+                break
+            med = new
+        lab = D[:, med].argmin(1)
+        cost = D[np.arange(n), med[lab]].sum()
+        if cost < best_cost:
+            best, best_cost = lab, cost
+    return best

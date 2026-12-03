@@ -31,7 +31,32 @@ def test_bootstrap_and_permutation_find_a_planted_effect():
     d = pd.DataFrame(rows)
     boot = stats.match_bootstrap(d, n_boot=500, seed=0).set_index("team")
     assert boot.loc["T0", "boot_lo"] > 0                      # planted team clearly above the league
+    d["match_date"] = "2020-01-01"
     perm = stats.permutation_test(d, n_perm=300, seed=0).set_index("team")
     assert perm.loc["T0", "p_perm"] < 0.01
     gee = stats.gee_team_effects(d, stats.METRIC_BY_NAME["shot_10s"]).set_index("team")
     assert gee.loc["T0", "p_gee"] < 0.001 and gee.loc["T0", "beta"] > 0
+
+
+def test_permutation_keeps_each_teams_strata():
+    # one stratum per row block: if shuffling only happens inside strata, a team that is
+    # alone in its strata keeps its labels, so its statistic never changes (p = 1).
+    d = pd.DataFrame({"team": ["A", "A", "B", "C", "B", "C"], "opponent": ["X", "X", "Y", "Y", "Y", "Y"],
+                      "is_home": [True] * 6, "y": [1.0, 1.0, 0.0, 1.0, 1.0, 0.0], "match_id": range(6)})
+    p = stats.permutation_test(d, n_perm=200, seed=0).set_index("team")
+    assert p.loc["A", "p_perm"] == 1.0
+
+
+def test_split_half_odd_even_on_a_planted_trait():
+    rng = np.random.default_rng(3)
+    rows = []
+    for m in range(380):
+        h, a = rng.choice(20, 2, replace=False)
+        for team, opp, home in ((h, a, True), (a, h, False)):
+            for _ in range(5):
+                rows.append({"match_id": m, "match_date": f"2020-{m // 32 + 1:02d}-{m % 28 + 1:02d}",
+                             "team": f"T{team:02d}", "opponent": f"T{opp:02d}", "is_home": home,
+                             "y": float(rng.random() < 0.1 + 0.04 * team)})   # a strong, stable team trait
+    per_team, rel = stats.split_half(pd.DataFrame(rows), n_splits=100, seed=0)
+    assert rel["reliability"] > 0.8 and rel["reliability_random"] > 0.8
+    assert per_team.set_index("team").loc["T19", "odd_even_same_sign"]

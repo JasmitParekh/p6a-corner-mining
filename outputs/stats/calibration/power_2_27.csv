@@ -1,0 +1,7 @@
+competition,season,metric,team,team_corners,odds_ratio,n_sims,power_bh_full_family,power_bh_full_family_normal_ref,power_p05
+Premier League,2015/2016,shot_10s,Everton,218,1.25,100,0.06,0.08,0.27
+Premier League,2015/2016,shot_10s,Everton,218,1.5,100,0.25,0.33,0.73
+Premier League,2015/2016,shot_10s,Everton,218,2.0,100,0.79,0.83,0.93
+Premier League,2015/2016,share_short,Everton,218,1.25,100,0.03,0.04,0.13
+Premier League,2015/2016,share_short,Everton,218,1.5,100,0.14,0.18,0.55
+Premier League,2015/2016,share_short,Everton,218,2.0,100,0.56,0.68,0.85

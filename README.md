@@ -88,7 +88,7 @@ whether it has 360 data, and how many files are on disk.
 
 ```bash
 python scripts/run_stats.py              # team tests, intervals, signatures -> outputs/stats/SUMMARY.md
-python scripts/run_calibration.py        # 500 null seasons + power, about 15 minutes
+python scripts/run_calibration.py        # 500 null seasons per league season, full test family + power (~1.5 h on 2 cores, resumable)
 python scripts/run_sensitivity.py        # 5 s / 10 s / 15 s / full-possession comparison
 python scripts/run_shrinkage_eval.py     # empirical-Bayes extension, out-of-sample check
 ```
@@ -99,7 +99,7 @@ python scripts/run_shrinkage_eval.py     # empirical-Bayes extension, out-of-sam
 python scripts/run_setups.py             # zone counts, K-Means (k by stability), focal clubs, optimal transport
 ```
 
-Results: `outputs/setups/SETUPS.md`. Uses corners whose 360 frame shows at least 80% of the penalty area
+Results: `outputs/setups/SETUPS.md`. Zone counts and a smoothed density grid, K-Means and GMM, focal clubs vs their own opponents, optimal transport. Uses corners whose 360 frame shows at least 80% of the penalty area
 (below that, players go missing from the frame: 12.6 counted in the box vs 15.3 above it).
 
 ## Dossiers and app (EC4)
@@ -112,6 +112,8 @@ streamlit run app/streamlit_app.py               # interactive dossier for any t
 
 Each dossier (`outputs/dossiers/<team>/dossier.md` and `.pdf`) covers delivery mix, where the ball ends,
 outcomes with intervals and shrunk estimates, signatures, and 360 setups where available.
+
+Every difference between this implementation and the proposal is listed in `docs/DEVIATIONS.md`.
 
 ## Layout
 
