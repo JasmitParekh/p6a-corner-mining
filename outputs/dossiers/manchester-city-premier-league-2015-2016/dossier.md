@@ -42,7 +42,7 @@ Within 10 seconds of the kick, until the defenders win the ball. *Shrunk* = the 
 | First contact won | 51.4% | 45.2%–57.5% | 49.1% | 44.8% | No clear difference |
 | Shot within 10 s | 35.0% | 29.4%–41.0% | 32.6% | 29.4% | No clear difference |
 | xG per corner (10 s) | 0.026 | 0.020–0.032 | 0.030 | 0.032 | No clear difference |
-| Goal within 10 s | 3.5% | 1.9%–6.5% | 2.9% | 2.9% | No clear difference |
+| Goal within 10 s | 3.5% | 1.9%–6.5% | 2.9% | 2.9% | Descriptive only |
 
 Across the twelve full league seasons, delivery style is a stable team trait (split-half reliability about 0.8), but shots, xG and goals per corner are not (about 0.5 or less): treat outcome differences without a *Signature* verdict as noise.
 

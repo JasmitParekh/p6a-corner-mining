@@ -32,8 +32,8 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--corners", default="corners_v2")
     ap.add_argument("--n-boot", type=int, default=2000)
-    ap.add_argument("--n-perm", type=int, default=2000)
-    ap.add_argument("--n-splits", type=int, default=200)
+    ap.add_argument("--n-perm", type=int, default=10_000)
+    ap.add_argument("--n-splits", type=int, default=1000)
     args = ap.parse_args()
 
     corners = pd.read_parquet(PROCESSED_DIR / f"{args.corners}.parquet")
@@ -41,7 +41,7 @@ def main() -> None:
     seasons = seasons[seasons["use_between_team_tests"]]
     OUT.mkdir(parents=True, exist_ok=True)
 
-    tests, rels, shrink = [], [], []
+    tests, rels, shrink, desc, homog = [], [], [], [], []
     for r in seasons.itertuples(index=False):
         t0 = time.time()
         s = corners[(corners.competition_id == r.competition_id) & (corners.season_id == r.season_id)]
@@ -53,14 +53,21 @@ def main() -> None:
         rels.append(rel.assign(**label))
         for m in metrics:
             shrink.append(stats.empirical_bayes(stats.metric_frame(s, m), m).assign(metric=m.name, **label))
+            if not m.tested:
+                desc.append(stats.descriptive_rates(s, m).assign(**label))
+        if r.use_delivery_mix_tests:
+            homog.append({**label, **stats.delivery_homogeneity(s)})
         print(f"{r.competition} {r.season}: {len(out)} tests, {int(out.reject_bh.sum())} BH rejections, "
               f"{int(out.signature.sum())} signatures ({time.time() - t0:.0f}s)", flush=True)
 
     front = ["competition", "season", "competition_id", "season_id"]
     tests = pd.concat(tests, ignore_index=True)
     tests = tests[front + [c for c in tests.columns if c not in front]]
-    rels = pd.concat(rels, ignore_index=True)[front + ["metric", "split_half_r", "reliability", "reliable",
-                                                        "n_corners", "n_teams"]]
+    rels = pd.concat(rels, ignore_index=True)[front + ["metric", "split_half_r", "reliability", "random_split_r",
+                                                        "reliability_random", "reliable", "n_corners", "n_teams"]]
+    pd.concat(desc, ignore_index=True).to_csv(OUT / "goals_descriptive.csv", index=False)
+    homog = pd.DataFrame(homog)
+    homog.to_csv(OUT / "delivery_homogeneity.csv", index=False)
     shrink = pd.concat(shrink, ignore_index=True)
     tests.to_csv(OUT / "team_tests.csv", index=False)
     rels.to_csv(OUT / "reliability.csv", index=False)
@@ -75,7 +82,8 @@ def main() -> None:
     by_metric["perm_agrees_with_rejection"] = by_metric["metric"].map(
         rej.groupby("metric")["perm_agrees"].mean().round(3))
     rel_tbl = rels.pivot_table(index="metric", values="reliability", aggfunc=["median", "min", "max"]).round(2)
-    rel_tbl.columns = ["reliability_median", "reliability_min", "reliability_max"]
+    rel_tbl.columns = ["odd_even_reliability_median", "min", "max"]
+    rel_tbl["random_split_reliability_median"] = rels.groupby("metric")["reliability_random"].median().round(2)
     rel_tbl["seasons_reliable"] = rels.groupby("metric")["reliable"].sum()
     rel_tbl["seasons"] = rels.groupby("metric").size()
     order = [m.name for m in stats.METRICS]
@@ -103,7 +111,15 @@ def main() -> None:
         "",
         md(by_metric),
         "",
-        "## Split-half reliability (Spearman-Brown) across seasons",
+        "Goals are reported descriptively only (`goals_descriptive.csv`), as the proposal specifies.",
+        "",
+        "## Delivery mix: team x category chi-square test of homogeneity per season",
+        "",
+        md(homog[["competition", "season", "chi2", "df", "p_asymptotic", "p_monte_carlo", "cramers_v"]]
+           .round(4).set_index("competition")),
+        "",
+        "## Split-half reliability (Spearman-Brown) across seasons: odd vs even matches (primary), "
+        "1,000 random splits (check)",
         "",
         md(rel_tbl),
         "",

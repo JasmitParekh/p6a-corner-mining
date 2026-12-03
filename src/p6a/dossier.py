@@ -133,6 +133,8 @@ def build(team: str, competition: str, season: str, corners: pd.DataFrame | None
                         "suggestive": bool(r.suggestive)})
             row["verdict"] = ("Signature" if r.signature else "Suggestive" if r.suggestive
                               else "No clear difference")
+        elif not m.tested:
+            row["verdict"] = "Descriptive only"
         else:
             row["verdict"] = "–"
         if m.delivery and not d.technique_recorded:

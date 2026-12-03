@@ -10,11 +10,14 @@ Design (proposal Section 3.3, work plan EC2):
   * a model-based test per team: GEE with sum-coded team effects, opponent
     and home terms, and match-clustered errors (bias-reduced sandwich,
     Mancl-DeRouen); logistic for binary metrics, Tweedie (log link) for xG;
+    z referred to t with (team's matches - 1) df (normal kept as a check);
   * a stratified permutation check: team labels shuffled only within
     opponent x venue groups;
   * Benjamini-Hochberg at q = 0.10 across all team x metric tests of a season;
-  * split-half reliability per metric and team-level stability conditions,
-    which decide whether a significant difference counts as a "signature".
+  * split-half reliability per metric (odd vs even matches, Spearman-Brown;
+    1,000 random splits as a check) and team-level stability conditions,
+    which decide whether a significant difference counts as a "signature";
+  * goals are reported descriptively and never tested (too rare).
 """
 
 from __future__ import annotations
@@ -41,6 +44,7 @@ class Metric:
     kind: str                   # "binary" or "continuous"
     family: str                 # "binomial" or "tweedie"
     delivery: bool = False      # needs the swing label recorded
+    tested: bool = True         # False: reported descriptively, never tested (proposal: goals are too rare)
 
     def values(self, df: pd.DataFrame) -> pd.Series:
         return _METRIC_VALUES[self.name](df)
@@ -60,18 +64,19 @@ METRICS = [
     Metric("first_contact_won", "First contact won", "binary", "binomial"),
     Metric("shot_10s", "Shot within 10 s", "binary", "binomial"),
     Metric("xg_10s", "xG per corner (10 s)", "continuous", "tweedie"),
-    Metric("goal_10s", "Goal within 10 s", "binary", "binomial"),
+    Metric("goal_10s", "Goal within 10 s", "binary", "binomial", tested=False),
     Metric("share_in_swinging", "Share in-swinging", "binary", "binomial", delivery=True),
     Metric("share_out_swinging", "Share out-swinging", "binary", "binomial", delivery=True),
     Metric("share_short", "Share short", "binary", "binomial", delivery=True),
 ]
 METRIC_BY_NAME = {m.name: m for m in METRICS}
+TESTED_METRICS = [m for m in METRICS if m.tested]
 
 
 def metric_frame(season: pd.DataFrame, metric: Metric) -> pd.DataFrame:
     """Rows usable for this metric, with the outcome in column y."""
     y = metric.values(season)
-    d = season.assign(y=y)[["match_id", "team", "team_id", "opponent", "is_home", "y"]]
+    d = season.assign(y=y)[["match_id", "match_date", "team", "team_id", "opponent", "is_home", "y"]]
     return d[d["y"].notna()].reset_index(drop=True)
 
 
@@ -143,9 +148,16 @@ def gee_team_effects(d: pd.DataFrame, metric: Metric, with_opponent: bool = True
     beta = np.append(b, last_b)
     se = np.sqrt(np.append(np.diag(V), last_v))
     z = beta / se
-    from scipy.stats import norm
-    p = 2 * norm.sf(np.abs(z))
-    return pd.DataFrame({"team": teams, "beta": beta, "se": se, "z": z, "p_gee": p,
+    from scipy.stats import norm, t as tdist
+    # Small-sample reference: a team's effect is estimated from its own matches only, so z is
+    # referred to a t distribution with (team's matches - 1) df. The full-family calibration
+    # showed the normal reference too liberal in the extreme tail (12.4% of null seasons with a
+    # BH rejection vs the 10% target); with t it is 3.6%. The normal p is kept as a sensitivity check.
+    team_matches = d.groupby("team")["match_id"].nunique().reindex(teams).to_numpy()
+    p_t = 2 * tdist.sf(np.abs(z), np.maximum(team_matches - 1, 1))
+    p_norm = 2 * norm.sf(np.abs(z))
+    return pd.DataFrame({"team": teams, "beta": beta, "se": se, "z": z, "df_t": team_matches - 1,
+                         "p_gee": p_t, "p_gee_normal": p_norm,
                          "model": "team+opponent+home" if with_opponent else "team+home"})
 
 
@@ -161,29 +173,80 @@ def gee_team_effects_safe(d: pd.DataFrame, metric: Metric) -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- permutation check
-def permutation_test(d: pd.DataFrame, n_perm: int = 2000, seed: int = 0) -> pd.DataFrame:
-    """Team mean minus the mean of the other teams; labels shuffled within opponent x venue strata."""
+def permutation_test(d: pd.DataFrame, n_perm: int = 10_000, seed: int = 0, batch: int = 500) -> pd.DataFrame:
+    """Team mean minus the mean of the other teams; labels shuffled within opponent x venue strata.
+
+    Vectorised: each batch of shuffles sorts random keys inside each stratum, so
+    every team keeps exactly its opponents and home/away schedule.
+    """
     rng = np.random.default_rng(seed)
     teams = np.sort(d["team"].unique())
     t_idx = np.searchsorted(teams, d["team"].to_numpy())
     y = d["y"].to_numpy(dtype=float)
-    strata = (d["opponent"].astype(str) + "|" + d["is_home"].astype(str)).to_numpy()
-    groups = [np.flatnonzero(strata == s) for s in np.unique(strata)]
-    T = len(teams)
+    strata = pd.factorize(d["opponent"].astype(str) + "|" + d["is_home"].astype(str))[0]
+    n, T = len(y), len(teams)
+    base = np.argsort(strata, kind="stable")             # positions grouped by stratum
+    tot = y.sum()
 
-    def stat(labels):
-        s = np.bincount(labels, weights=y, minlength=T)
-        n = np.bincount(labels, minlength=T).astype(float)
-        return s / n - (y.sum() - s) / (len(y) - n)
+    def stat(lab, axis_rows):
+        flat = (lab + T * np.arange(axis_rows)[:, None]).ravel()
+        s = np.bincount(flat, weights=np.tile(y, axis_rows), minlength=axis_rows * T).reshape(axis_rows, T)
+        c = np.bincount(flat, minlength=axis_rows * T).reshape(axis_rows, T).astype(float)
+        with np.errstate(invalid="ignore", divide="ignore"):
+            return s / c - (tot - s) / (n - c)
 
-    obs = stat(t_idx)
+    obs = stat(t_idx[None, :], 1)[0]
     exceed = np.zeros(T)
-    perm = t_idx.copy()
-    for _ in range(n_perm):
-        for g in groups:
-            perm[g] = rng.permutation(t_idx[g])
-        exceed += np.abs(stat(perm)) >= np.abs(obs) - 1e-12
+    done = 0
+    while done < n_perm:
+        b = min(batch, n_perm - done)
+        keys = strata[None, :] + rng.random((b, n))      # random order inside each stratum
+        order = np.argsort(keys, axis=1)                 # rows: positions grouped by stratum, shuffled
+        lab = np.empty((b, n), dtype=t_idx.dtype)
+        lab[:, base] = t_idx[order]                      # stratum blocks receive their own labels, shuffled
+        exceed += (np.abs(stat(lab, b)) >= np.abs(obs) - 1e-12).sum(0)
+        done += b
     return pd.DataFrame({"team": teams, "perm_stat": obs, "p_perm": (exceed + 1) / (n_perm + 1)})
+
+
+def fisher_checks(d: pd.DataFrame) -> pd.DataFrame:
+    """Corner-level check (proposal): Fisher's exact test, team vs rest of the league, binary metrics."""
+    from scipy.stats import fisher_exact
+    rows = []
+    tot1, tot = d["y"].sum(), len(d)
+    for team, g in d.groupby("team"):
+        a, n1 = g["y"].sum(), len(g)
+        table = [[a, n1 - a], [tot1 - a, (tot - n1) - (tot1 - a)]]
+        rows.append({"team": team, "p_fisher": fisher_exact(table)[1]})
+    return pd.DataFrame(rows)
+
+
+def delivery_homogeneity(season: pd.DataFrame, n_sim: int = 2000, seed: int = 0) -> dict:
+    """Team x delivery-category chi-square test of homogeneity, with a Monte Carlo p-value.
+
+    The simulated p-value shuffles team labels within opponent x venue strata, as
+    the permutation test does. Categories: in, out, straight, short, other.
+    """
+    from scipy.stats import chi2_contingency
+    cat = season["delivery_category"].where(
+        season["delivery_category"].isin(["in_swinging", "out_swinging", "straight", "short"]), "other")
+    tab = pd.crosstab(season["team"], cat)
+    chi2, p_asym, dof, exp = chi2_contingency(tab)
+    rng = np.random.default_rng(seed)
+    teams = season["team"].to_numpy()
+    c = cat.to_numpy()
+    strata = (season["opponent"].astype(str) + "|" + season["is_home"].astype(str)).to_numpy()
+    idx = [np.flatnonzero(strata == s) for s in np.unique(strata)]
+    hits = 0
+    perm = teams.copy()
+    for _ in range(n_sim):
+        for g in idx:
+            perm[g] = rng.permutation(teams[g])
+        hits += chi2_contingency(pd.crosstab(perm, c))[0] >= chi2 - 1e-9
+    n = tab.to_numpy().sum()
+    cramers_v = float(np.sqrt(chi2 / (n * (min(tab.shape) - 1))))
+    return {"chi2": chi2, "df": dof, "p_asymptotic": p_asym, "p_monte_carlo": (hits + 1) / (n_sim + 1),
+            "cramers_v": cramers_v, "min_expected": float(exp.min())}
 
 
 # ---------------------------------------------------------------- multiple testing
@@ -208,42 +271,74 @@ def benjamini_hochberg(p: np.ndarray, q: float = Q_BH) -> tuple[np.ndarray, np.n
 
 
 # ---------------------------------------------------------------- split-half stability
-def split_half(d: pd.DataFrame, n_splits: int = 200, seed: int = 0) -> tuple[pd.DataFrame, dict]:
-    """Random match-level halves: metric reliability and each team's direction stability."""
-    rng = np.random.default_rng(seed)
-    matches = np.sort(d["match_id"].unique())
-    teams = np.sort(d["team"].unique())
-    m_idx = np.searchsorted(matches, d["match_id"].to_numpy())
-    t_idx = np.searchsorted(teams, d["team"].to_numpy())
-    y = d["y"].to_numpy(dtype=float)
-    T = len(teams)
-    full = np.bincount(t_idx, weights=y, minlength=T) / np.bincount(t_idx, minlength=T) - y.mean()
+def _sb(r: float) -> float:
+    """Spearman-Brown: reliability of the full-length measure from a half-half correlation."""
+    return 2 * r / (1 + r) if np.isfinite(r) and r > -1 else np.nan
 
+
+def split_half(d: pd.DataFrame, n_splits: int = 1000, seed: int = 0) -> tuple[pd.DataFrame, dict]:
+    """Proposal Section 3.2 (ii)-(iii).
+
+    Primary: each team's matches in date order are split into odd- and even-numbered
+    matches; the team-minus-league deviations of the two halves are correlated
+    across teams (Spearman-Brown corrected). Check: 1,000 random splits of each
+    team's matches into two halves. Team-level condition (iii): the deviation has
+    the same sign in both odd/even halves AND in at least 80% of the random splits.
+    """
+    rng = np.random.default_rng(seed)
+    league = d["y"].mean()
+    # team-match units
+    u = (d.groupby(["team", "match_id"]).agg(s=("y", "sum"), n=("y", "size"), date=("match_date", "first"))
+         .reset_index().sort_values(["team", "date", "match_id"]))
+    u["k"] = u.groupby("team").cumcount()
+    teams = np.sort(u["team"].unique())
+    t_idx = np.searchsorted(teams, u["team"].to_numpy())
+    S, N = u["s"].to_numpy(float), u["n"].to_numpy(float)
+    T = len(teams)
+    full = np.bincount(t_idx, weights=S, minlength=T) / np.bincount(t_idx, weights=N, minlength=T) - league
+
+    def halves(mask):
+        out = []
+        for m in (mask, ~mask):
+            s = np.bincount(t_idx[m], weights=S[m], minlength=T)
+            n = np.bincount(t_idx[m], weights=N[m], minlength=T)
+            with np.errstate(invalid="ignore", divide="ignore"):
+                out.append(s / n - league)
+        return out
+
+    odd = (u["k"].to_numpy() % 2 == 1)
+    a, b = halves(odd)
+    ok = np.isfinite(a) & np.isfinite(b)
+    r_oe = float(np.corrcoef(a[ok], b[ok])[0, 1]) if ok.sum() > 2 else np.nan
+    same_oe = (np.sign(a) == np.sign(full)) & (np.sign(b) == np.sign(full))
+
+    # random halves of each team's matches (balanced within team)
+    sizes = np.bincount(t_idx, minlength=T)
     rs, agree = [], np.zeros(T)
     for _ in range(n_splits):
-        half = rng.integers(0, 2, len(matches))[m_idx]
-        diffs = []
-        for h in (0, 1):
-            sel = half == h
-            s = np.bincount(t_idx[sel], weights=y[sel], minlength=T)
-            n = np.bincount(t_idx[sel], minlength=T)
-            with np.errstate(invalid="ignore", divide="ignore"):
-                diffs.append(s / n - y[sel].mean())
-        a, b = diffs
-        ok = np.isfinite(a) & np.isfinite(b)
-        if ok.sum() > 2:
-            rs.append(np.corrcoef(a[ok], b[ok])[0, 1])
-        agree += (np.sign(a) == np.sign(full)) & (np.sign(b) == np.sign(full))
-    r = float(np.nanmean(rs))
-    reliability = 2 * r / (1 + r) if r > -1 else np.nan            # Spearman-Brown, full-length
-    per_team = pd.DataFrame({"team": teams, "same_direction_share": agree / n_splits})
-    return per_team, {"split_half_r": r, "reliability": reliability}
+        key = rng.random(len(u))
+        rank = pd.Series(key).groupby(t_idx).rank(method="first").to_numpy()
+        mask = rank <= sizes[t_idx] / 2
+        a2, b2 = halves(mask)
+        ok2 = np.isfinite(a2) & np.isfinite(b2)
+        if ok2.sum() > 2:
+            rs.append(np.corrcoef(a2[ok2], b2[ok2])[0, 1])
+        agree += (np.sign(a2) == np.sign(full)) & (np.sign(b2) == np.sign(full))
+    r_rand = float(np.nanmean(rs))
+    per_team = pd.DataFrame({"team": teams, "odd_even_same_sign": same_oe,
+                             "same_direction_share": agree / n_splits})
+    return per_team, {"split_half_r": r_oe, "reliability": _sb(r_oe),
+                      "random_split_r": r_rand, "reliability_random": _sb(r_rand)}
 
 
 # ---------------------------------------------------------------- one season, all metrics
-def analyse_season(season: pd.DataFrame, metrics: list[Metric], n_boot: int = 2000, n_perm: int = 2000,
-                   n_splits: int = 200, seed: int = 5118) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """All tests for one competition-season. Returns (team x metric table, metric reliability table)."""
+def analyse_season(season: pd.DataFrame, metrics: list[Metric], n_boot: int = 2000, n_perm: int = 10_000,
+                   n_splits: int = 1000, seed: int = 5118) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """All tests for one competition-season. Returns (team x metric table, metric reliability table).
+
+    Only metrics with tested=True enter; all of them form ONE Benjamini-Hochberg family.
+    """
+    metrics = [m for m in metrics if m.tested]
     rows, rel_rows = [], []
     for k, metric in enumerate(metrics):
         d = metric_frame(season, metric)
@@ -252,6 +347,8 @@ def analyse_season(season: pd.DataFrame, metrics: list[Metric], n_boot: int = 20
         perm = permutation_test(d, n_perm=n_perm, seed=seed + 100 + k)
         stab, rel = split_half(d, n_splits=n_splits, seed=seed + 200 + k)
         t = boot.merge(gee, on="team").merge(perm, on="team").merge(stab, on="team")
+        if metric.kind == "binary":
+            t = t.merge(fisher_checks(d), on="team")
         t.insert(0, "metric", metric.name)
         if metric.kind == "binary":
             ks = (t["rate"] * t["n"]).round()
@@ -259,26 +356,39 @@ def analyse_season(season: pd.DataFrame, metrics: list[Metric], n_boot: int = 20
             t["wilson_lo"] = [c[0] for c in ci]; t["wilson_hi"] = [c[1] for c in ci]
             t["effect"] = np.exp(t["beta"]); t["effect_kind"] = "odds ratio vs average team"
         else:
-            t["wilson_lo"] = np.nan; t["wilson_hi"] = np.nan
+            t["wilson_lo"] = np.nan; t["wilson_hi"] = np.nan; t["p_fisher"] = np.nan
             t["effect"] = np.exp(t["beta"]); t["effect_kind"] = "rate ratio vs average team"
         rows.append(t)
         rel_rows.append({"metric": metric.name, **rel, "n_corners": len(d), "n_teams": d["team"].nunique()})
 
     out = pd.concat(rows, ignore_index=True)
     out["q_bh"], out["reject_bh"] = benjamini_hochberg(out["p_gee"].to_numpy())
+    out["q_bh_normal"], out["reject_bh_normal"] = benjamini_hochberg(out["p_gee_normal"].to_numpy())
     rel = pd.DataFrame(rel_rows)
     rel["reliable"] = rel["reliability"] >= RELIABILITY_MIN
-    out = out.merge(rel[["metric", "reliability", "reliable"]], on="metric")
+    out = out.merge(rel[["metric", "reliability", "reliability_random", "reliable"]], on="metric")
 
     width = out["boot_hi"] - out["boot_lo"]
     out["ci_excludes_zero"] = (out["boot_lo"] > 0) | (out["boot_hi"] < 0)
     out["ci_tight"] = width <= CI_WIDTH_MAX_RATIO * out["diff"].abs()
-    out["direction_stable"] = out["same_direction_share"] >= SAME_DIRECTION_MIN
+    out["direction_stable"] = out["odd_even_same_sign"] & (out["same_direction_share"] >= SAME_DIRECTION_MIN)
     out["perm_agrees"] = out["p_perm"] <= 0.05
     out["signature"] = (out["reject_bh"] & out["reliable"] & out["direction_stable"]
                         & out["ci_excludes_zero"] & out["ci_tight"])
     out["suggestive"] = ~out["signature"] & (out["reject_bh"] | (out["p_gee"] < 0.05))
+    out["signature_normal_ref"] = (out["reject_bh_normal"] & out["reliable"] & out["direction_stable"]
+                                   & out["ci_excludes_zero"] & out["ci_tight"])
     return out, rel
+
+
+def descriptive_rates(season: pd.DataFrame, metric: Metric) -> pd.DataFrame:
+    """Untested metrics (goals): team rate with a Wilson interval and the league rate only."""
+    d = metric_frame(season, metric)
+    g = d.groupby("team")["y"].agg(["sum", "count"]).reset_index()
+    ci = [wilson(k, n) for k, n in zip(g["sum"], g["count"])]
+    return pd.DataFrame({"metric": metric.name, "team": g["team"], "n": g["count"], "rate": g["sum"] / g["count"],
+                         "wilson_lo": [c[0] for c in ci], "wilson_hi": [c[1] for c in ci],
+                         "league_rate": d["y"].mean()})
 
 
 def empirical_bayes(d: pd.DataFrame, metric: Metric) -> pd.DataFrame:

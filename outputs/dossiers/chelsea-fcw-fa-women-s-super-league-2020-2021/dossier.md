@@ -4,8 +4,8 @@
 ## At a glance
 
 - Most corners are **out-swinging** (44%; reference 23%).
-- Team signature: **0.051 xG per corner** vs 0.038 (q = 0.048; holds in both halves of the season).
-- Team signature: **out-swinging on 44% of corners** vs 23% (q < 0.001; holds in both halves of the season).
+- Team signature: **0.051 xG per corner** vs 0.038 (q = 0.082; holds in both halves of the season).
+- Team signature: **out-swinging on 44% of corners** vs 23% (q = 0.003; holds in both halves of the season).
 - Deliveries into the box most often reach the **near post** (35% of all corners).
 - Possible but not stable: shot within 10 s 41.7% vs 35.1%.
 - Possible but not stable: share in-swinging 34.7% vs 49.2%.
@@ -44,7 +44,7 @@ Within 10 seconds of the kick, until the defenders win the ball. *Shrunk* = the 
 | First contact won | 47.1% | 39.0%–55.4% | 47.4% | 48.1% | No clear difference |
 | Shot within 10 s | 41.7% | 33.9%–49.8% | 38.5% | 35.1% | Suggestive |
 | xG per corner (10 s) | 0.051 | 0.039–0.065 | 0.047 | 0.038 | Signature |
-| Goal within 10 s | 5.6% | 2.8%–10.6% | 4.6% | 4.6% | No clear difference |
+| Goal within 10 s | 5.6% | 2.8%–10.6% | 4.6% | 4.6% | Descriptive only |
 
 Across the twelve full league seasons, delivery style is a stable team trait (split-half reliability about 0.8), but shots, xG and goals per corner are not (about 0.5 or less): treat outcome differences without a *Signature* verdict as noise.
 

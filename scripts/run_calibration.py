@@ -1,20 +1,33 @@
-"""EC2 calibration and power: does the testing procedure behave as claimed?
+"""EC2 calibration and power of the COMPLETE production testing procedure.
 
-    python scripts/run_calibration.py                # 500 null seasons per case
-    python scripts/run_calibration.py --n-null 200   # faster
+    python scripts/run_calibration.py                 # 500 null seasons for every full league season
+    python scripts/run_calibration.py --n-null 100    # quicker
 
-Null model (no team effect): for each real season, fit y ~ opponent + home
-(logistic), estimate a match random-intercept SD, then simulate fake outcomes
-y* ~ Bernoulli(expit(eta_i + u_match)) on the real fixtures and corners. Run the
-same GEE team tests + Benjamini-Hochberg (q = 0.10) on each fake season.
-A calibrated procedure gives roughly uniform p-values and rejects anything in at
-most ~10% of null seasons (under the global null, FDR = P(any rejection)).
+What is calibrated is exactly what scripts/run_stats.py does in one season: GEE
+team tests (bias-reduced sandwich) for every tested metric (first contact,
+shots, xG, and the delivery-mix shares where the swing label is recorded), with
+ONE Benjamini-Hochberg family across all team x metric tests at q = 0.10.
 
-Power: plant a known effect (odds ratio 1.25, 1.5, 2.0) on one team and count
-how often that team is rejected.
+Null seasons (no team effect) by stratified team-match block resampling: every
+team-match (the corners one team takes in one match) is replaced by the block
+of a randomly drawn team-match against the SAME opponent at the SAME venue,
+taken from any attacking team. This removes team effects while keeping
+  * the opponent and home/away structure (each block comes from its stratum),
+  * the dependence between metrics (whole corners move, with all their values),
+  * the dependence between corners of one team in one match (whole blocks move).
+It is a nonparametric version of the proposal's fitted null model (opponent and
+home effects, match random effect, no team effect) that can also keep the
+cross-metric dependence, which a separate parametric model per metric cannot.
 
-Writes outputs/stats/calibration.csv, power.csv, calibration_pvalues.csv and
-appends nothing else; figures are drawn by scripts/make_figures.py.
+Checks (proposal Section 3.2): unadjusted p-values about uniform (share below
+0.05 about 5%; QQ plot), and the share of null seasons with at least one BH
+rejection at most q = 0.10.
+
+Power: in null seasons, a known effect is planted on one mid-table team for
+one metric (odds ratio 1.25 / 1.5 / 2.0 on the shot rate and the short-corner
+share), and we count how often that team-metric is rejected in the full family.
+
+Results are written per season, so an interrupted run can be resumed.
 """
 
 from __future__ import annotations
@@ -24,101 +37,182 @@ import time
 
 import numpy as np
 import pandas as pd
-import statsmodels.api as sm
-import statsmodels.formula.api as smf
-from scipy.special import expit
-from scipy.stats import kstest
 
 from p6a import stats
-from p6a.config import OUTPUTS_DIR, PROCESSED_DIR
+from p6a.config import AUDIT_DIR, OUTPUTS_DIR, PROCESSED_DIR
 
-OUT = OUTPUTS_DIR / "stats"
-CASES = [  # (competition_id, season_id): two 20-team men's leagues, two 12-team women's leagues
-    (2, 27), (11, 27), (37, 281), (49, 107),
-]
-METRICS = ["shot_10s", "first_contact_won"]
+OUT = OUTPUTS_DIR / "stats" / "calibration"
+SEED = 5118
+POWER_METRICS = ["shot_10s", "share_short"]
 ODDS_RATIOS = [1.25, 1.5, 2.0]
+VALUE_COLUMNS = ["fc_won", "shot_10s", "xg_10s", "goal_10s", "delivery_category"]
 
 
-def null_model(d: pd.DataFrame) -> tuple[np.ndarray, float]:
-    """Linear predictor without team effects, and a match random-intercept SD (method of moments)."""
-    d = d.assign(is_home=d["is_home"].astype(int))
-    glm = smf.glm("y ~ C(opponent) + is_home", data=d, family=sm.families.Binomial()).fit()
-    eta = np.log(glm.fittedvalues / (1 - glm.fittedvalues)).to_numpy()
-    # extra-binomial variance of match totals -> latent SD on the logit scale (first-order approximation)
-    p = glm.fittedvalues.to_numpy()
-    g = pd.DataFrame({"m": d["match_id"], "r": d["y"] - p, "v": p * (1 - p)}).groupby("m")
-    tot = g["r"].sum() ** 2 - g["v"].sum()
-    n_pairs = g.size() * (g.size() - 1)
-    pv = (p * (1 - p)).mean()
-    cov = tot.sum() / max(n_pairs.sum(), 1)
-    sigma = float(np.sqrt(max(cov, 0.0)) / pv) if pv > 0 else 0.0
-    return eta, sigma
+class BlockNull:
+    """Draw null seasons by stratified team-match block resampling."""
+
+    def __init__(self, season: pd.DataFrame):
+        s = season.reset_index(drop=True)
+        units = s.groupby(["team", "match_id"]).agg(opponent=("opponent", "first"), is_home=("is_home", "first"),
+                                                    match_date=("match_date", "first")).reset_index()
+        units["stratum"] = units["opponent"].astype(str) + "|" + units["is_home"].astype(str)
+        rows_of = s.groupby(["team", "match_id"]).indices
+        self.blocks = [s.loc[rows_of[(t, m)], VALUE_COLUMNS].to_dict("list") for t, m in zip(units.team, units.match_id)]
+        self.sizes = np.array([len(rows_of[(t, m)]) for t, m in zip(units.team, units.match_id)])
+        self.units = units
+        self.by_stratum = list(units.groupby("stratum").indices.values())
+
+    def draw(self, rng: np.random.Generator) -> pd.DataFrame:
+        u = self.units
+        donor = np.empty(len(u), dtype=int)
+        for idx in self.by_stratum:
+            donor[idx] = rng.choice(idx, size=len(idx), replace=True)
+        cols = {c: [] for c in VALUE_COLUMNS}
+        for d in donor:
+            for c in VALUE_COLUMNS:
+                cols[c].extend(self.blocks[d][c])
+        n = self.sizes[donor]
+        out = pd.DataFrame(cols)
+        for c in ("team", "match_id", "opponent", "is_home", "match_date"):
+            out[c] = np.repeat(u[c].to_numpy(), n)
+        out["team_id"] = 0
+        return out
 
 
-def simulate(d, eta, sigma, rng, planted_team=None, log_or=0.0):
-    matches, m_idx = np.unique(d["match_id"].to_numpy(), return_inverse=True)
-    u = rng.normal(0.0, sigma, len(matches))[m_idx]
-    lin = eta + u + (log_or * (d["team"].to_numpy() == planted_team) if planted_team is not None else 0.0)
-    return d.assign(y=(rng.random(len(d)) < expit(lin)).astype(float))
+def family_pvalues(fake: pd.DataFrame, metrics) -> pd.DataFrame:
+    """The production model step: GEE per tested metric, one table for the whole family."""
+    rows = []
+    for m in metrics:
+        d = stats.metric_frame(fake, m)
+        rows.append(stats.gee_team_effects_safe(d, m).assign(metric=m.name))
+    return pd.concat(rows, ignore_index=True)
+
+
+def plant(fake: pd.DataFrame, team: str, metric: str, odds: float, rng) -> pd.DataFrame:
+    """Raise one team's rate on one binary metric to the given odds ratio by flipping 0s to 1s."""
+    f = fake.copy()
+    y = (f["shot_10s"].astype(bool) if metric == "shot_10s" else f["delivery_category"] == "short").to_numpy()
+    sel = (f["team"] == team).to_numpy()
+    p0 = y[sel].mean()
+    p1 = odds * p0 / (1 - p0 + odds * p0)
+    flip = sel & ~y & (rng.random(len(f)) < (p1 - p0) / (1 - p0))
+    if metric == "shot_10s":
+        f.loc[flip, "shot_10s"] = True
+    else:
+        f.loc[flip, "delivery_category"] = "short"
+    return f
+
+
+def _load_null_p(tag: str, season: pd.DataFrame) -> pd.DataFrame:
+    """Null p-values with both references. Files written before the t reference was added hold
+    only the normal p-value; the t p-value is an exact function of it and the team's matches."""
+    from scipy.stats import norm, t as tdist
+    p = pd.read_csv(OUT / f"null_pvalues_{tag}.csv.gz")
+    if "p_gee_normal" not in p:
+        p = p.rename(columns={"p_gee": "p_gee_normal"})
+        tm = season.groupby("team")["match_id"].nunique()
+        z = norm.isf(p["p_gee_normal"] / 2)
+        p["df_t"] = p["team"].map(tm) - 1
+        p["p_gee"] = 2 * tdist.sf(z, np.maximum(p["df_t"], 1))
+    return p
+
+
+def combine(seasons: pd.DataFrame, corners: pd.DataFrame) -> None:
+    rows = []
+    for r in seasons.itertuples(index=False):
+        tag = f"{r.competition_id}_{r.season_id}"
+        if not (OUT / f"null_pvalues_{tag}.csv.gz").exists():
+            continue
+        season = corners[(corners.competition_id == r.competition_id) & (corners.season_id == r.season_id)]
+        p = _load_null_p(tag, season)
+        row = {"competition": r.competition, "season": r.season, "n_null": p["sim"].nunique(),
+               "tests_per_season": int(p.groupby("sim").size().median())}
+        for col, label in [("p_gee", "t"), ("p_gee_normal", "normal")]:
+            anyrej = p.groupby("sim")[col].apply(lambda x: stats.benjamini_hochberg(x.to_numpy())[1].any())
+            k = int(anyrej.sum())
+            lo, hi = stats.wilson(k, len(anyrej))
+            row.update({f"any_rejection_{label}": k / len(anyrej), f"any_rejection_{label}_lo": lo,
+                        f"any_rejection_{label}_hi": hi,
+                        f"p_below_0.05_{label}": (p[col] < 0.05).mean(),
+                        f"p_below_0.01_{label}": (p[col] < 0.01).mean(),
+                        f"p_below_0.001_{label}": (p[col] < 0.001).mean()})
+        rows.append(row)
+    if rows:
+        cal = pd.DataFrame(rows)
+        cal.to_csv(OUTPUTS_DIR / "stats" / "calibration.csv", index=False)
+        print(cal[["competition", "season", "tests_per_season", "any_rejection_t", "any_rejection_normal",
+                   "p_below_0.05_t", "p_below_0.05_normal"]].round(3).to_string(index=False))
+    pw = [pd.read_csv(f) for f in sorted(OUT.glob("power_*.csv"))]
+    if pw:
+        pd.concat(pw).to_csv(OUTPUTS_DIR / "stats" / "power.csv", index=False)
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--n-null", type=int, default=500)
-    ap.add_argument("--n-power", type=int, default=200)
-    args = ap.parse_args()
-    corners = pd.read_parquet(PROCESSED_DIR / "corners_v2.parquet")
-    rng = np.random.default_rng(5118)
-    cal_rows, p_rows, pow_rows = [], [], []
-
-    for cid, sid in CASES:
-        season = corners[(corners.competition_id == cid) & (corners.season_id == sid)]
-        label = f"{season.competition.iloc[0]} {season.season.iloc[0]}"
-        for mname in METRICS:
-            metric = stats.METRIC_BY_NAME[mname]
-            d = stats.metric_frame(season, metric)
-            eta, sigma = null_model(d)
-            t0 = time.time()
-            any_rej, ps = 0, []
-            for i in range(args.n_null):
-                fake = simulate(d, eta, sigma, rng)
-                res = stats.gee_team_effects_safe(fake, metric)
-                p = res["p_gee"].to_numpy()
-                _, rej = stats.benjamini_hochberg(p)
-                any_rej += bool(rej.any())
-                ps.extend(p[np.isfinite(p)])
-                p_rows.extend({"case": label, "metric": mname, "sim": i, "p": v} for v in p)
-            ps = np.array(ps)
-            cal_rows.append({"case": label, "metric": mname, "n_null": args.n_null, "match_sd": round(sigma, 3),
-                             "share_null_seasons_any_rejection": any_rej / args.n_null,
-                             "share_p_below_0.05": float((ps < 0.05).mean()),
-                             "share_p_below_0.01": float((ps < 0.01).mean()),
-                             "ks_uniform_p": float(kstest(ps, "uniform").pvalue)})
-            print(f"null  {label:32} {mname:18} any-rejection {any_rej / args.n_null:.3f}  "
-                  f"P(p<.05) {(ps < 0.05).mean():.3f}  ({time.time() - t0:.0f}s)", flush=True)
-
-            # power: plant an effect on a mid-table team (median number of corners)
-            counts = d["team"].value_counts()
-            team = counts.index[len(counts) // 2]
-            for odds in ODDS_RATIOS:
-                hit_bh = hit_05 = 0
-                for _ in range(args.n_power):
-                    fake = simulate(d, eta, sigma, rng, planted_team=team, log_or=np.log(odds))
-                    res = stats.gee_team_effects_safe(fake, metric).set_index("team")
-                    _, rej = stats.benjamini_hochberg(res["p_gee"].to_numpy())
-                    k = list(res.index).index(team)
-                    hit_bh += bool(rej[k]) and res["beta"].iloc[k] > 0
-                    hit_05 += res["p_gee"].iloc[k] < 0.05 and res["beta"].iloc[k] > 0
-                pow_rows.append({"case": label, "metric": mname, "team": team, "team_corners": int(counts[team]),
-                                 "odds_ratio": odds, "n_sims": args.n_power,
-                                 "power_bh": hit_bh / args.n_power, "power_p05": hit_05 / args.n_power})
-                print(f"power {label:32} {mname:18} OR {odds}: BH {hit_bh / args.n_power:.2f}", flush=True)
-
+    ap.add_argument("--n-power", type=int, default=100)
+    ap.add_argument("--power-seasons", nargs="*", default=["2:27", "37:281"],
+                    help="competition_id:season_id where power is estimated")
+    ap.add_argument("--only", nargs="*", help="competition_id:season_id to run (default: all full leagues)")
+    ap.add_argument("--combine-only", action="store_true")
+    a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame(cal_rows).to_csv(OUT / "calibration.csv", index=False)
-    pd.DataFrame(pow_rows).to_csv(OUT / "power.csv", index=False)
-    pd.DataFrame(p_rows).to_csv(OUT / "calibration_pvalues.csv", index=False)
+    corners = pd.read_parquet(PROCESSED_DIR / "corners_v2.parquet")
+    all_seasons = pd.read_csv(AUDIT_DIR / "02_competition_seasons.csv")
+    all_seasons = all_seasons[all_seasons["use_between_team_tests"]]
+    seasons = all_seasons
+    if a.only:
+        keep = {tuple(map(int, x.split(":"))) for x in a.only}
+        seasons = seasons[[(c, s) in keep for c, s in zip(seasons.competition_id, seasons.season_id)]]
+    power_keys = {tuple(map(int, x.split(":"))) for x in a.power_seasons}
+
+    for r in ([] if a.combine_only else seasons.itertuples(index=False)):
+        tag = f"{r.competition_id}_{r.season_id}"
+        season = corners[(corners.competition_id == r.competition_id) & (corners.season_id == r.season_id)]
+        metrics = [m for m in stats.TESTED_METRICS if not m.delivery or r.use_delivery_mix_tests]
+        null = BlockNull(season)
+        rng = np.random.default_rng(SEED + r.competition_id * 1000 + r.season_id)
+        if not (OUT / f"null_{tag}.csv").exists():
+            t0 = time.time()
+            summ, pv = [], []
+            for i in range(a.n_null):
+                res = family_pvalues(null.draw(rng), metrics)
+                _, rej = stats.benjamini_hochberg(res["p_gee"].to_numpy())
+                summ.append({"sim": i, "tests": int(np.isfinite(res.p_gee).sum()), "rejections": int(rej.sum())})
+                pv.append(res[["metric", "team", "z", "df_t", "p_gee", "p_gee_normal"]].assign(sim=i))
+            pd.concat(pv).to_csv(OUT / f"null_pvalues_{tag}.csv.gz", index=False)
+            pd.DataFrame(summ).to_csv(OUT / f"null_{tag}.csv", index=False)
+            p = pd.concat(pv)["p_gee"].dropna()
+            print(f"null  {r.competition} {r.season}: {len(metrics)} metrics, any-rejection "
+                  f"{np.mean([x['rejections'] > 0 for x in summ]):.3f}, P(p<.05) {(p < .05).mean():.3f} "
+                  f"({time.time() - t0:.0f}s)", flush=True)
+
+        if (r.competition_id, r.season_id) in power_keys and not (OUT / f"power_{tag}.csv").exists():
+            counts = season["team"].value_counts()
+            team = counts.index[len(counts) // 2]
+            prow = []
+            for metric in POWER_METRICS:
+                if metric == "share_short" and not r.use_delivery_mix_tests:
+                    continue
+                for odds in ODDS_RATIOS:
+                    hits = hits_n = hits05 = 0
+                    for _ in range(a.n_power):
+                        res = family_pvalues(plant(null.draw(rng), team, metric, odds, rng), metrics)
+                        _, rej = stats.benjamini_hochberg(res["p_gee"].to_numpy())
+                        _, rej_n = stats.benjamini_hochberg(res["p_gee_normal"].to_numpy())
+                        k = np.flatnonzero((res.metric == metric).to_numpy() & (res.team == team).to_numpy())[0]
+                        up = res["beta"].iloc[k] > 0
+                        hits += bool(rej[k]) and up
+                        hits_n += bool(rej_n[k]) and up
+                        hits05 += res["p_gee"].iloc[k] < 0.05 and up
+                    prow.append({"competition": r.competition, "season": r.season, "metric": metric, "team": team,
+                                 "team_corners": int(counts[team]), "odds_ratio": odds, "n_sims": a.n_power,
+                                 "power_bh_full_family": hits / a.n_power,
+                                 "power_bh_full_family_normal_ref": hits_n / a.n_power,
+                                 "power_p05": hits05 / a.n_power})
+                    print(f"power {r.competition} {r.season} {metric} OR {odds}: {hits / a.n_power:.2f}", flush=True)
+            pd.DataFrame(prow).to_csv(OUT / f"power_{tag}.csv", index=False)
+    combine(all_seasons, corners)
 
 
 if __name__ == "__main__":

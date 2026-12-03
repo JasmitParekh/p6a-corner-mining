@@ -1,0 +1,7 @@
+competition,season,metric,team,team_corners,odds_ratio,n_sims,power_bh_full_family,power_bh_full_family_normal_ref,power_p05
+FA Women's Super League,2023/2024,shot_10s,Leicester City WFC,98,1.25,100,0.03,0.05,0.15
+FA Women's Super League,2023/2024,shot_10s,Leicester City WFC,98,1.5,100,0.12,0.2,0.46
+FA Women's Super League,2023/2024,shot_10s,Leicester City WFC,98,2.0,100,0.45,0.6,0.79
+FA Women's Super League,2023/2024,share_short,Leicester City WFC,98,1.25,100,0.01,0.03,0.14
+FA Women's Super League,2023/2024,share_short,Leicester City WFC,98,1.5,100,0.05,0.11,0.32
+FA Women's Super League,2023/2024,share_short,Leicester City WFC,98,2.0,100,0.31,0.38,0.65
