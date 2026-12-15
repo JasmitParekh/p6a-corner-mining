@@ -6,7 +6,7 @@ One row per corner kick. Built by `p6a.corners.build_corner_table`.
 |---|---|---|
 | v0 (sample) | `data/processed/corners_sample.parquet` | Euro 2024 + Premier League 2015/16 (superseded). |
 | v1 | `data/processed/corners_v1.parquet` | Full corpus, 38,799 corners, with 360 frame features (superseded). |
-| v2 | `data/processed/corners_v2.parquet` | After the 100-corner manual check: adds `stoppage`. **Frozen Nov 30, git tag `v2`. All results use this.** |
+| v2 | `data/processed/corners_v2.parquet` | After the 100-corner manual check: adds `stoppage`. **Frozen Nov 30 (commit `9be9c0c`). All results use this.** |
 
 **The column names below are the contract.** Write your code against these names and it will run on v1 and v2 unchanged. If you need a new column, ask Jasmit before Nov 25.
 
