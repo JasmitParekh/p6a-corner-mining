@@ -66,10 +66,10 @@ if page == "Team dossier":
     c1, c2 = st.columns(2)
     with c1:
         st.subheader("How they take corners")
-        st.image(figs["delivery"], use_container_width=True)
+        st.image(figs["delivery"], width="stretch")
     with c2:
         st.subheader("Where the ball goes")
-        st.image(figs["end_locations"], use_container_width=True)
+        st.image(figs["end_locations"], width="stretch")
 
     st.subheader("What their corners produce")
     o = d.outcomes[d.outcomes.metric.isin(dossier.OUTCOMES)].copy()
@@ -81,13 +81,13 @@ if page == "Team dossier":
         "Reference": o["reference_rate"].round(3),
         "Verdict": o["verdict"],
     })
-    st.dataframe(show, hide_index=True, use_container_width=True)
+    st.dataframe(show, hide_index=True, width="stretch")
     st.caption("Delivery style is a stable team trait; shots, xG and goals per corner mostly are not. "
                "Treat outcome differences without a Signature verdict as noise.")
 
     if "setups" in figs:
         st.subheader("How players line up (360 freeze frames)")
-        st.image(figs["setups"], use_container_width=True)
+        st.image(figs["setups"], width="stretch")
     for n in d.notes:
         st.info(n)
     st.download_button("Download dossier (Markdown)", md, file_name=f"{dossier.slug(team, comp, season)}.md")
@@ -106,4 +106,4 @@ else:
                    "halves, bootstrap interval excluding zero.")
         st.dataframe(s.assign(metric=s.metric.map(metric_names))[
             ["competition", "season", "team", "metric", "n", "rate", "league_rate", "diff", "q_bh"]].round(3),
-            hide_index=True, use_container_width=True)
+            hide_index=True, width="stretch")
