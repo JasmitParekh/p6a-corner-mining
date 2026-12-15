@@ -146,7 +146,8 @@ def gee_team_effects(d: pd.DataFrame, metric: Metric, with_opponent: bool = True
     last_b = -b.sum()
     last_v = V.sum()
     beta = np.append(b, last_b)
-    se = np.sqrt(np.append(np.diag(V), last_v))
+    with np.errstate(invalid="ignore"):          # a degenerate fit can give a negative variance -> NaN
+        se = np.sqrt(np.append(np.diag(V), last_v))
     z = beta / se
     from scipy.stats import norm, t as tdist
     # Small-sample reference: a team's effect is estimated from its own matches only, so z is
@@ -170,6 +171,18 @@ def gee_team_effects_safe(d: pd.DataFrame, metric: Metric) -> pd.DataFrame:
     except Exception:
         pass
     return gee_team_effects(d, metric, with_opponent=False)
+
+
+def model_testable(d: pd.DataFrame, metric: Metric) -> bool:
+    """False when a binary metric is 0% or 100% for some team (complete separation).
+
+    That team's coefficient then runs off to infinity, and because effects are sum-coded
+    it takes every other team's estimate and standard error in the season with it.
+    """
+    if metric.kind != "binary":
+        return True
+    rates = d.groupby("team")["y"].mean()
+    return not bool(((rates == 0) | (rates == 1)).any())
 
 
 # ---------------------------------------------------------------- permutation check
@@ -337,6 +350,9 @@ def analyse_season(season: pd.DataFrame, metrics: list[Metric], n_boot: int = 20
     """All tests for one competition-season. Returns (team x metric table, metric reliability table).
 
     Only metrics with tested=True enter; all of them form ONE Benjamini-Hochberg family.
+    A metric the model cannot estimate in this season (see model_testable) keeps its rates,
+    intervals and permutation p-value, but gets no model result and leaves the family
+    (testable = False), so it can be neither a signature nor suggestive.
     """
     metrics = [m for m in metrics if m.tested]
     rows, rel_rows = [], []
@@ -344,6 +360,11 @@ def analyse_season(season: pd.DataFrame, metrics: list[Metric], n_boot: int = 20
         d = metric_frame(season, metric)
         boot = match_bootstrap(d, n_boot=n_boot, seed=seed + k)
         gee = gee_team_effects_safe(d, metric)
+        testable = model_testable(d, metric)
+        if not testable:
+            gee[["beta", "se", "z", "p_gee", "p_gee_normal"]] = np.nan
+            gee["model"] = "not testable"
+        gee["testable"] = testable
         perm = permutation_test(d, n_perm=n_perm, seed=seed + 100 + k)
         stab, rel = split_half(d, n_splits=n_splits, seed=seed + 200 + k)
         t = boot.merge(gee, on="team").merge(perm, on="team").merge(stab, on="team")

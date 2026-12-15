@@ -47,6 +47,29 @@ def test_permutation_keeps_each_teams_strata():
     assert p.loc["A", "p_perm"] == 1.0
 
 
+def test_metric_with_a_zero_rate_team_is_not_testable():
+    rng = np.random.default_rng(2)
+    rows = []
+    for m in range(120):
+        h, a = rng.choice(6, 2, replace=False)
+        for team, opp, home in ((h, a, True), (a, h, False)):
+            for _ in range(5):
+                cat = "in_swinging" if team == 0 or rng.random() < 0.6 else "out_swinging"   # T0: never out-swinging
+                if rng.random() < 0.2:
+                    cat = "short"
+                rows.append({"match_id": m, "match_date": f"2020-{m // 28 + 1:02d}-{m % 28 + 1:02d}", "team": f"T{team}",
+                             "team_id": team, "opponent": f"T{opp}", "is_home": home, "delivery_category": cat})
+    metrics = [stats.METRIC_BY_NAME["share_out_swinging"], stats.METRIC_BY_NAME["share_short"]]
+    out, _ = stats.analyse_season(pd.DataFrame(rows), metrics, n_boot=200, n_perm=200, n_splits=50)
+    bad = out[out.metric == "share_out_swinging"]
+    good = out[out.metric == "share_short"]
+    assert not bad.testable.any() and bad.p_gee.isna().all() and bad.q_bh.isna().all()
+    assert not bad.signature.any() and not bad.suggestive.any()
+    assert bad.p_perm.notna().all() and bad.rate.notna().all()           # descriptive columns stay
+    assert good.testable.all() and good.p_gee.notna().all()
+    assert np.allclose(good.q_bh, stats.benjamini_hochberg(good.p_gee.to_numpy())[0])   # family = testable only
+
+
 def test_split_half_odd_even_on_a_planted_trait():
     rng = np.random.default_rng(3)
     rows = []
