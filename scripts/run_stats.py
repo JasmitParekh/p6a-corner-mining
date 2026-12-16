@@ -57,7 +57,7 @@ def main() -> None:
                 desc.append(stats.descriptive_rates(s, m).assign(**label))
         if r.use_delivery_mix_tests:
             homog.append({**label, **stats.delivery_homogeneity(s)})
-        print(f"{r.competition} {r.season}: {len(out)} tests, {int(out.reject_bh.sum())} BH rejections, "
+        print(f"{r.competition} {r.season}: {int(out.testable.sum())} tests, {int(out.reject_bh.sum())} BH rejections, "
               f"{int(out.signature.sum())} signatures ({time.time() - t0:.0f}s)", flush=True)
 
     front = ["competition", "season", "competition_id", "season_id"]
@@ -76,7 +76,7 @@ def main() -> None:
 
     # ------------------------------------------------------------ summary for the paper
     by_metric = tests.groupby("metric").agg(
-        tests=("p_gee", "size"), bh_rejections=("reject_bh", "sum"), signatures=("signature", "sum"),
+        tests=("testable", "sum"), bh_rejections=("reject_bh", "sum"), signatures=("signature", "sum"),
         suggestive=("suggestive", "sum"), perm_agrees_with_rejection=("perm_agrees", lambda x: np.nan)).reset_index()
     rej = tests[tests.reject_bh]
     by_metric["perm_agrees_with_rejection"] = by_metric["metric"].map(
@@ -95,11 +95,13 @@ def main() -> None:
         return "\n".join(["| " + " | ".join(map(str, df.columns)) + " |", "|" + "---|" * len(df.columns),
                           *["| " + " | ".join(str(v) for v in row) + " |" for row in df.itertuples(index=False)]])
 
+    untestable = tests[~tests.testable].sort_values(["competition", "season", "metric", "diff"])
+    n_tests = int(tests.testable.sum())
     sig = tests[tests.signature].sort_values(["competition", "season", "metric", "diff"])
     lines = [
         "# EC2 results: team differences and signatures",
         "",
-        f"{len(seasons)} full league seasons, {len(tests):,} team x metric tests; Benjamini-Hochberg q = {stats.Q_BH} "
+        f"{len(seasons)} full league seasons, {n_tests:,} team x metric tests; Benjamini-Hochberg q = {stats.Q_BH} "
         f"within each season. Signature = BH rejection + metric split-half reliability >= {stats.RELIABILITY_MIN} "
         f"+ same direction in >= {stats.SAME_DIRECTION_MIN:.0%} of split halves + bootstrap interval excluding 0 "
         f"and at most {stats.CI_WIDTH_MAX_RATIO:g}x |difference|.",
@@ -112,6 +114,16 @@ def main() -> None:
         md(by_metric),
         "",
         "Goals are reported descriptively only (`goals_descriptive.csv`), as the proposal specifies.",
+        "",
+        "## Not testable with the model",
+        "",
+        f"{len(untestable)} team x metric pairs. At least one team in the season has a rate of exactly 0% (or 100%), so "
+        "the model has no finite estimate for it and the other teams' estimates are unreliable (complete separation). "
+        "These pairs are left out of the Benjamini-Hochberg family and cannot be signatures. Rates and the stratified "
+        "permutation p-value (unadjusted) are given for information only.",
+        "",
+        md(untestable[["competition", "season", "metric", "team", "n", "rate", "league_rate", "diff", "p_perm"]]
+           .round({"rate": 3, "league_rate": 3, "diff": 3, "p_perm": 4}).set_index("competition")),
         "",
         "## Delivery mix: team x category chi-square test of homogeneity per season",
         "",
@@ -130,7 +142,7 @@ def main() -> None:
         "",
     ]
     (OUT / "SUMMARY.md").write_text("\n".join(lines), encoding="utf-8")
-    print(f"\n{len(tests)} tests, {int(tests.reject_bh.sum())} BH rejections, {int(tests.signature.sum())} signatures")
+    print(f"\n{n_tests} tests ({len(untestable)} not testable), {int(tests.reject_bh.sum())} BH rejections, {int(tests.signature.sum())} signatures")
 
 
 if __name__ == "__main__":

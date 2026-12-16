@@ -14,7 +14,11 @@ Team: Jasmit Parekh, Omkumar Patel, Jayashree Maharajan.
 
 ## Setup (one command)
 
-Python 3.10 or newer.
+Python 3.10 to 3.14 (3.12 recommended). On Python 3.15 the install fails on Windows, because the optimal-transport
+package `pot` has no prebuilt version for it.
+
+The PDF dossiers also need [pandoc](https://pandoc.org) and `xelatex` (from TeX Live or MiKTeX) with the DejaVu Sans font.
+Without them everything else still runs and dossiers are written as Markdown with figures.
 
 ```bash
 git clone <repo-url>
@@ -35,7 +39,9 @@ python -m pytest
 
 ## Get the data
 
-Data is **not** committed to git. Everyone rebuilds it locally into `data/`.
+The raw data is **not** committed to git; rebuild it locally into `data/raw/`. The corner tables
+(`data/processed/corners_v1.parquet` and `corners_v2.parquet`) are committed, so the statistics, figures, dossiers
+and app run without the download. The audit, the corner table itself and the 360 setups need the raw data.
 
 ```bash
 # Quick start: the sample (Euro 2024 + Premier League 2015/16), about 5 minutes
@@ -102,6 +108,14 @@ python scripts/run_setups.py             # zone counts, K-Means (k by stability)
 Results: `outputs/setups/SETUPS.md`. Zone counts and a smoothed density grid, K-Means and GMM, focal clubs vs their own opponents, optimal transport. Uses corners whose 360 frame shows at least 80% of the penalty area
 (below that, players go missing from the frame: 12.6 counted in the box vs 15.3 above it).
 
+## Figures
+
+```bash
+python scripts/make_figures.py           # -> outputs/figures/: calibration, power, average 360 setups
+```
+
+Draws saved results only, so it needs no raw data and takes a few seconds.
+
 ## Dossiers and app (EC4)
 
 ```bash
@@ -119,7 +133,7 @@ Every difference between this implementation and the proposal is listed in `docs
 
 ```
 data/raw/          StatsBomb data as Parquet, one file per match, by competition and season (not in git)
-data/processed/    corner tables (not in git)
+data/processed/    corner tables (v1 and v2 are in git, other files are not)
 docs/              corner_table_schema.md: the column list everyone codes against
 notebooks/         exploration
 outputs/           audit tables, results tables, figures, dossiers
@@ -129,13 +143,13 @@ src/p6a/           shared code
   config.py        paths, pitch geometry, zone boundaries, sample competitions
   coords.py        THE coordinate flip, shared by the event pipeline and the 360 work
   download.py      download and load StatsBomb open data
+  corners.py       corner table: delivery category, end zone, first contact, outcomes
   catalog.py       competition-season groups (full league / single club / tournament)
   audit.py         EC1 data completeness audit tables
   stats.py         EC2 intervals, GEE and permutation tests, BH, split-half signatures, shrinkage
   setups.py        EC3 360 zone-count features and clustering helpers
   dossier.py       EC4 team dossier: tables, figures, Markdown (used by the script and the app)
 app/               Streamlit app
-  corners.py       corner table: delivery category, end zone, first contact, outcomes
 tests/             pytest
 ```
 

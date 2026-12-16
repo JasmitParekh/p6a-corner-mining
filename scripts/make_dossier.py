@@ -39,6 +39,8 @@ def make(team: str, competition: str, season: str, corners: pd.DataFrame) -> Non
                             "-V", "colorlinks=true"],
                            cwd=folder, capture_output=True, text=True)
         msg += " + dossier.pdf" if r.returncode == 0 else f" (PDF failed: {r.stderr.strip()[:200]})"
+    else:
+        msg += " (no PDF: pandoc and xelatex not found)"
     print(msg)
 
 

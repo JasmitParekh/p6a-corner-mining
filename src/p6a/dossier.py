@@ -131,7 +131,7 @@ def build(team: str, competition: str, season: str, corners: pd.DataFrame | None
             row.update({"boot_lo": r.boot_lo, "boot_hi": r.boot_hi, "q_bh": r.q_bh, "effect": r.effect,
                         "reliability": r.reliability, "signature": bool(r.signature),
                         "suggestive": bool(r.suggestive)})
-            row["verdict"] = ("Signature" if r.signature else "Suggestive" if r.suggestive
+            row["verdict"] = ("Not testable" if not r.get("testable", True) else "Signature" if r.signature else "Suggestive" if r.suggestive
                               else "No clear difference")
         elif not m.tested:
             row["verdict"] = "Descriptive only"
@@ -164,6 +164,13 @@ def build(team: str, competition: str, season: str, corners: pd.DataFrame | None
         d.setups = pd.DataFrame(rows)
         d.setup_corners = both[both.team == team]
 
+    for r in (t[~t["testable"].astype(bool)].itertuples() if "testable" in t else []):
+        what = NICE[r.metric].replace("Share ", "").capitalize()
+        p = "p < 0.001" if r.p_perm < 0.001 else f"p = {r.p_perm:.3f}"
+        reading = "suggests a real difference" if r.p_perm <= 0.05 else "shows no clear difference"
+        d.notes.append(f"{what}: {_pct(r.rate)} vs {_pct(r.league_rate)} in the league. No model estimate is available, "
+                       "because at least one team in this league season has a rate of exactly 0% or 100%. The "
+                       f"permutation check {reading} (unadjusted {p}); it is not counted as a signature.")
     if len(mine) < 100:
         d.notes.append(f"Only {len(mine)} corners: intervals are wide.")
     if not d.technique_recorded:

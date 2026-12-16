@@ -117,6 +117,11 @@ def _load_null_p(tag: str, season: pd.DataFrame) -> pd.DataFrame:
     return p
 
 
+def testable_metrics(season: pd.DataFrame) -> set[str]:
+    """Metrics the production run can test in this season (stats.model_testable)."""
+    return {m.name for m in stats.TESTED_METRICS if stats.model_testable(stats.metric_frame(season, m), m)}
+
+
 def combine(seasons: pd.DataFrame, corners: pd.DataFrame) -> None:
     rows = []
     for r in seasons.itertuples(index=False):
@@ -125,6 +130,7 @@ def combine(seasons: pd.DataFrame, corners: pd.DataFrame) -> None:
             continue
         season = corners[(corners.competition_id == r.competition_id) & (corners.season_id == r.season_id)]
         p = _load_null_p(tag, season)
+        p = p[p["metric"].isin(testable_metrics(season))]       # the same family as run_stats.py
         row = {"competition": r.competition, "season": r.season, "n_null": p["sim"].nunique(),
                "tests_per_season": int(p.groupby("sim").size().median())}
         for col, label in [("p_gee", "t"), ("p_gee_normal", "normal")]:

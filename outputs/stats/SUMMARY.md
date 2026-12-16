@@ -1,6 +1,6 @@
 # EC2 results: team differences and signatures
 
-12 full league seasons, 1,023 team x metric tests; Benjamini-Hochberg q = 0.1 within each season. Signature = BH rejection + metric split-half reliability >= 0.7 + same direction in >= 80% of split halves + bootstrap interval excluding 0 and at most 2x |difference|.
+12 full league seasons, 999 team x metric tests; Benjamini-Hochberg q = 0.1 within each season. Signature = BH rejection + metric split-half reliability >= 0.7 + same direction in >= 80% of split halves + bootstrap interval excluding 0 and at most 2x |difference|.
 
 **173 BH rejections, 126 signatures, 109 suggestive patterns.**
 
@@ -12,10 +12,41 @@
 | shot_10s | 176 | 17 | 2 | 22 | 0.824 |
 | xg_10s | 176 | 19 | 3 | 24 | 0.789 |
 | share_in_swinging | 165 | 47 | 45 | 13 | 1.0 |
-| share_out_swinging | 165 | 34 | 33 | 16 | 1.0 |
+| share_out_swinging | 141 | 34 | 33 | 16 | 1.0 |
 | share_short | 165 | 34 | 29 | 19 | 0.971 |
 
 Goals are reported descriptively only (`goals_descriptive.csv`), as the proposal specifies.
+
+## Not testable with the model
+
+24 team x metric pairs. At least one team in the season has a rate of exactly 0% (or 100%), so the model has no finite estimate for it and the other teams' estimates are unreliable (complete separation). These pairs are left out of the Benjamini-Hochberg family and cannot be signatures. Rates and the stratified permutation p-value (unadjusted) are given for information only.
+
+| competition | season | metric | team | n | rate | league_rate | diff | p_perm |
+|---|---|---|---|---|---|---|---|---|
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | Nürnberg W | 45 | 0.0 | 0.17 | -0.17 | 0.0016 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | RB Leipzig W | 82 | 0.012 | 0.17 | -0.158 | 0.0002 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | VfL Wolfsburg WFC | 142 | 0.056 | 0.17 | -0.114 | 0.0001 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | Eintracht Frankfurt W | 128 | 0.062 | 0.17 | -0.108 | 0.0009 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | TSV Bayer 04 Leverkusen | 98 | 0.071 | 0.17 | -0.099 | 0.0076 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | Bayern München W | 113 | 0.08 | 0.17 | -0.09 | 0.008 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | Köln | 109 | 0.119 | 0.17 | -0.051 | 0.1627 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | Duisburg WFC | 55 | 0.182 | 0.17 | 0.012 | 0.8596 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | Hoffenheim W | 119 | 0.193 | 0.17 | 0.023 | 0.5031 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | SC Freiburg | 90 | 0.256 | 0.17 | 0.086 | 0.0313 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | SV Werder Bremen | 127 | 0.315 | 0.17 | 0.145 | 0.0002 |
+| Frauen Bundesliga | 2023/2024 | share_out_swinging | SGS Essen 19/68 | 133 | 0.519 | 0.17 | 0.349 | 0.0001 |
+| NWSL | 2023 | share_out_swinging | Washington Spirit | 92 | 0.0 | 0.124 | -0.124 | 0.0001 |
+| NWSL | 2023 | share_out_swinging | NJ/NY Gotham FC | 146 | 0.021 | 0.124 | -0.104 | 0.0004 |
+| NWSL | 2023 | share_out_swinging | Orlando Pride | 122 | 0.066 | 0.124 | -0.059 | 0.0376 |
+| NWSL | 2023 | share_out_swinging | Angel City | 164 | 0.073 | 0.124 | -0.051 | 0.0376 |
+| NWSL | 2023 | share_out_swinging | Houston Dash | 97 | 0.082 | 0.124 | -0.042 | 0.1987 |
+| NWSL | 2023 | share_out_swinging | Portland Thorns | 124 | 0.105 | 0.124 | -0.019 | 0.5949 |
+| NWSL | 2023 | share_out_swinging | North Carolina Courage | 99 | 0.131 | 0.124 | 0.007 | 0.8689 |
+| NWSL | 2023 | share_out_swinging | Seattle Reign | 92 | 0.141 | 0.124 | 0.017 | 0.6094 |
+| NWSL | 2023 | share_out_swinging | KC Current | 97 | 0.144 | 0.124 | 0.02 | 0.6293 |
+| NWSL | 2023 | share_out_swinging | Racing Louisville FC | 120 | 0.217 | 0.124 | 0.092 | 0.0052 |
+| NWSL | 2023 | share_out_swinging | San Diego Wave | 110 | 0.218 | 0.124 | 0.094 | 0.0068 |
+| NWSL | 2023 | share_out_swinging | Chicago Red Stars | 97 | 0.361 | 0.124 | 0.237 | 0.0001 |
 
 ## Delivery mix: team x category chi-square test of homogeneity per season
 
@@ -63,9 +94,9 @@ Goals are reported descriptively only (`goals_descriptive.csv`), as the proposal
 | FA Women's Super League | 2023/2024 | share_short | Manchester City WFC | 148 | 0.297 | 0.151 | 0.146 | 3.278 | 0.001 |
 | Frauen Bundesliga | 2023/2024 | share_in_swinging | SC Freiburg | 90 | 0.267 | 0.546 | -0.279 | 0.248 | 0.002 |
 | Frauen Bundesliga | 2023/2024 | share_in_swinging | SGS Essen 19/68 | 133 | 0.278 | 0.546 | -0.267 | 0.284 | 0.0 |
-| Frauen Bundesliga | 2023/2024 | share_in_swinging | Hoffenheim W | 119 | 0.345 | 0.546 | -0.201 | 0.363 | 0.014 |
-| Frauen Bundesliga | 2023/2024 | share_in_swinging | RB Leipzig W | 82 | 0.805 | 0.546 | 0.259 | 2.857 | 0.014 |
-| Frauen Bundesliga | 2023/2024 | share_in_swinging | Nürnberg W | 45 | 0.844 | 0.546 | 0.299 | 3.874 | 0.037 |
+| Frauen Bundesliga | 2023/2024 | share_in_swinging | Hoffenheim W | 119 | 0.345 | 0.546 | -0.201 | 0.363 | 0.012 |
+| Frauen Bundesliga | 2023/2024 | share_in_swinging | RB Leipzig W | 82 | 0.805 | 0.546 | 0.259 | 2.857 | 0.012 |
+| Frauen Bundesliga | 2023/2024 | share_in_swinging | Nürnberg W | 45 | 0.844 | 0.546 | 0.299 | 3.874 | 0.032 |
 | Indian Super league | 2021/2022 | share_in_swinging | Bengaluru | 106 | 0.792 | 0.517 | 0.276 | 3.582 | 0.021 |
 | La Liga | 2015/2016 | first_contact_won | Getafe | 172 | 0.308 | 0.445 | -0.136 | 0.564 | 0.045 |
 | La Liga | 2015/2016 | first_contact_won | Málaga | 177 | 0.333 | 0.445 | -0.111 | 0.635 | 0.056 |

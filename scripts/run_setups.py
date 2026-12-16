@@ -17,7 +17,7 @@
    test whose permutation null pools the focal and opponent corners and keeps the
    focal sample size.
 5. Extension: corner-to-corner optimal-transport distances (W1 attackers + W1
-   defenders) on a random sample of 1,000 frames, clustered (average linkage) and
+   defenders) on a random sample of 1,000 frames, clustered (k-medoids) and
    compared with the grid baseline on the same corners.
 6. Robustness: refit on frames with >= 90% of the box visible.
 

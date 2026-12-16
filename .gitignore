@@ -4,6 +4,9 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
+# the StatsBomb open-data archive, if downloaded by hand (1.7 GB)
+open-data-master.zip
+
 # large generated outputs (commit small tables and final figures deliberately)
 outputs/**/*.parquet
 
