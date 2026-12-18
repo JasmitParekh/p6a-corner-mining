@@ -12,6 +12,39 @@ Team: Jasmit Parekh, Omkumar Patel, Jayashree Maharajan.
 3. **EC3:** clustering of static 360 setups on a zone grid.
 4. **EC4:** the pre-match dossier generator and the ACM sigconf paper.
 
+## Quick start (about 10 minutes, no download)
+
+The corner tables, result tables and example dossiers are committed, so you can run the app and the tests
+straight after cloning, with no StatsBomb download.
+
+```bash
+git clone https://github.com/JasmitParekh/p6a-corner-mining.git
+cd p6a-corner-mining
+python -m venv .venv
+.venv\Scripts\activate             # Windows (PowerShell: .venv\Scripts\Activate.ps1); macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+python -m pytest                   # checks the install
+streamlit run app/streamlit_app.py # opens http://localhost:8501
+```
+
+## What you need
+
+| Requirement | Needed for | Notes |
+|---|---|---|
+| Python 3.10 to 3.14 (3.12 recommended) | everything | check with `python --version` |
+| Internet and about 2.4 GB free disk | rebuilding from raw data | not needed for the quick start |
+| [pandoc](https://pandoc.org) and `xelatex` with DejaVu Sans | PDF dossiers only | without them dossiers are written as Markdown |
+
+## Which path do I need?
+
+| I want to... | Run | Needs raw data? | Time |
+|---|---|---|---|
+| Explore the app and example dossiers | quick start above | no | minutes |
+| Redo statistics, figures and dossiers | `run_stats.py`, `make_figures.py`, `make_dossier.py` | no | minutes |
+| Rebuild the corner table and audit | `download_all.py`, then `build_corner_table.py`, `build_audit.py` | yes | about 30 min |
+| Redo 360 setups | `run_setups.py` | yes (360 files) | minutes |
+| Redo the null calibration and power | `run_calibration.py` | no | about 1.5 h on 2 cores |
+
 ## Setup (one command)
 
 Python 3.10 to 3.14 (3.12 recommended). On Python 3.15 the install fails on Windows, because the optimal-transport
@@ -21,7 +54,7 @@ The PDF dossiers also need [pandoc](https://pandoc.org) and `xelatex` (from TeX 
 Without them everything else still runs and dossiers are written as Markdown with figures.
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/JasmitParekh/p6a-corner-mining.git
 cd p6a-corner-mining
 python -m venv .venv
 # Windows:      .venv\Scripts\activate
@@ -86,6 +119,7 @@ Known gaps in the StatsBomb data (recorded in the manifest, not errors in our co
 * Even in matches with a 360 file, not every corner has a frame: 2,468 of 4,477 corners (55%) in the 360 competitions.
 * **Swing label (in/out/straight) not recorded** in 11 older competition-seasons, e.g. FIFA World Cup 2018 and FA WSL 2018/19.
 * **Team names vary between files** (e.g. "Aston Villa" / "Aston Villa W"); the pipeline matches teams by id.
+
 `download_all.py` finishes by writing `data/raw/manifest.csv`, which lists every competition-season,
 its group (`full_league`, `single_club` or `tournament`, worked out from the match list),
 whether it has 360 data, and how many files are on disk.
@@ -121,13 +155,23 @@ Draws saved results only, so it needs no raw data and takes a few seconds.
 ```bash
 python scripts/make_dossier.py --examples        # Manchester City 15/16, Barcelona 20/21, Chelsea FCW 20/21
 python scripts/make_dossier.py --team "Arsenal" --competition "Premier League" --season 2015/2016
-streamlit run app/streamlit_app.py               # interactive dossier for any team, plus all signatures
+streamlit run app/streamlit_app.py               # interactive app: dossiers, signatures, team comparison, leagues, 360 setups
 ```
 
 Each dossier (`outputs/dossiers/<team>/dossier.md` and `.pdf`) covers delivery mix, where the ball ends,
 outcomes with intervals and shrunk estimates, signatures, and 360 setups where available.
 
 Every difference between this implementation and the proposal is listed in `docs/DEVIATIONS.md`.
+
+## Troubleshooting
+
+* **`pip install` fails on `pot` (Windows, Python 3.15):** use Python 3.12.
+* **`ModuleNotFoundError: p6a`:** run `pip install -r requirements.txt` from the repo root inside the activated venv (it installs the repo with `-e .`).
+* **PowerShell refuses to activate the venv:** run `Set-ExecutionPolicy -Scope Process Bypass`, then activate again.
+* **Dossier PDF is not produced:** pandoc or `xelatex` is missing; the Markdown dossier is still written.
+* **`FileNotFoundError` under `data/raw/`:** that script needs the raw data; run `python scripts/make_sample_extract.py` (small) or `python scripts/download_all.py` (full). Downloads can be interrupted and resumed.
+* **Streamlit port already in use:** `streamlit run app/streamlit_app.py --server.port 8502`.
+* **Calibration is slow:** `run_calibration.py` is resumable; stop it and run it again to continue.
 
 ## Layout
 
@@ -149,6 +193,7 @@ src/p6a/           shared code
   stats.py         EC2 intervals, GEE and permutation tests, BH, split-half signatures, shrinkage
   setups.py        EC3 360 zone-count features and clustering helpers
   dossier.py       EC4 team dossier: tables, figures, Markdown (used by the script and the app)
+  app_views.py     interactive app pages: dossier, signatures, compare teams, league overview, 360 setups
 app/               Streamlit app
 tests/             pytest
 ```
